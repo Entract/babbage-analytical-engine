@@ -4,6 +4,15 @@ import { FLOOR, mix, smooth } from './stage.js';
 const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)], REST = { plan: 1, sheet: 0, cut: 3, veil: 0, focus: 0 };
 export const upright = () => matchMedia('(max-width: 620px), (max-width: 820px) and (min-height: 561px), (max-aspect-ratio: 1/1)').matches;
 
+/* The words that explain a step change while the machine moves. The longest of them gets its room at once. So nothing below them jumps, and the page has to move only once */
+export function room(list, write) { const n = $('#now'); let most = 0; n.hidden = false; n.style.minHeight = ''; for (const x of list) { write(x); most = Math.max(most, n.offsetHeight); } n.style.minHeight = `${most}px`; write(list[0]); }
+/* What has just been asked for comes into sight. On a phone the answer moves up to the picture. Beside the machine the words move only as far as the explanation needs, and the button stays where one can press it again */
+export function sight(calm) {
+  const behavior = calm ? 'auto' : 'smooth'; if (upright() || innerHeight < 560) return $('#result').scrollIntoView({ behavior, block: 'start' });
+  const p = $('.panel'), y = e => p.scrollTop + e.getBoundingClientRect().top, last = $('#now').hidden ? $('#result') : $('#now'), least = y(last) + last.offsetHeight - innerHeight + 34, most = Math.min(y($('#result')), y($('#go'))) - 100;
+  p.scrollTo({ top: Math.min(most, Math.max(least, p.scrollTop)), behavior });
+}
+
 export function bench({ VIEW, start, floors, reach, level = 0, moved }) {
   let S = null, view = start, storey = floors.first, from = null, held = false; const rise = () => S?.machine?.rise || .0939;
   /* beside the words the machine stands in the middle of what is left of the screen */
@@ -41,6 +50,6 @@ export function bench({ VIEW, start, floors, reach, level = 0, moved }) {
   $$('[data-view]').forEach(b => { b.onclick = () => stand(b.dataset.view); });
   /* the stage is there: s. first: where to stand */
   function open(s) { S = s; stand(start, true); }
-  function ready() { if (held) return; held = true; hands(); addEventListener('resize', () => { if (!from) { const { sx, sy, fov, d } = aim(view); Object.assign(S.P, { sx, sy, fov }, VIEW[view][+upright()].fit && { d }); } moved(); }); }
+  function ready() { if (held) return; held = true; hands(); addEventListener('resize', () => { $('#now').style.minHeight = ''; if (!from) { const { sx, sy, fov, d } = aim(view); Object.assign(S.P, { sx, sy, fov }, VIEW[view][+upright()].fit && { d }); } moved(); }); }
   return { open, ready, stand, step, sheet, rise, get view() { return view; }, get storey() { return storey; } };
 }

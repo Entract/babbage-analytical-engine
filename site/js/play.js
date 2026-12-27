@@ -1,6 +1,6 @@
 /* The machine page: two numbers go to worker.js, and the tower shows every position that comes back. The figures beside it are read off the turn of the carry wheels. */
 import { stage } from './stage.js';
-import { bench, upright } from './bench.js';
+import { bench, room, sight, upright } from './bench.js';
 const $ = (q, e = document) => e.querySelector(q), $$ = (q, e = document) => [...e.querySelectorAll(q)], N = 30, PER = 9, TOP = 10n ** 30n, five = s => s.replace(/\B(?=(\d{5})+(?!\d))/g, ' '), three = s => s.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
 /* a number may be written in groups of three. Whatever else is in it gets pointed out, never changed without a word */
 const tidy = s => s.replace(/[\s'’]/g, '').replace(/^\d{1,3}(?:,\d{3})+$/, m => m.replaceAll(',', '')), bare = s => tidy(s).replace(/^0+(?=\d)/, '') || '0', wrong = s => !/^\d*$/.test(tidy(s)) ? 'Only whole numbers fit on these wheels. Use digits alone, without a sign or a point.' : bare(s).length > N ? `This number has ${bare(s).length} digits, and there are only thirty wheels.` : '';
@@ -54,7 +54,8 @@ function beside() {
   const c = change?.note; note.hidden = !c || !on; if (c && on) { const [X, Y] = S.spot(-.0786, c[1] * rise() + .045, -.0688); note.textContent = c[0]; note.style.transform = `translate(${(X - 14).toFixed(1)}px, ${Y.toFixed(1)}px) translate(-100%, -50%)`; note.hidden = Y < 50 || Y > H - 40; if (!note.hidden && !upright() && X - note.offsetWidth - 14 < $('.panel').offsetWidth) note.style.transform = `translate(${($('.panel').offsetWidth + 6).toFixed(1)}px, ${(Y + 26).toFixed(1)}px)`; else if (upright() && X - note.offsetWidth < 8) note.style.transform = `translate(8px, ${(Y + 22).toFixed(1)}px)`; }
 }
 const say = x => Array.isArray(x) ? x[+(run.op === '-')] : x;
-function tell() { const s = run.stages.findIndex(q => t < q[3]), i = s < 0 ? run.stages.length - 1 : s; if (i === step) return; step = i; const m = MOTIONS[run.steps[i]]; $('#now').hidden = false; $('#nowtitle').textContent = say(m[0]); $('#nowtext').textContent = say(m[3]); $('#nowfact').textContent = m[4] ? m[4](run) : ''; }
+const words = k => { const m = MOTIONS[k]; $('#nowtitle').textContent = say(m[0]); $('#nowtext').textContent = say(m[3]); $('#nowfact').textContent = m[4] ? m[4](run) : ''; };
+function tell() { const s = run.stages.findIndex(q => t < q[3]), i = s < 0 ? run.stages.length - 1 : s; if (i === step) return; step = i; $('#now').hidden = false; words(run.steps[i]); }
 function verdict() {
   const v = $('#verdict'), a = BigInt(run.a), b = BigInt(run.b), less = run.op === '-', sum = less ? a - b : a + b, fits = sum >= 0n && sum < TOP, top = run.raised.includes(N - 1) ? ' The last pin has risen with nothing above it to lift.' : '', ok = !run.stop && BigInt(run.read) === ((sum % TOP) + TOP) % TOP, says = Array.isArray(run.change?.says) ? run.change.says[+less] : run.change?.says || '', n = x => three(String(x)); v.className = ok ? 'ok' : 'no';
   v.textContent = run.stop ? `It is stuck. Two parts are in each other’s way: ${run.stop}. ${says}` : !ok ? `That is wrong. ${n(a)} ${less ? 'less' : 'plus'} ${n(b)} is ${n(sum)}. ${says}` : run.change ? 'That is still right. With these two numbers the change does no harm.' : fits ? `That is right: ${n(a)} ${less ? 'less' : 'plus'} ${n(b)} is ${n(sum)}.` : less ? `That is ${n(-sum)} below nought. The wheels show what is left when it is taken from a one with thirty noughts.${top}${top && ' In the engine, such a lift was to tell the barrels that a number had passed nought.'}` : `The sum has 31 digits. The last thirty are right, and the one in front has no wheel to stand on.${top}`;
@@ -71,11 +72,11 @@ function ask() {
 function fit() { S?.machine?.without(run?.change?.hide?.[+(run.op === '-')], run?.change?.note?.[1]); }
 function heard({ data: m }) {
   if (m.id !== id) return; const go = $('#go'); if (m.part) { go.textContent = `${Math.round(m.part * 100)} %`; return; } go.disabled = false; go.textContent = 'Work it out'; if (m.failed) { $('#verdict').textContent = m.failed; return; }
-  let k = 0; m.steps = m.stages.map(([what, stage]) => { while (k < MOTIONS.length - 1 && (MOTIONS[k][2] < what || !MOTIONS[k][1].includes(stage))) k++; return k; }); run = { ...m, ...ask.now }; step = -1; t = 0; fit(); $('.time').hidden = false; playing = true; label(); dirty = true; if (!S) { t = run.seconds; playing = false; show(); verdict(); } else if (!S.machine) $('#verdict').textContent = 'The tower is still on its way. It starts by itself.';
+  let k = 0; m.steps = m.stages.map(([what, stage]) => { while (k < MOTIONS.length - 1 && (MOTIONS[k][2] < what || !MOTIONS[k][1].includes(stage))) k++; return k; }); run = { ...m, ...ask.now }; step = -1; t = 0; fit(); $('.time').hidden = false; playing = true; label(); dirty = true; room([...new Set(run.steps)], words); if (!upright()) down(); if (!S) { t = run.seconds; playing = false; show(); verdict(); } else if (!S.machine) $('#verdict').textContent = 'The tower is still on its way. It starts by itself.';
 }
 function frame(dt) {
   let moved = B.step(dt);
-  if (playing && run && S.machine) { if (!t) $('#verdict').textContent = ''; t = Math.min(run.seconds, t + dt * ($('#slow').checked ? .3 : 1)); dirty = true; if (t >= run.seconds) { playing = false; show(); verdict(); label(); } } if (dirty) { show(); moved = true; } if (moved) { B.sheet(); S.cam.updateMatrixWorld(); requestAnimationFrame(beside); } return moved;
+  if (playing && run && S.machine) { if (!t) $('#verdict').textContent = ''; t = Math.min(run.seconds, t + dt * ($('#slow').checked ? .3 : 1)); dirty = true; if (t >= run.seconds) { playing = false; show(); verdict(); label(); if (!upright()) down(); } } if (dirty) { show(); moved = true; } if (moved) { B.sheet(); S.cam.updateMatrixWorld(); requestAnimationFrame(beside); } return moved;
 }
 
 /* ---- the page */
@@ -83,7 +84,7 @@ $('#changes').append(...[null, ...CHANGES].map(c => { const l = document.createE
 const named = () => $$('#changes button').forEach((b, i) => { const c = i ? CHANGES[i - 1] : null; b.textContent = c ? c.name[minus()] : 'Leave the machine as it is'; b.setAttribute('aria-pressed', String((change?.id || '') === (c?.id || ''))); }); named();
 /* whoever comes to a field writes a new number. In Safari a tap undoes the selection that the focus made, so it is made again after the tap */
 for (const f of [$('#first'), $('#second')]) { f.onfocus = () => { document.body.classList.add('typing'); if (!wrong(f.value)) f.value = bare(f.value); f.select(); f.fresh = true; }; f.onclick = () => { if (f.fresh) { f.fresh = false; setTimeout(() => f.select(), 0); } }; f.onblur = () => { f.fresh = false; document.body.classList.remove('typing'); if (fine(f)) f.value = three(bare(f.value)); }; f.oninput = () => { if (f.getAttribute('aria-invalid') === 'true') fine(f); }; }
-const down = () => requestAnimationFrame(() => $('#result').scrollIntoView({ behavior: S?.calm ? 'auto' : 'smooth', block: upright() || innerHeight < 560 ? 'start' : 'nearest' }));
+const down = () => requestAnimationFrame(() => sight(S?.calm));
 $('#sum').onsubmit = e => { e.preventDefault(); document.activeElement?.blur(); if (ask()) down(); }; $$('[name=op]').forEach(r => { r.onchange = named; });
 $('#any').onclick = () => { const n = 6 + Math.floor(Math.random() * 23), any = k => String(1 + Math.floor(Math.random() * 9)) + Array.from({ length: k - 1 }, () => Math.floor(Math.random() * 10)).join(''), a = any(n), b = any(Math.max(1, n - Math.floor(Math.random() * 4) - minus())); $('#first').value = three(a); $('#second').value = three(b); ask(); down(); };
 $('#play').onclick = () => { if (!run) return; if (t >= run.seconds) { t = 0; $('#verdict').textContent = ''; } playing = !playing; label(); dirty = true; }; $('#scrub').oninput = e => { if (!run) return; playing = false; t = e.target.value / 1000 * run.seconds; dirty = true; if (t >= run.seconds) verdict(); else $('#verdict').textContent = ''; label(); }; $('.time').hidden = true;
