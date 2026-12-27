@@ -55,7 +55,8 @@ const START = 7.86; let digits = '', T = null;
 function figures() { const n = S.machine.number(); if (n === digits) return; digits = n; $('#wheels').replaceChildren(...five(n).split(' ').map(t => Object.assign(document.createElement('span'), { textContent: t }))); }
 function say(text) { if ($('#says').textContent !== text) $('#says').textContent = text; }
 function add() {
-  const r = S.machine.run.runs[0]; if (run) return; $('#addone').disabled = true; run = { t: START, r, last: '' };
+  if (run || !S) return; $('#addone').disabled = true; if (!S.machine) { S.stands.then(add, () => {}); return; }      // on a slow connection the tower may still be on its way
+  run = { t: START, r: S.machine.run.runs[0], last: '' };
 }
 function step(dt) {
   if (T) { T.t += dt; S.place(Math.min(T.end, T.t) * 60); figures(); if (T.t >= T.end) T = null; return true; }      // once, when the page opens: the machine puts the first number in
