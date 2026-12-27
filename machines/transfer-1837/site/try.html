@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number wheels · Transfer study, 1837</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#283432;background:#f8f6ef;font:15px/1.45 system-ui,sans-serif;--accent:#8d3f22}
+body{margin:0;display:grid;grid-template-columns: minmax(0,1fr) 328px;min-height:100svh}
+main{position:relative;min-height:560px;background:radial-gradient(ellipse at 48% 46%,#fdfbf4,#dad7ca);overflow:hidden}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+nav{position:absolute;bottom:15px;display:flex;left:15px;gap:4px}
+aside{padding:21px 24px;align-self:center}
+h1{font:normal 35px/1 Georgia,serif;margin:8px 0 15px}
+small{font-size:11px;font-weight:bold;letter-spacing:1.55px;color:var(--accent);text-transform:uppercase}
+p{margin:8px 0 15px}
+input,button,select{font:inherit;color:inherit;padding:7px;border:1px solid #b0aea2;border-radius:4px;background:#fffdf6;min-width:0}
+button,select,input[type=range]{cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:disabled{opacity:.55}
+[aria-pressed=true],.go{background:#234e48;color:white;border-color:#234e48}
+input:not([type=range]),output{font:18px ui-monospace,monospace;text-align:center;letter-spacing:2px;max-width:99px}
+output{color:#234e48}
+select,input[type=range]{width:100%;accent-color:var(--accent)}
+label{display:block;font-size:13px;font-weight:600}
+section{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#sets{display:grid;grid-template-columns:40px 1fr 1fr;align-items:center;text-align:center;gap:6px;margin:16px 0}
+#sets label{font:italic 20px Georgia,serif}
+#state{min-height:2.9em;font-weight:500;overflow-wrap:anywhere}
+#timing,footer{font-size:12px;color:#525c58}
+hr{border:0;border-bottom:1px solid #c9c4b8;margin:17px 0}
+@media(max-width:680px){body{display:block}main{height:63svh;min-height:340px}aside{max-width:425px;margin:auto}nav{bottom:8px;left:8px}nav button{font-size:13px}}
+</style>
+<main><canvas aria-label="Five storeys of the number wheels. Drag to turn, scroll to zoom."></canvas>
+<nav><button id="side">Side</button><button id="plan">Above</button><button id="light">Openness</button><button id="fit">Fit</button></nav>
+</main>
+<aside>
+<small>Analytical Engine · 1837</small>
+<h1>Number wheels</h1>
+<p>Choose a set to give up its number. Choose an empty set to receive it.</p>
+<form>
+<div id="sets"><span></span><small>Start</small><small>Wheels</small></div>
+<section><label>Give from<select id="give"></select></label><label>Receive at<select id="to"></select></label></section>
+<label>Transfer<select id="shift"><option value="0">Same place</option><option value="1" selected>One place up</option><option value="-1">One place down</option><option value="clear">Clear the giving set</option></select></label>
+<label style="margin-top:12px">Assembly<select id="change"><option value="">All parts</option><option value="pegs">Without pegs</option><option value="wedges">Without wedges</option><option value="both">Neither pegs nor wedges</option><option value="lug">One lug filed off A₁, units</option><option value="frame">Without the fixed frame</option></select></label>
+<section><button class="go" type="submit">Run from start</button><button id="again" type="button">Continue</button></section>
+</form>
+<hr>
+<input aria-label="Move through the stroke" id="time" type="range" min="0" max="1" value="0" step="1">
+<section><button id="play">Play</button><button id="end">To end</button></section>
+<div id="state" role="status">Opening the model…</div>
+<footer>Drag to turn. Scroll to zoom. The wheels show their readings at the current instant. Continuing starts at the end of the last stroke.</footer>
+<p id="timing"></p>
+</aside>
+<script type="module" src="./try.js"></script>
+</html>

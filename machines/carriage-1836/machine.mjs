@@ -52,7 +52,7 @@ function prepare(model) {
 
 function faces(model,c,i,damage) {
   const d=damage && damage.level===i ? damage : {};
-  const omit=(name,k)=>d.remove===name && (k==null || d.k===k);
+  const omit=(name,k)=>d.remove===name && (k==null || d.k==null || d.k===k);
   // Cut the appropriate prong at the neck for the damage trials.
   // Loss at each wire end is specified separately from the fixed pin.
   const prong=part(model,'E_fork');

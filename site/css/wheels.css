@@ -1,0 +1,12 @@
+/* The number wheels: what gives is on the left, what takes on the right, in the form as on the stack */
+.panel h1 { font-size: min(3rem, calc((var(--panel) - var(--side) - 40px) / 8.35)); }
+#hand .signs { gap: .1em .8em; flex-wrap: wrap; margin-right: -24px; } .short { display: none; } #floors > * { white-space: nowrap; }
+.sets { border: 0; margin: 1.1em 0 .7em; padding: 0; display: grid; grid-template-columns: 3.4rem 4.6rem minmax(0, 1fr) 3.4rem; align-items: center; row-gap: .12em; max-width: 23.5rem; }
+.sets .head { color: var(--dust); text-align: center; line-height: 1.2; } .pick { display: grid; place-items: center; align-self: stretch; min-height: 2.35rem; cursor: pointer; } .pick input { margin: 0 !important; font-size: 1.15em; } .set { color: var(--chalk); }
+form .sets input[inputmode] { text-align: center; font-size: 1.5rem; letter-spacing: .3em; padding: .12em 0 .16em .3em; border-bottom-width: 1px; border-bottom-color: rgba(239, 192, 106, .45); }
+#beside .fig { position: absolute; left: 0; top: 0; line-height: 1; pointer-events: none; text-shadow: 0 0 10px var(--deep), 0 0 4px var(--deep); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; } #beside .moves { font-style: italic; color: var(--brass); } #beside .word { font-size: 1.05rem; color: var(--dust); }
+#beside .letter { font-style: italic; color: var(--chalk); font-size: 1.25rem; } #beside .letter.on { color: var(--ink); font-size: 1.6rem; -webkit-text-stroke: .4px; text-shadow: 0 0 7px rgba(241, 237, 227, .9), 0 0 3px rgba(241, 237, 227, .7); }
+#verdict:empty { min-height: 0; margin: 0; }
+@media (max-width: 1160px), (max-aspect-ratio: 1/1), (max-height: 560px) { .long { display: none; } .short { display: inline; } }
+@media (max-width: 620px), (max-width: 820px) and (min-height: 561px), (max-aspect-ratio: 1/1) { .panel h1 { font-size: 2.5rem; } .sets { grid-template-columns: 2.9rem 4.2rem minmax(0, 1fr) 2.9rem; } form .sets input[inputmode] { letter-spacing: .2em; padding-left: .2em; } #beside .word { font-size: .95rem; } #beside .letter.on { font-size: 1.2rem; } #hand .signs { gap: .1em 1.8em; margin-right: 0; } }
+@media (max-height: 560px) and (min-aspect-ratio: 1/1) { .panel h1 { font-size: min(2.2rem, calc((var(--panel) - var(--side) - 30px) / 8.35)); } .sets { grid-template-columns: 2.7rem 4rem minmax(0, 1fr) 2.7rem; } form .sets input[inputmode] { letter-spacing: .2em; padding-left: .2em; } #floor::after { height: 84px; } #beside .word { font-size: .95rem; } #beside .letter.on { font-size: 1.2rem; } #hand .signs { margin-right: 0; } }

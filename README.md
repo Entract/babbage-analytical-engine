@@ -4,30 +4,38 @@
 
 Charles Babbage designed a calculating machine with a store for numbers and a mill to work on them. Punched cards would direct its operations. Here two parts of the design run separately. Most of the engine remains on paper.
 
-**[See it in your browser](https://guyentract.com/analytical-engine/)**: the drawings, the carriage at work with your own numbers, and a log of what was done. These are the files behind it.
+**[Explore the Analytical Engine](https://guyentract.com/analytical-engine/)** or use these files to try both machines offline.
 
-- [site](site/index.html): the five pages.
-- [machines](machines/README.md): the programs that move the parts and find what touches what.
-- readings: the plates, and what [Claude](readings/claude/README.md) and [Astra](readings/codex/README.md) each read from them.
-- reports: what was tested and what came out, for the [carriage](reports/analytical-engine-carriage.md) and the [number wheels](reports/analytical-engine-transfer.md).
+- The six pages are [the story](site/index.html), [the drawings](site/drawings.html), [the carriage](site/machine.html), [the number wheels](site/wheels.html), [the work log](site/work.html) and [notes](site/notes.html).
+- [Machines](machines/README.md) contains the programs that move the parts and find what touches what.
+- [Claude](readings/claude/README.md) and [Astra](readings/codex/README.md) describe what each read from the plates.
+- The reports give test results for the [carriage](reports/analytical-engine-carriage.md) and [number wheels](reports/analytical-engine-transfer.md).
 
 ## Try it locally
 
-Run these commands from the top of this folder. Python 3 serves the five pages on this computer only. Open [the site](http://127.0.0.1:8172/) in a browser with WebGL 2. Choose **Machine** and try 99999 plus 1. The bottom wheel turns first. Watch the higher wheels move together. Stop the local server with Ctrl+C.
+Run this command from the top of the folder. Python 3 serves the site on this computer only.
 
 ```sh
 python site/serve.py 8172
 ```
 
-The two tests use Node.js 22 and need no package installation. The first clears the 1836 carriage, enters a number, then adds or subtracts on wheels of fixed width. The second runs the 1837 figure wheels in a sectional frame. Four registers on five storeys can pass a number across or shift it one place. A transfer alone does no carrying. Some tests refresh local result files.
+Open [the local site](http://127.0.0.1:8172/) in a browser with WebGL 2. The models and their starting positions are included. Stop the server with Ctrl+C when finished.
+
+1. In [the carriage](http://127.0.0.1:8172/machine.html), enter 99999, select **Add**, enter 1 and choose **Work it out**. The bottom wheel turns first. Watch the higher wheels move together to make 100000.
+2. On [the number wheels](http://127.0.0.1:8172/wheels.html), try **Hand it on** with the starting settings. The lowest set gives up 08473 and the top set receives 84730. Try **Hand 8473 to 1528** for a different result. You get 09991 because these wheels add each place separately, without carrying. They are still separate from the carriage.
+
+## Check the two machines
+
+These commands use Node.js 22 and need no package installation. The first two check the 1836 carriage. The next two run the framed number wheels and compare the display worker with the contact calculations. Some tests refresh local result files.
 
 ```sh
 node readings/codex/carriage-1836/test.mjs zero plain borrow through
 node readings/claude/carriage_run.mjs read readings/claude/model.json "099999+1,100000-1"
 node readings/codex/transfer-1837/test.mjs framed batch chain page
+node machines/transfer-1837/site/test.mjs
 ```
 
-For a quick check run the middle command (expect 100000 and 099999) and use only `framed page` on the last. For all carriage tests, omit the arguments after `test.mjs` on the first line. The long sequence can take more than ten minutes. To redraw the cage, install the [tested packages](requirements.txt) in a Python environment, then run the following. Tested with Python 3.14.2 and Node.js 22.22.0.
+For a quick check run the second command (expect 100000 and 099999) and use only `framed page` on the third. For all carriage tests omit the arguments after `test.mjs` on the first line. The long sequence can take more than ten minutes. The [display guide](machines/transfer-1837/site/README.md) explains how to check the light, cut sections and rebuild the pack. To redraw the cage, install the [tested packages](requirements.txt) in a Python environment and run the following. Tested with Python 3.14.2 and Node.js 22.22.0.
 
 ```sh
 python -m pip install -r requirements.txt

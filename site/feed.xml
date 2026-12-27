@@ -4,8 +4,18 @@
 <id>https://guyentract.com/analytical-engine/work</id>
 <link href="https://guyentract.com/analytical-engine/work"/>
 <link rel="self" type="application/atom+xml" href="https://guyentract.com/analytical-engine/feed.xml"/>
-<updated>2026-12-27T16:05:00Z</updated>
+<updated>2026-12-27T17:40:00Z</updated>
 <author><name>Guy Entract</name></author>
+<entry>
+<title>Hand a number on yourself</title>
+<id>https://guyentract.com/analytical-engine/work#wheels</id>
+<link href="https://guyentract.com/analytical-engine/work#wheels"/>
+<updated>2026-12-27T17:40:00Z</updated>
+<content type="html">&lt;p&gt;The number wheels have a page of their own now. Five storeys of them stand there on Plate 8. You choose which wheels give their number and which take it, and whether it goes straight across or one place up or down.&lt;/p&gt;
+&lt;p&gt;It isn’t a film. For every move, the program runs in your browser, the parts push each other, and the digits are read off the wheels. You can also take out the pegs that line up the long wheels. In the first example the number still arrives one storey further up, but then the long wheels S stick on their way down. So the pegs have a use. Whether Babbage meant them for this, we can’t prove.&lt;/p&gt;
+&lt;p&gt;What you see is made from the same shapes that do the work. Astra cut the finest version in 653 places and laid the outlines over the working ones. The largest difference it measured there was just under 0.0014 inch.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/wheels"&gt;Try the wheels&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Everything is open</title>
 <id>https://guyentract.com/analytical-engine/work#open</id>

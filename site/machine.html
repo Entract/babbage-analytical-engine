@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The machine – The Analytical Engine</title>
+<title>The carriage – The Analytical Engine</title>
 <meta name="description" content="Babbage’s carriage of 1836 with thirty storeys. Give it two numbers. Its parts push each other, and the result is read off the wheels.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://guyentract.com/analytical-engine/machine">
-<meta property="og:title" content="The machine – The Analytical Engine">
+<meta property="og:title" content="The carriage – The Analytical Engine">
 <meta property="og:description" content="Babbage’s carriage of 1836 with thirty storeys. Give it two numbers. Its parts push each other, and the result is read off the wheels.">
 <meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
 <meta property="og:url" content="https://guyentract.com/analytical-engine/machine">
@@ -23,15 +23,16 @@
 </head>
 <body>
 <a class="skip" href="#sum">Skip to the numbers</a>
-<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html" aria-current="page"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html" aria-current="page"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
 <div id="floor"><ol id="figures" aria-hidden="true"></ol>
   <div class="deck" hidden><div class="views" role="group" aria-label="Where to stand"><button type="button" data-view="near" aria-pressed="true">Close</button><button type="button" data-view="whole" aria-pressed="false">The whole tower</button><button type="button" data-view="above" aria-pressed="false">From above</button></div>
     <div class="time"><button type="button" id="play">Pause</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Where in the movement"><label><input type="checkbox" id="slow">Slowly</label></div></div>
 </div>
 <main class="panel">
-  <h1>The machine</h1>
+  <h1>The carriage</h1>
+  <p class="also">Also here: <a href="wheels.html">the number wheels</a></p>
   <p>Babbage’s carriage with thirty storeys, one for each digit. Give it two whole numbers of up to thirty digits. A program moves the shafts, and the parts push each other. The result is read off the wheels.</p>
-  <form id="sum" autocomplete="off">
+  <form id="sum" autocomplete="off" onsubmit="this.early=true;return false">
     <label class="hide" for="first">First number</label><input id="first" inputmode="numeric" value="123 456 789" enterkeyhint="next">
     <div class="signs" role="radiogroup" aria-label="What to do"><label><input type="radio" name="op" value="+" checked>Add</label><label><input type="radio" name="op" value="-">Take away</label></div>
     <label class="hide" for="second">Second number</label><input id="second" inputmode="numeric" value="987 654 321" enterkeyhint="go">

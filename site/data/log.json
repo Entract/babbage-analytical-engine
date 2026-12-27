@@ -1,8 +1,13 @@
 [
  {
   "day": "2026-12-27",
-  "next": "How the number wheels were joined to the carriage is the next question.",
+  "next": "How the number wheels and the carriage go together is the next question.",
   "entries": [
+   {
+    "id": "wheels",
+    "title": "Hand a number on yourself",
+    "short": "The number wheels can be tried on this site now."
+   },
    {
     "id": "open",
     "title": "Everything is open",

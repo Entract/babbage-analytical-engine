@@ -21,14 +21,14 @@
 </head>
 <body class="read">
 <a class="skip" href="#shows">Skip to the notes</a>
-<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html" aria-current="page">Notes</a></nav></header>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html" aria-current="page">Notes</a></nav></header>
 <main class="page">
   <h1>Notes</h1>
   <p class="lead">How the drawings were read, what we had to add, what we don’t know, and where everything comes from.</p>
   <nav class="contents" aria-label="On this page"><ul>
     <li><a href="#shows">What this shows, and what it doesn’t</a></li>
     <li><a href="#reading">How a drawing becomes a part</a></li>
-    <li><a href="#runs">How the machine runs</a></li>
+    <li><a href="#runs">How the machines run</a></li>
     <li><a href="#added">What we had to add</a></li>
     <li><a href="#open">What we don’t know</a></li>
     <li><a href="#who">Who does what</a></li>
@@ -38,8 +38,8 @@
   </ul></nav>
 
   <section id="shows" class="notes"><h2>What this shows, and what it doesn’t</h2>
-    <p>It shows that the shapes on Babbage’s drawings of 1836, with the small changes listed below, can bring the wheels to nought, add and take away. The shafts are moved from outside. From there on one part pushes the next, apart from a few rules that are on the same list.</p>
-    <p>It doesn’t show that they would run in metal. Friction, weight, the strength of the springs and wear are left out. And this is one mechanism of many. Most of the engine is still a plan.</p>
+    <p>It shows that two mechanisms made after Babbage’s drawings, as we read them, can do their work. In our trials the carriage of 1836 brings its wheels to nought, adds and takes away. The number wheels of 1837 hand a number to each other, also one place up or down. In both, a program moves the shafts and locks from outside, and from there on one part pushes the next. What we mainly had to choose, add or change is listed below. The full account is in the reports in <a href="#open-source">the repository</a>.</p>
+    <p>It doesn’t show that they would run in metal. Friction, weight, the strength of the springs and wear are left out. And these are two mechanisms of many. Most of the engine is still a plan.</p>
   </section>
 
   <section id="reading" class="notes"><h2>How a drawing becomes a part</h2>
@@ -50,7 +50,7 @@
     <p>At last the parts are pushed, turned and lifted as the engine would do it. If one doesn’t reach its neighbour, or runs into it, we look again: at the tracing, at how the sheets fit on each other, and at what we added ourselves.</p>
   </section>
 
-  <section id="runs" class="notes"><h2>How the machine runs</h2>
+  <section id="runs" class="notes"><h2>How the machines run</h2>
     <p>A program moves the shafts, so far up and so far round. The order follows the historian Allan Bromley’s account. The strokes and moments that he leaves open are ours. At each small step it looks which edge would enter which, and moves that part just out of the way. No line of it asks for a nine, a carry or a result.</p>
     <p>Then it had to pass these tests.</p>
     <table class="numbers"><tbody>
@@ -74,7 +74,7 @@
       <li>The parts that lift each other touch when they are at rest. On the drawing there is up to 0.03 inch between them. That is as closely as we can measure on it.</li>
       <li>At the lever and the lock a few heights aren’t drawn, so we chose them.</li>
     </ul>
-    <p>And this is ours in the movement:</p>
+    <p>And this is ours in its movement:</p>
     <ul>
       <li>The shafts are moved from outside. In the engine, cams would do it.</li>
       <li>At the very start, the small wheel is turned by a quarter of a degree, so that its teeth stand free of the pinion beside it.</li>
@@ -84,7 +84,21 @@
       <li>The collars on the shaft of the sectors are fixed to it, and push the lifted sectors down again. That fits the drawing, but we know no text that says so.</li>
       <li>The arms that push the wheels to nought rest half a degree back from where they are drawn. Otherwise they can catch a lug on their way down.</li>
     </ul>
-    <p>The colours are ours too: brass for what holds and passes on the digits, copper for the pins that pass a carry up, steel for what is driven from outside.</p>
+    <p>This is ours in the number wheels:</p>
+    <ul>
+      <li>Small wedges hold every number wheel at its digit between two moves. Bromley writes of levers for this, and that the drawings don’t show them.</li>
+      <li>What the pointed pegs are for. We let them line up the long wheels L before these change partners, and we chose when they come out again. In a trial without them, the long wheels S stuck on their way down after a number had been moved up. In another they stuck on their way up, before it had moved.</li>
+      <li>The shaft with the pegs rises by half an inch. The mark beside it says 0.55, but in our frame there is only room for 0.52.</li>
+      <li>Above the top storey there is the lower end of one more long wheel. In a trial without it, the top wheel S lost its place while it was raised, and missed its own wheel L by 0.27 degrees on the way down.</li>
+      <li>At the distances we measured, the teeth as we first read them bind. So those of the small wheels are thinner now, by up to 0.004 inch on each side, and the broad teeth of the long wheels by 0.001 inch.</li>
+      <li>The long wheel L has broad teeth at both ends, and the plan shows only one set of them clearly. We gave the other end the same teeth, and set the wheels at such angles that the teeth can enter.</li>
+      <li>The opening inside L is wider by about a thousandth of an inch all round. Otherwise the part that carries the pegs would touch it.</li>
+      <li>The points of the locking teeth are shorter by 0.023 inch. Otherwise they would run into the small wheels beside them.</li>
+      <li>On Plate 1 the arms and the lugs sit a little off the middle of the wheel. We moved both back to it, by about two hundredths of an inch.</li>
+      <li>Where the sheets show no outline, the plates of the frame end in a straight cut. The hidden backs of some parts are ours as well. One of them, a guide beside S, clears the teeth by only 0.0016 inch, and with a square back it would catch them.</li>
+      <li>Two of the sheets differ a little in the height of a storey. We used 3.7 inches for all of them.</li>
+    </ul>
+    <p>The colours are ours too: brass for the large wheels that hold and pass on the digits, copper for the small wheels, the wedges and the pins that pass a carry up, brown for the rods that lift the long wheels, and grey for the frame and most of the shafts.</p>
   </section>
 
   <section id="open" class="notes"><h2>What we don’t know</h2>
@@ -92,9 +106,10 @@
       <li>How the counterweight works inside its box, and how its catch lets go. The dashed lines don’t make it clear.</li>
       <li>What the comb of nine teeth inside each carry wheel is for. The arms on the shaft can rise into it, but we have found no text that says when.</li>
       <li>How the sectors get through the framing plate when they rise. On the print the opening lets their teeth through, but not the rim behind them.</li>
-      <li>How the number wheels were joined to the carriage. One side has 28 teeth, the other 32. At the distance that suits their size, the teeth as we read them bind.</li>
+      <li>Whether the number wheels and the carriage were meant for each other, and how they were joined. The 28 teeth of L on Plate 8 might drive the 32 of S on Plate 11. At the distance that suits their size, 3.75 inches, they bind as we read them. At 3.838 inches they turned in a trial.</li>
       <li>What the frame of the number wheels looks like as a whole. The sheets only show it cut open.</li>
-      <li>How much play Babbage meant his wheels to have. On these prints we can’t measure any.</li>
+      <li>How much play there was at the pegs that line up the long wheels. With a ten-thousandth of an inch all round, one of our trials already jams.</li>
+      <li>How much play Babbage meant his wheels to have. We can measure the gaps in our model, but these prints don’t tell us what he intended.</li>
     </ul>
     <p>If you can answer one of these, <a href="https://guyentract.com/">we would like to hear from you</a>.</p>
   </section>

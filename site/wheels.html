@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The number wheels – The Analytical Engine</title>
+<meta name="description" content="Four numbers on one column of wheels, after Babbage’s drawings of 1837. Hand one of them on, or move it up or down by one place.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/wheels">
+<meta property="og:title" content="The number wheels – The Analytical Engine">
+<meta property="og:description" content="Four numbers on one column of wheels, after Babbage’s drawings of 1837. Hand one of them on, or move it up or down by one place.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share-wheels.jpg">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/wheels">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/machine.css">
+<link rel="stylesheet" href="css/wheels.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="js/stage.js">
+<link rel="modulepreload" href="js/machine.js">
+</head>
+<body>
+<a class="skip" href="#hand">Skip to the numbers</a>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html" aria-current="true"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<div id="floor"><div id="beside" aria-hidden="true"></div>
+  <div class="deck" hidden><div class="views" role="group" aria-label="Where to stand"><button type="button" data-view="front" aria-pressed="true"><span class="long">From the front</span><span class="short">Front</span></button><button type="button" data-view="behind" aria-pressed="false"><span class="long">From behind</span><span class="short">Behind</span></button><button type="button" data-view="above" aria-pressed="false"><span class="long">From above</span><span class="short">Above</span></button><button type="button" data-view="both" aria-pressed="false" hidden><span class="long">With the carriage</span><span class="short">Both machines</span></button></div>
+    <div class="time"><button type="button" id="play">Pause</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Where in the movement"><label><input type="checkbox" id="slow">Slowly</label></div></div>
+</div>
+<main class="panel">
+  <h1>The number wheels</h1>
+  <p class="also">Also here: <a href="machine.html">the carriage</a></p>
+  <p>Every storey has four number wheels, so this column holds four numbers. Choose which wheels give theirs, and which take it. A program moves the shafts, and the parts push each other. The wheels that give end at nought. Press again, and the two change places.</p>
+  <form id="hand" autocomplete="off" onsubmit="this.early=true;return false">
+    <fieldset class="sets"><legend class="hide">Which wheels give their number, and which take it</legend>
+      <span class="head">gives</span><span></span><span></span><span class="head">takes</span>
+      <label class="pick"><input type="radio" name="from" value="4"><span class="hide">The top wheels give</span></label><label class="set" for="n4">Top</label><input id="n4" inputmode="numeric" value="00000" aria-label="Number on the top wheels"><label class="pick"><input type="radio" name="to" value="4" checked><span class="hide">The top wheels take</span></label>
+      <label class="pick"><input type="radio" name="from" value="3"><span class="hide">The third wheels give</span></label><label class="set" for="n3">Third</label><input id="n3" inputmode="numeric" value="00000" aria-label="Number on the third wheels"><label class="pick"><input type="radio" name="to" value="3"><span class="hide">The third wheels take</span></label>
+      <label class="pick"><input type="radio" name="from" value="2"><span class="hide">The second wheels give</span></label><label class="set" for="n2">Second</label><input id="n2" inputmode="numeric" value="00000" aria-label="Number on the second wheels"><label class="pick"><input type="radio" name="to" value="2"><span class="hide">The second wheels take</span></label>
+      <label class="pick"><input type="radio" name="from" value="1" checked><span class="hide">The lowest wheels give</span></label><label class="set" for="n1">Lowest</label><input id="n1" inputmode="numeric" value="08473" aria-label="Number on the lowest wheels"><label class="pick"><input type="radio" name="to" value="1"><span class="hide">The lowest wheels take</span></label>
+    </fieldset>
+    <div class="signs" role="radiogroup" aria-label="Which way"><label><input type="radio" name="up" value="1" checked><span class="long">One place up</span><span class="short">Up</span></label><label><input type="radio" name="up" value="0"><span class="long">Straight across</span><span class="short">Across</span></label><label><input type="radio" name="up" value="-1"><span class="long">One place down</span><span class="short">Down</span></label></div>
+    <p id="wrong" role="alert"></p>
+    <div class="go"><button class="plate" id="go">Hand it on</button><button type="button" id="clear">Bring it to nought</button><button type="button" id="any">Any numbers</button></div>
+  </form>
+  <div id="result"><p id="verdict" role="status"></p></div>
+  <section id="now" hidden><h2 id="nowtitle"></h2><p id="nowtext"></p><p id="nowfact"></p></section>
+  <section><h2>They add, but they don’t carry</h2><p>If the wheels that take a number aren’t empty, the two numbers are added, digit by digit. But when a wheel passes nine, the next one isn’t told. Babbage’s own example was 8473 and 1528.</p><div class="go"><button type="button" id="example">Hand 8473 to 1528</button></div></section>
+  <section><h2>Break something</h2><p>Some parts look as if one could do without them. Take them out, and see what they are good for.</p><ul class="changes" id="changes"></ul></section>
+  <section><h2>What is real here</h2><p>The number wheels, the small and the long ones beside them and the frame were read from ten of Babbage’s drawings. You set the digits. After that, no line of the program moves one. It turns and lifts the shafts and pushes the wedges in, and the arms, lugs, teeth and pegs pass that on. The sentence under the numbers checks the result by itself, afterwards.</p><p>Babbage’s levers that hold the wheels aren’t on these drawings. The wedges in their place are ours. Friction, weight and wear are left out, so this doesn’t show that it would run in metal. <a href="notes.html#added">What we had to add</a></p><p>Five storeys stand here. The drawings were for thirty. <a href="drawings.html#plate-08">The drawing it stands on</a></p></section>
+</main>
+<script type="module" src="js/wheels.js"></script>
+</body>
+</html>
