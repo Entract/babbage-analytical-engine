@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The drawings – The Analytical Engine</title>
+<meta name="description" content="Babbage’s own drawings of the Analytical Engine from 1836 to 1840. Touch a part, and it says how we read it.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/drawings">
+<meta property="og:title" content="The drawings – The Analytical Engine">
+<meta property="og:description" content="Babbage’s own drawings of the Analytical Engine from 1836 to 1840. Touch a part, and it says how we read it.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/drawings">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawings.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body class="read">
+<a class="skip" href="#sheets">Skip to the sheets</a>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html" aria-current="page"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<main id="sheets" class="page">
+  <h1>The drawings</h1>
+  <p class="lead">Thirteen plates from the book that Babbage’s son Henry published in 1889, and the general plan of 1840. The shapes of everything that works on this site were traced from them. For the movements we also needed other prints, written accounts and many trials.</p>
+  <p class="lead">Open a sheet and touch a part, and it says how we read it. Only the general plan and Plate 12 have no tracing yet.</p>
+  <section data-set="engine"><h2>The whole engine, 1840</h2></section>
+  <section data-set="carriage"><h2>Carrying the tens, 1836</h2><p>Babbage called this mechanism the carriage. Our model of it brings its wheels to nought, adds and takes away.</p></section>
+  <section data-set="wheels"><h2>The wheels that hold the numbers, 1837</h2><p>A column of them holds four numbers. They work too, but they aren’t joined to the carriage yet. We have found no drawing that shows how they were to be joined.</p><p>Astra traced Plates 1 to 10. Claude measured teeth, heights and distances on them without seeing that. Wherever both could count the teeth, they agree.</p></section>
+  <section data-set="hand"><h2>Handing a number on, 1837</h2><p>The same wheels move a number one place up or down. That makes it ten times as large, or a tenth, as long as no digit falls off the end.</p></section>
+  <section class="missing"><h2>What isn’t here</h2>
+    <p>About 300 large drawings and some 2,200 sheets of notes are kept by the Science Museum in London. We know them from descriptions and small pictures only.</p>
+    <p>These would help most: A/041 with M/011 to 013 for the carriage, A/048 and A/051 for the wheels that hold the numbers, and A/092 for the later carriage.</p>
+    <p><a href="notes.html#sources">All our sources</a></p></section>
+</main>
+<section id="viewer" hidden aria-label="One sheet">
+  <div class="bench"></div>
+  <div class="about">
+    <p class="back"><a href="drawings.html" id="all">All drawings</a></p>
+    <h2 id="title" tabindex="-1"></h2>
+    <p id="text"></p>
+    <p class="small" id="facts"></p>
+    <fieldset id="layers"><legend class="hide">What to show</legend></fieldset>
+    <div id="part" aria-live="polite"></div>
+    <div id="parts"></div>
+    <p class="turn"><a id="before"></a><a id="after"></a></p>
+  </div>
+  <p id="tip" hidden></p>
+</section>
+<script type="module" src="js/drawings.js"></script>
+</body>
+</html>

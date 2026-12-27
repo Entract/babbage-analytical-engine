@@ -1,0 +1,288 @@
+[
+ {
+  "what": "nothing",
+  "sum": "0111111-1",
+  "predicted": [
+   "0000000",
+   "0111111",
+   "0111110"
+  ],
+  "nought": "0000000",
+  "first": "0111111",
+  "read": "0111110"
+ },
+ {
+  "what": "arms t and loose pins one digit on: it borrows at one",
+  "sum": "0111111-1",
+  "predicted": [
+   "0000000",
+   "0111111",
+   "9000000"
+  ],
+  "nought": "0000000",
+  "first": "0111111",
+  "read": "9000000"
+ },
+ {
+  "what": "the same, and a nought is an ordinary digit now",
+  "sum": "100000-1",
+  "predicted": [
+   "000000",
+   "100000",
+   "100009"
+  ],
+  "nought": "000000",
+  "first": "100000",
+  "read": "100009"
+ },
+ {
+  "what": "only the arms t one digit on: 1 - 1 borrows, the noughts pass it on",
+  "sum": "000001-1",
+  "predicted": [
+   "000000",
+   "000001",
+   "999990"
+  ],
+  "nought": "000000",
+  "first": "000001",
+  "read": "999990"
+ },
+ {
+  "what": "t, r and pins set back by one digit, adding: it carries at eight",
+  "sum": "088888+1",
+  "predicted": [
+   "000000",
+   "088888",
+   "199999"
+  ],
+  "nought": "000000",
+  "first": "088888",
+  "read": "199999"
+ },
+ {
+  "what": "the same, taking away: it borrows at nine",
+  "sum": "199999-1",
+  "predicted": [
+   "000000",
+   "199999",
+   "088888"
+  ],
+  "nought": "000000",
+  "first": "199999",
+  "read": "088888"
+ },
+ {
+  "what": "lugs s one digit on: nought for taking away becomes one",
+  "sum": "100000-1",
+  "predicted": [
+   "111111",
+   "211111",
+   "211110"
+  ],
+  "stop": "u rises step 1048 storey 0 F_finger[0] at 161.50000\u00b0 trapped against F_inner[1] at 160.23011\u00b0"
+ },
+ {
+  "what": "the same, adding: these lugs aren't used",
+  "sum": "099999+1",
+  "predicted": [
+   "000000",
+   "099999",
+   "100000"
+  ],
+  "nought": "000000",
+  "first": "099999",
+  "read": "100000"
+ },
+ {
+  "what": "both rows of lugs one digit on: nought becomes one",
+  "sum": "100000-1",
+  "predicted": [
+   "111111",
+   "211111",
+   "211110"
+  ],
+  "nought": "111111",
+  "first": "211111",
+  "read": "211110"
+ },
+ {
+  "what": "the same, adding: every digit of the first number is one too high",
+  "sum": "099999+1",
+  "predicted": [
+   "111111",
+   "100000",
+   "100001"
+  ],
+  "nought": "111111",
+  "first": "100000",
+  "read": "100001"
+ },
+ {
+  "what": "lugs a one digit back: nought for adding becomes nine",
+  "sum": "000000+0",
+  "predicted": [
+   "999999",
+   "999999",
+   "999999"
+  ],
+  "nought": "999999",
+  "first": "999999",
+  "read": "999999"
+ },
+ {
+  "what": "arms u too short to reach the lugs: the old number stays",
+  "sum": "000000+1",
+  "predicted": [
+   "170859",
+   "170859",
+   "170860"
+  ],
+  "nought": "170859",
+  "first": "170859",
+  "read": "170860"
+ },
+ {
+  "what": "the same, taking away: the other row stands one digit higher",
+  "sum": "000000-1",
+  "predicted": [
+   "281960",
+   "281960",
+   "281959"
+  ],
+  "nought": "281960",
+  "first": "281960",
+  "read": "281959"
+ },
+ {
+  "what": "no arms t: nothing is borrowed",
+  "sum": "100000-1",
+  "predicted": [
+   "000000",
+   "100000",
+   "100009"
+  ],
+  "nought": "000000",
+  "first": "100000",
+  "read": "100009"
+ },
+ {
+  "what": "no arms t, adding: they aren't used",
+  "sum": "099999+1",
+  "predicted": [
+   "000000",
+   "099999",
+   "100000"
+  ],
+  "nought": "000000",
+  "first": "099999",
+  "read": "100000"
+ },
+ {
+  "what": "no blocks r: nothing is carried",
+  "sum": "099999+1",
+  "predicted": [
+   "000000",
+   "099999",
+   "099990"
+  ],
+  "nought": "000000",
+  "first": "099999",
+  "read": "099990"
+ },
+ {
+  "what": "no blocks r, taking away: they aren't used",
+  "sum": "100000-1",
+  "predicted": [
+   "000000",
+   "100000",
+   "099999"
+  ],
+  "nought": "000000",
+  "first": "100000",
+  "read": "099999"
+ },
+ {
+  "what": "no prong k: nothing is borrowed",
+  "sum": "100000-1",
+  "predicted": [
+   "000000",
+   "100000",
+   "100009"
+  ],
+  "nought": "000000",
+  "first": "100000",
+  "read": "100009"
+ },
+ {
+  "what": "no prong k, adding: it isn't used",
+  "sum": "099999+1",
+  "predicted": [
+   "000000",
+   "099999",
+   "100000"
+  ],
+  "nought": "000000",
+  "first": "099999",
+  "read": "100000"
+ },
+ {
+  "what": "no prong m: nothing is carried",
+  "sum": "099999+1",
+  "predicted": [
+   "000000",
+   "099999",
+   "099990"
+  ],
+  "nought": "000000",
+  "first": "099999",
+  "read": "099990"
+ },
+ {
+  "what": "storeys .05 inch too far apart: five carries get through",
+  "sum": "00099999+1",
+  "predicted": [
+   "00000000",
+   "00099999",
+   "00100000"
+  ],
+  "nought": "00000000",
+  "first": "00099999",
+  "read": "00100000"
+ },
+ {
+  "what": "the same, the sixth is lifted by .264 only, less than .3",
+  "sum": "00999999+1",
+  "predicted": [
+   "00000000",
+   "00999999",
+   "00000000"
+  ],
+  "nought": "00000000",
+  "first": "00999999",
+  "read": "00000000"
+ },
+ {
+  "what": "the same, taking away",
+  "sum": "01000000-1",
+  "predicted": [
+   "00000000",
+   "01000000",
+   "01999999"
+  ],
+  "nought": "00000000",
+  "first": "01000000",
+  "read": "01999999"
+ },
+ {
+  "what": "the sector shaft turns by two digits instead of one",
+  "sum": "100000-1",
+  "predicted": [
+   "000000",
+   "100000",
+   "988889"
+  ],
+  "nought": "000000",
+  "first": "100000",
+  "read": "988889"
+ }
+]

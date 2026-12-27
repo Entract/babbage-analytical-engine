@@ -1,0 +1,77 @@
+{
+  "seed": 183704,
+  "chain": [
+    {
+      "settings": {
+        "hold": "none"
+      },
+      "pass": 1,
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "maxError": 0.1085819,
+      "first": {
+        "from": 2,
+        "to": 3,
+        "up": 1,
+        "error": "raise S at step 562 (0.000,0.000,0.157,0.000): Square ends S0 / L1 miss by -0.23172 degrees"
+      },
+      "motions": 4350
+    },
+    {
+      "settings": {
+        "hold": "none",
+        "pegging": true
+      },
+      "pass": 7,
+      "counts": [
+        2,
+        2,
+        3
+      ],
+      "maxError": 0.7264164,
+      "first": {
+        "from": 3,
+        "to": 2,
+        "up": -1,
+        "error": "select wheels at step 4778 (-0.240,0.240,0.470,0.000): S1 against driven G1"
+      },
+      "motions": 26201
+    },
+    {
+      "settings": {
+        "hold": "ours",
+        "pegging": false
+      },
+      "pass": 1,
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "maxError": 0,
+      "first": {
+        "from": 2,
+        "to": 3,
+        "up": 1,
+        "error": "raise S at step 642 (0.000,0.000,0.157,0.000): Square ends S0 / L1 miss by -0.23172 degrees"
+      },
+      "motions": 4341
+    },
+    {
+      "settings": {
+        "hold": "ours"
+      },
+      "pass": 1000,
+      "counts": [
+        284,
+        433,
+        283
+      ],
+      "maxError": 0,
+      "motions": 3641904
+    }
+  ]
+}

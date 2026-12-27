@@ -1,0 +1,97 @@
+{
+  "seed": 183704,
+  "pairs": {
+    "1 to 2": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "1 to 3": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "1 to 4": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "2 to 1": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    },
+    "2 to 3": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "2 to 4": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "3 to 1": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    },
+    "3 to 2": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    },
+    "3 to 4": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.4073555
+    },
+    "4 to 1": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    },
+    "4 to 2": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    },
+    "4 to 3": {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.6180333
+    }
+  },
+  "up": {
+    "pass": 500,
+    "total": 500,
+    "takeup": 0.4073555
+  },
+  "down": {
+    "pass": 500,
+    "total": 500,
+    "takeup": 0.6180333
+  },
+  "clears": [
+    {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.2934817
+    },
+    {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.2934817
+    },
+    {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.2934817
+    },
+    {
+      "pass": 100,
+      "total": 100,
+      "takeup": 0.2934817
+    }
+  ]
+}

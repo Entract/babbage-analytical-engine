@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The anticipating carry · Analytical Engine</title>
+<link rel="icon" href="data:,">
+<style>/*STYLES*/</style>
+<script type="importmap">/*MODULES*/</script>
+<!-- THREE_LICENSE -->
+</head>
+<body>
+<main>
+<section class="studio" aria-label="Interactive mechanism">
+  <div class="drawing" id="drawing">
+    <div class="orbit"></div><canvas id="model" aria-label="Drag to rotate. Use the plus and minus buttons to zoom."></canvas>
+    <svg id="notes" aria-hidden="true"></svg>
+    <div id="error" role="alert"></div>
+  </div>
+  <div class="toolbar">
+    <nav aria-label="Views"><button id="whole" aria-pressed="true">Carriage</button><button id="detail">Hundreds</button><button id="gears">Transfer</button></nav>
+    <div class="tools"><button id="zoomOut" aria-label="Zoom out">−</button><button id="home" aria-label="Reset camera"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7V2H7M13 2H18V7M18 13V18H13M7 18H2V13"/><circle cx="10" cy="10" r="3"/></svg></button><button id="zoomIn" aria-label="Zoom in">+</button></div>
+  </div>
+  <div class="under"><span id="hint">Drag to rotate</span><button id="plates" aria-pressed="true">Hide plates</button></div>
+  <div class="time">
+    <div class="phase"><strong id="phase">Ready</strong><span id="degrees">0°</span></div>
+    <input id="line" type="range" min="0" max="3600" value="0" step="1" aria-label="Crank angle">
+    <div class="steps"><button data-at=".29">Transfer</button><button data-at=".51">Lift</button><button data-at=".64">Hold</button><button data-at=".81">Turn</button><button data-at="1">Finish</button></div>
+  </div>
+</section>
+<section class="panel">
+  <div class="eyebrow"><svg viewBox="0 0 40 40" width="31" height="31" fill="none" stroke="currentColor"><circle cx="20" cy="20" r="16" stroke-width="6" stroke-dasharray="3.15 3.13"/><circle cx="20" cy="20" r="13" stroke-width="2"/><circle cx="20" cy="20" r="4" stroke-width="2"/><path d="M20 6v10m0 8v10M6 20h10m8 0h10M10 10l7 7m6 6 7 7M10 30l7-7m6-6 7-7" stroke-width="2"/></svg> Analytical Engine <div class="modes"><button id="plus" aria-pressed="true">Add</button><button id="minus" aria-pressed="false">Subtract</button><button id="times" aria-pressed="false">Multiply</button></div></div>
+  <h1>The anticipating <em>carry</em></h1>
+  <p class="lead">One arm strikes a warning. A row of loose slugs can then lift all the sectors in a single stroke.</p>
+  <div class="experiment">
+    <div class="row"><label for="a">Starting wheels</label><button id="example">99999 + 1 ↺</button></div>
+    <div class="inputs"><input id="a" value="99999" inputmode="numeric" maxlength="5" aria-label="First number"><b id="operator">+</b><input id="b" value="1" inputmode="numeric" maxlength="5" aria-label="Number to add"></div>
+    <label class="fault" id="fault"><input id="slug" type="checkbox" role="switch"><i></i><span id="faultLabel">Remove the hundreds slug</span></label>
+    <div id="program" hidden></div>
+  </div>
+  <div class="result">
+    <div class="row"><label id="readingLabel" for="wheels">Wheel reading</label><span id="status">At rest</span></div>
+    <output id="wheels" aria-live="off">099999</output>
+    <p id="caption">Turn the handle, or press Play to begin.</p>
+  </div>
+  <div class="actions">
+    <div>
+      <button id="play"><span>▶</span> Play turn</button>
+      <button id="reset">↺ &nbsp; Reset</button>
+    </div>
+    <div id="handle" title="Drag to turn, tap to advance 30°, or use the arrow keys" tabindex="0" role="slider" aria-label="Turn handle clockwise" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0"><svg viewBox="-80 -80 160 160" style="display:block;width:100%;pointer-events:none">
+      <defs>
+        <radialGradient id="wood" cx=".28" cy=".2"><stop stop-color="#b07949"/><stop offset=".46" stop-color="#64351e"/><stop offset="1" stop-color="#291812"/></radialGradient>
+        <linearGradient id="brass" x2=".8" y2=".75"><stop stop-color="#794722"/><stop offset=".28" stop-color="#e1ae62"/><stop offset=".47" stop-color="#ffde93"/><stop offset=".7" stop-color="#be8843"/><stop offset="1" stop-color="#6f4219"/></linearGradient>
+      </defs>
+      <circle r="71" stroke="#997848" fill="none" opacity=".6"/><circle r="65" stroke="#997848" fill="none" stroke-width="6" stroke-dasharray="1 5.38"/>
+      <circle r="55" fill="#16383b" stroke="#ba8b4e" stroke-width="2"/>
+      <path d="M-39 14A42 42 0 0 1 -8 -41L-12 -45M-8 -41L-10 -35" stroke="#efd6a0" stroke-width="2" fill="none"/>
+      <g id="arm"><rect x="-9" y="-55" width="18" height="63" rx="8" fill="url(#brass)"/><circle r="17" fill="url(#brass)" stroke="#794722"/><circle r="8" fill="#554331" stroke="#e9c678"/><path d="M-5 3L5 -3" stroke="#211914" stroke-width="2.5"/><circle cy="-51" r="17" fill="url(#wood)" stroke="#9c6836" stroke-width="2"/></g>
+    </svg></div>
+  </div>
+  <footer>Our own shapes, after Allan Bromley's explanation. Not measured on Babbage's drawings.</footer>
+</section>
+</main>
+<script type="module">/*VIEW*/</script>
+</body></html>

@@ -1,0 +1,170 @@
+[
+ {
+  "sums": "099999+1",
+  "read": "100000",
+  "positions": 109,
+  "hits": {
+   "E_springs[4] / E_detent[0]": 11,
+   "E_springs[5] / E_detent[0]": 85,
+   "C_drum[5] / trip[0]": 20
+  },
+  "worst": {
+   "E_springs[4] / E_detent[0]": [
+    0.019,
+    0.128,
+    [
+     1.38,
+     -3.42
+    ],
+    "S turns",
+    "meant"
+   ],
+   "E_springs[5] / E_detent[0]": [
+    0.023,
+    0.128,
+    [
+     2.62,
+     -3.32
+    ],
+    "S turns",
+    "meant"
+   ],
+   "C_drum[5] / trip[0]": [
+    0.175,
+    0.013,
+    [
+     3.68,
+     -2.21
+    ],
+    "E rises",
+    ""
+   ]
+  }
+ },
+ {
+  "sums": "374958+625043",
+  "read": "000001",
+  "positions": 160,
+  "hits": {
+   "E_springs[4] / E_detent[0]": 11,
+   "E_springs[5] / E_detent[0]": 127,
+   "C_drum[5] / trip[0]": 15
+  },
+  "worst": {
+   "E_springs[4] / E_detent[0]": [
+    0.019,
+    0.128,
+    [
+     1.38,
+     -3.41
+    ],
+    "S turns",
+    "meant"
+   ],
+   "E_springs[5] / E_detent[0]": [
+    0.023,
+    0.128,
+    [
+     2.61,
+     -3.34
+    ],
+    "S turns",
+    "meant"
+   ],
+   "C_drum[5] / trip[0]": [
+    0.175,
+    0.093,
+    [
+     3.68,
+     -2.21
+    ],
+    "E rises",
+    ""
+   ]
+  }
+ },
+ {
+  "sums": "587264+319846+92890",
+  "read": "000000",
+  "positions": 382,
+  "hits": {
+   "E_springs[5] / E_detent[0]": 580,
+   "E_springs[4] / E_detent[0]": 55,
+   "C_drum[5] / trip[0]": 27
+  },
+  "worst": {
+   "E_springs[5] / E_detent[0]": [
+    0.023,
+    0.128,
+    [
+     2.62,
+     -3.33
+    ],
+    "S turns",
+    "meant"
+   ],
+   "E_springs[4] / E_detent[0]": [
+    0.019,
+    0.128,
+    [
+     1.38,
+     -3.41
+    ],
+    "S turns",
+    "meant"
+   ],
+   "C_drum[5] / trip[0]": [
+    0.175,
+    0.113,
+    [
+     3.68,
+     -2.21
+    ],
+    "E rises",
+    ""
+   ]
+  }
+ },
+ {
+  "sums": "808917+93184",
+  "read": "902101",
+  "positions": 191,
+  "hits": {
+   "E_springs[4] / E_detent[0]": 33,
+   "E_springs[5] / E_detent[0]": 472,
+   "C_drum[5] / trip[0]": 15
+  },
+  "worst": {
+   "E_springs[4] / E_detent[0]": [
+    0.019,
+    0.128,
+    [
+     1.38,
+     -3.42
+    ],
+    "S turns",
+    "meant"
+   ],
+   "E_springs[5] / E_detent[0]": [
+    0.023,
+    0.128,
+    [
+     2.62,
+     -3.32
+    ],
+    "S turns",
+    "meant"
+   ],
+   "C_drum[5] / trip[0]": [
+    0.175,
+    0.113,
+    [
+     3.68,
+     -2.21
+    ],
+    "E rises",
+    ""
+   ]
+  }
+ }
+]

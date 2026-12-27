@@ -1,0 +1,452 @@
+[
+ {
+  "what": "nothing",
+  "sum": "099999+1",
+  "predicted": "100000",
+  "read": "100000",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "nothing",
+  "sum": "088888+1",
+  "predicted": "088889",
+  "read": "088889",
+  "pins": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "blocks and loose pins set back by one digit: it carries at eight",
+  "sum": "088888+1",
+  "predicted": "199999",
+  "read": "199999",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "the same, and nine is an ordinary digit now",
+  "sum": "099999+1",
+  "predicted": "099990",
+  "read": "099990",
+  "pins": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "only the blocks set back",
+  "sum": "088888+1",
+  "predicted": "088899",
+  "read": "088899",
+  "pins": [
+   0.564,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "only the blocks set back, nines above",
+  "sum": "099998+1",
+  "predicted": "100009",
+  "read": "100009",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "only the loose pins set back: the eights pass the carry on",
+  "sum": "088889+1",
+  "predicted": "199990",
+  "read": "199990",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "only the loose pins set back: the nines no longer do",
+  "sum": "099999+1",
+  "predicted": "099900",
+  "read": "099900",
+  "pins": [
+   0.564,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "loose pins .05 inch too short: loses a little at each storey",
+  "sum": "099999+1",
+  "predicted": "099000",
+  "read": "099000",
+  "pins": [
+   0.564,
+   0.514,
+   0.464,
+   0.414,
+   0.364,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "loose pins .3 inch too short",
+  "sum": "099999+1",
+  "predicted": "099900",
+  "read": "099900",
+  "pins": [
+   0.564,
+   0.264,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "storeys .05 inch too far apart",
+  "sum": "099999+1",
+  "predicted": "099900",
+  "read": "099900",
+  "pins": [
+   0.564,
+   0.514,
+   0.464,
+   0.414,
+   0.364,
+   0
+  ],
+  "sectors": [
+   0,
+   0.649,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0.049,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "sectors without teeth",
+  "sum": "099999+1",
+  "predicted": "099990",
+  "read": "099990",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "lug two inches aside, the warning finds nothing to lift",
+  "sum": "099999+1",
+  "predicted": "099990",
+  "read": "099990",
+  "pins": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "the arm of the lever half an inch shorter, the block misses it",
+  "sum": "099999+1",
+  "predicted": "099990",
+  "read": "099990",
+  "pins": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sectors": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "what": "the sector shaft turns by two digits instead of one",
+  "sum": "099999+1",
+  "predicted": "211110",
+  "read": "211110",
+  "pins": [
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0.564,
+   0
+  ],
+  "sectors": [
+   0,
+   0.599,
+   0.599,
+   0.599,
+   0.599,
+   0.599
+  ],
+  "down": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+]

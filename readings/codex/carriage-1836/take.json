@@ -1,0 +1,15 @@
+{
+  "count": 500,
+  "correct": 500,
+  "negative": 250,
+  "adds": 0,
+  "clearFailures": 0,
+  "entryFailures": 0,
+  "topErrors": 0,
+  "warnings": 0,
+  "jams": 0,
+  "worstZero": 0.4368,
+  "worstStep": 0.1875,
+  "firstJam": null,
+  "firstWrong": null
+}

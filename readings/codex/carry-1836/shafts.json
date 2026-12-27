@@ -1,0 +1,143 @@
+{
+  "P 0": {
+    "working": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "square": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "rigid": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    }
+  },
+  "P 0.25": {
+    "working": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "square": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "rigid": {
+      "read": "099999",
+      "turnP": 25.47705,
+      "turnD": 0,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    }
+  },
+  "P 0.45": {
+    "working": {
+      "read": "100000",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0.564,
+      "raised": 5
+    },
+    "square": {
+      "read": "100000",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0.564,
+      "raised": 5
+    },
+    "rigid": {
+      "stop": "S turns step 259 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "N 0": {
+    "working": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "square": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    },
+    "rigid": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": 0,
+      "pin": 0,
+      "raised": 0
+    }
+  },
+  "E 0": {
+    "working": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0,
+      "raised": 0
+    },
+    "square": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0,
+      "raised": 0
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "G 0": {
+    "working": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0.564,
+      "raised": 5
+    },
+    "square": {
+      "read": "099990",
+      "turnP": 25.47705,
+      "turnD": -17.91872,
+      "warning": -18.826,
+      "pin": 0.564,
+      "raised": 5
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  }
+}

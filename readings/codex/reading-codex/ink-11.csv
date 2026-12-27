@@ -1,0 +1,98 @@
+component,x,y,width,height,pixels,reading
+93,1537,1200,22,51,537,solid index beside D
+85,917,1138,35,69,368,H direction arrow
+4,1258,289,56,26,293,A direction arrow
+77,807,1073,48,46,281,F direction arrow
+56,672,970,52,14,239,F direction arrow
+45,344,929,29,19,219,printed page number 250
+13,1286,714,63,43,217,D direction arrow
+47,1857,947,74,9,194,P direction arrow
+95,1868,1280,58,11,192,P direction arrow
+36,344,888,30,17,178,printed page number 250
+6,1797,424,13,44,177,E direction arrow
+75,2537,1056,10,55,173,S direction arrow
+8,1997,642,19,45,168,G direction arrow
+42,344,908,29,17,160,printed page number 250
+79,2132,1101,14,55,157,S direction arrow
+12,2122,674,11,41,155,G direction arrow
+16,1305,743,48,35,142,D direction arrow
+5,1637,385,14,40,140,E direction arrow
+50,1419,949,26,10,123,D direction arrow
+46,1383,938,32,18,78,D direction arrow
+67,1711,1020,8,17,27,second flank visible at D / P mesh
+78,2072,1080,9,6,26,"P / hidden S teeth, short remnant"
+70,1676,1036,5,11,24,second flank visible at D / P mesh
+35,2496,882,8,6,23,S hidden tooth or bearing bridge dash
+62,1179,986,4,7,22,"dash near K crossing D, ownership uncertain"
+43,2533,916,7,6,21,S hidden tooth or bearing bridge dash
+87,1429,1152,9,3,21,D rear projection dash
+61,1194,977,7,5,18,"dash near K crossing D, ownership uncertain"
+21,2357,779,4,6,17,S hidden tooth or bearing bridge dash
+30,1155,866,5,6,17,"dash near K crossing D, ownership uncertain"
+60,1181,977,4,6,17,"dash near K crossing D, ownership uncertain"
+33,1164,878,6,6,16,"dash near K crossing D, ownership uncertain"
+25,1127,814,4,6,14,"dash near K crossing D, ownership uncertain"
+29,1146,852,4,6,14,"dash near K crossing D, ownership uncertain"
+49,1274,949,4,5,14,"D inner or obscured course, unresolved fragment"
+52,1143,958,6,3,14,"dash near K crossing D, ownership uncertain"
+65,1169,990,6,3,14,"dash near K crossing D, ownership uncertain"
+34,1131,880,4,5,13,"dash near K crossing D, ownership uncertain"
+69,1540,1036,5,3,13,"D inner or obscured course, unresolved fragment"
+92,2070,1190,6,4,13,"P / hidden S teeth, short remnant"
+19,1707,755,6,4,12,hidden outline at moving wire
+89,1438,1172,4,4,12,D rear projection dash
+81,1388,1123,3,4,11,D rear projection dash
+83,1256,1133,3,7,10,"D inner or obscured course, unresolved fragment"
+23,1535,788,4,3,9,"D inner or obscured course, unresolved fragment"
+26,1092,822,3,6,8,"dash near K crossing D, ownership uncertain"
+38,1143,891,4,3,8,"dash near K crossing D, ownership uncertain"
+48,1700,948,3,4,8,"D inner or obscured course, unresolved fragment"
+58,2486,973,3,3,8,S hidden tooth or bearing bridge dash
+80,1414,1108,3,4,8,D rear projection dash
+22,2355,787,2,5,7,S hidden tooth or bearing bridge dash
+51,1526,952,3,3,7,"D inner or obscured course, unresolved fragment"
+59,1239,976,3,4,7,"D inner or obscured course, unresolved fragment"
+74,1444,1050,4,3,7,"D inner or obscured course, unresolved fragment"
+84,1391,1135,4,2,6,"isolated fleck or stroke fringe, unresolved"
+96,2318,1398,2,5,6,"isolated fleck or stroke fringe, unresolved"
+97,2314,1406,3,3,6,"isolated fleck or stroke fringe, unresolved"
+31,2499,867,2,3,5,"isolated fleck or stroke fringe, unresolved"
+55,1184,967,3,2,5,"isolated fleck or stroke fringe, unresolved"
+90,1289,1173,2,4,5,"isolated fleck or stroke fringe, unresolved"
+15,1708,742,3,3,4,"isolated fleck or stroke fringe, unresolved"
+40,1661,894,2,3,4,"isolated fleck or stroke fringe, unresolved"
+73,1384,1046,2,3,4,"isolated fleck or stroke fringe, unresolved"
+94,1109,1263,2,4,4,"isolated fleck or stroke fringe, unresolved"
+9,1712,658,3,2,3,"isolated fleck or stroke fringe, unresolved"
+41,2471,901,2,2,3,"isolated fleck or stroke fringe, unresolved"
+53,1137,959,2,2,3,"isolated fleck or stroke fringe, unresolved"
+86,1397,1139,2,2,3,"isolated fleck or stroke fringe, unresolved"
+7,1748,573,2,1,2,"isolated fleck or stroke fringe, unresolved"
+10,1902,659,2,1,2,"isolated fleck or stroke fringe, unresolved"
+32,1122,870,2,2,2,"isolated fleck or stroke fringe, unresolved"
+37,1173,888,1,2,2,"isolated fleck or stroke fringe, unresolved"
+44,2544,927,1,2,2,"isolated fleck or stroke fringe, unresolved"
+54,1347,966,2,2,2,"isolated fleck or stroke fringe, unresolved"
+57,1244,973,1,2,2,"isolated fleck or stroke fringe, unresolved"
+63,1117,987,2,1,2,"isolated fleck or stroke fringe, unresolved"
+64,1127,987,2,1,2,"isolated fleck or stroke fringe, unresolved"
+72,1709,1040,2,2,2,"isolated fleck or stroke fringe, unresolved"
+82,2081,1124,1,2,2,"isolated fleck or stroke fringe, unresolved"
+91,1421,1179,1,2,2,"isolated fleck or stroke fringe, unresolved"
+1,973,79,1,1,1,"isolated fleck or stroke fringe, unresolved"
+2,996,89,1,1,1,"isolated fleck or stroke fringe, unresolved"
+3,1076,138,1,1,1,"isolated fleck or stroke fringe, unresolved"
+11,1738,661,1,1,1,"isolated fleck or stroke fringe, unresolved"
+14,1779,725,1,1,1,"isolated fleck or stroke fringe, unresolved"
+17,1755,743,1,1,1,"isolated fleck or stroke fringe, unresolved"
+18,1615,754,1,1,1,"isolated fleck or stroke fringe, unresolved"
+20,1715,759,1,1,1,"isolated fleck or stroke fringe, unresolved"
+24,2006,812,1,1,1,"isolated fleck or stroke fringe, unresolved"
+27,1132,823,1,1,1,"isolated fleck or stroke fringe, unresolved"
+28,1421,830,1,1,1,"isolated fleck or stroke fringe, unresolved"
+39,2474,892,1,1,1,"isolated fleck or stroke fringe, unresolved"
+66,1227,1002,1,1,1,"isolated fleck or stroke fringe, unresolved"
+68,1179,1027,1,1,1,"isolated fleck or stroke fringe, unresolved"
+71,1711,1038,1,1,1,"isolated fleck or stroke fringe, unresolved"
+76,1442,1057,1,1,1,"isolated fleck or stroke fringe, unresolved"
+88,1424,1154,1,1,1,"isolated fleck or stroke fringe, unresolved"

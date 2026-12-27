@@ -1,0 +1,28 @@
+{
+  "cycles": {
+    "move": 748
+  },
+  "pieces": 230,
+  "pairs": 25149,
+  "checks": 111500,
+  "tolerance": 6e-05,
+  "movements": 5541,
+  "contacts": {
+    "wedge0 -> lock0": 4,
+    "wedge3 -> lock3": 8,
+    "arm0 -> b0/0": 920,
+    "A1 -> G": 924,
+    "G -> A1": 924,
+    "A4 -> J": 920,
+    "J -> A4": 920,
+    "G -> S fine": 917,
+    "S fine -> G": 916,
+    "J -> L fine": 912,
+    "L fine -> J": 920,
+    "S head -> L head": 924,
+    "L head -> S head": 924
+  },
+  "unexplained": {},
+  "penetrations": {},
+  "first": {}
+}

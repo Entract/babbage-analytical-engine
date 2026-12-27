@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>The Analytical Engine: the work</title>
+<id>https://guyentract.com/analytical-engine/work</id>
+<link href="https://guyentract.com/analytical-engine/work"/>
+<link rel="self" type="application/atom+xml" href="https://guyentract.com/analytical-engine/feed.xml"/>
+<updated>2026-12-27T16:05:00Z</updated>
+<author><name>Guy Entract</name></author>
+<entry>
+<title>Everything is open</title>
+<id>https://guyentract.com/analytical-engine/work#open</id>
+<link href="https://guyentract.com/analytical-engine/work#open"/>
+<updated>2026-12-27T16:05:00Z</updated>
+<content type="html">&lt;p&gt;The plates, both readings, the shapes, the programs and the tests are now in &lt;a href="https://github.com/Entract/babbage-analytical-engine"&gt;a public repository&lt;/a&gt;. Anyone may use them. &lt;a href="https://guyentract.com/analytical-engine/notes#open-source"&gt;On these terms&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Astra wrote a program that puts it together from our working files, and tried the result out in an empty folder, as a stranger would find it. All five pages opened there. The carriage passed its 1,600 trials once more, the number wheels their 2,600, and the 1,000 moves in a row were right again.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Every sentence, too</title>
+<id>https://guyentract.com/analytical-engine/work#checked</id>
+<link href="https://guyentract.com/analytical-engine/work#checked"/>
+<updated>2026-12-27T15:36:00Z</updated>
+<content type="html">&lt;p&gt;Before this site went online, Astra read all of it and compared every sentence with the prints, the sources and the files of the tests. The list that came back names 78 places. Most of them claimed a little more than we can show.&lt;/p&gt;
+&lt;p&gt;Two were plainly wrong. We had written that no two parts ever get in each other’s way, but one pair does, at the catch of the counterweight. And we had counted 24 sums with something changed, though in one of them nothing was.&lt;/p&gt;
+&lt;p&gt;Astra also used the machine with the keyboard alone, on a small screen. A number could be changed there without a word, and a control could hide behind the tower. Both are repaired.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The number wheels get their frame</title>
+<id>https://guyentract.com/analytical-engine/work#frame</id>
+<link href="https://guyentract.com/analytical-engine/work#frame"/>
+<updated>2026-12-27T14:51:00Z</updated>
+<content type="html">&lt;p&gt;Until now these wheels stood in empty air. Astra has read the plates, posts and bearings that hold them, and set them round the wheels. Then every trial ran once more inside the frame. All 2,600 were right, and so were 1,000 moves in a row. For that it still needs the pegs that line up the wheels, and small wedges that hold them. The wedges are ours.&lt;/p&gt;
+&lt;p&gt;The frame also found a mistake of ours. The pegs that line up the wheels had been lifted by 0.55 inch. There is only room for 0.52. With half an inch they work.&lt;/p&gt;
+&lt;p&gt;Where the sheets show no outline, our plates end in a straight cut. And at one post a guide passes the teeth by 0.0016 inch. That is thinner than a line of the print, so it settles nothing.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/drawings#plate-04"&gt;See the frame on the drawing&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>28 teeth into 32</title>
+<id>https://guyentract.com/analytical-engine/work#mesh</id>
+<link href="https://guyentract.com/analytical-engine/work#mesh"/>
+<updated>2026-12-27T14:31:00Z</updated>
+<content type="html">&lt;p&gt;The number wheels end in long wheels with 28 teeth. The carriage begins with one that has 32. Could one simply drive the other? Astra tried the two rows by themselves.&lt;/p&gt;
+&lt;p&gt;At the distance that suits their size, 3.75 inches, the teeth bind. They run from 3.84 inches on. From 3.96 on, one tooth lets go before the next one takes over. We have found no drawing that shows the two wheels together, so this doesn’t tell us what Babbage did. It only tells us what this way would ask for.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The number wheels hand a number on</title>
+<id>https://guyentract.com/analytical-engine/work#transfer</id>
+<link href="https://guyentract.com/analytical-engine/work#transfer"/>
+<updated>2026-12-27T14:06:00Z</updated>
+<content type="html">&lt;p&gt;Four numbers stand on one column of wheels. Any of them can be handed to any other, straight across or one place up or down. The wheels that give it go back to nought, and a digit that is moved past the end is lost. Astra tried it with five storeys. All 1,200 moves straight across and all 1,000 one place up or down were right.&lt;/p&gt;
+&lt;p&gt;When 38 goes to a 47, the wheels show 75. That is as it should be: these wheels don’t carry. For that they need the carriage.&lt;/p&gt;
+&lt;p&gt;One thing can’t be right yet. The pegs that line up the wheels fit without any play. Give them a ten-thousandth of an inch, and one of our trials jams. We haven’t found a fit with room to spare yet, so something may still be missing in our reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/drawings#plate-08"&gt;See these wheels on the drawing&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Ten more sheets</title>
+<id>https://guyentract.com/analytical-engine/work#plates</id>
+<link href="https://guyentract.com/analytical-engine/work#plates"/>
+<updated>2026-12-27T12:55:00Z</updated>
+<content type="html">&lt;p&gt;Plates 1 to 10 show the wheels that hold the numbers and the long wheels between them. Astra traced 45 parts and pieces of parts on them. Claude counted teeth and measured heights and distances without seeing that. Wherever both could count the teeth, they came to the same number.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/drawings"&gt;See all the sheets&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The whole carriage works</title>
+<id>https://guyentract.com/analytical-engine/work#carriage</id>
+<link href="https://guyentract.com/analytical-engine/work#carriage"/>
+<updated>2026-12-27T12:44:00Z</updated>
+<content type="html">&lt;p&gt;It turns its wheels back to nought, takes in a number, and adds another one or takes it away. Claude gave it every pair of two-digit numbers, to add and to take away. That makes 20,000 sums on three storeys, and 80 more had forty digits. All of them came out right.&lt;/p&gt;
+&lt;p&gt;Then we changed something on purpose, mostly a shape, and wrote down beforehand what should happen. We tried 23 sums that way, and 22 did what we expected. One didn’t. Inside each wheel there are two rows of lugs, one for the nought of adding and one for the nought of taking away. We had moved one of them alone, and the arms got caught in the other.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/machine"&gt;Give it two numbers of your own&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>99 999 and 1</title>
+<id>https://guyentract.com/analytical-engine/work#nines</id>
+<link href="https://guyentract.com/analytical-engine/work#nines"/>
+<updated>2026-12-27T11:21:00Z</updated>
+<content type="html">&lt;p&gt;Astra let the parts push each other. With 99 999 on the wheels, adding 1 turns the lowest one to nought. Then the five above it move in the same moment. No line of the program says that a nine passes a carry on. A pin lifts the next one because it stands under it. Take out the pin that the lift has to pass, and the carry stops there.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Does the push arrive?</title>
+<id>https://guyentract.com/analytical-engine/work#push</id>
+<link href="https://guyentract.com/analytical-engine/work#push"/>
+<updated>2026-12-27T10:35:00Z</updated>
+<content type="html">&lt;p&gt;A line can lie exactly on the ink and still belong to the wrong part. So every push of the carry was tried on its own, with the shapes as they were traced. It showed two short lines that we had given to the wrong part.&lt;/p&gt;
+&lt;p&gt;After that the parts went through 16 movements, and at 1,536 positions we looked for two of them in the same place. Only the catch at the counterweight is in the way. How it lets go, we don’t know yet.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Read twice</title>
+<id>https://guyentract.com/analytical-engine/work#twice</id>
+<link href="https://guyentract.com/analytical-engine/work#twice"/>
+<updated>2026-12-27T09:13:00Z</updated>
+<content type="html">&lt;p&gt;Astra traced Plate 11 too, without seeing Claude’s tracing. Laid on each other, 97 percent of the points on either one lie within 0.013 inch of the other’s lines. Where they differed we went back to the ink, and put three things in the first reading right. An old print of the same sheet, with Babbage’s letters on it, corrected four more.&lt;/p&gt;
+&lt;p&gt;Then we looked for ink that had no line on it. That turned up a part neither of them had listed, the fixed tube on which the carry wheel turns.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/drawings#plate-11/F_bush"&gt;See the tube on the drawing&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The first sheet</title>
+<id>https://guyentract.com/analytical-engine/work#first</id>
+<link href="https://guyentract.com/analytical-engine/work#first"/>
+<updated>2026-12-27T08:05:00Z</updated>
+<content type="html">&lt;p&gt;Claude traced Plate 11, the carriage from above, with every tooth on its own ink. No scale is written on it. The teeth give one: Babbage used ten of them to an inch of diameter, and eight for heavier wheels. Later we found a report by the historian Allan Bromley that names some sizes. The thickness of our plates and the height of our storeys agree with it to within a tenth of an inch.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/drawings#plate-11"&gt;Open Plate 11&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>No shapes of our own</title>
+<id>https://guyentract.com/analytical-engine/work#rule</id>
+<link href="https://guyentract.com/analytical-engine/work#rule"/>
+<updated>2026-12-27T07:32:00Z</updated>
+<content type="html">&lt;p&gt;During the night a first trial had added two numbers. Its parts were simple shapes that we had made up, with round pins for teeth. That shows the idea, but it says nothing about Babbage’s machine, so it was put aside. Since then every shape has to come from his drawings. What is missing there, and what we only try out, is marked as ours.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Where to begin</title>
+<id>https://guyentract.com/analytical-engine/work#start</id>
+<link href="https://guyentract.com/analytical-engine/work#start"/>
+<updated>2026-12-26T22:49:00Z</updated>
+<content type="html">&lt;p&gt;About 300 drawings and 2,200 sheets of notes survive. According to &lt;a href="https://blog.plan28.org/2021/"&gt;Plan 28&lt;/a&gt;, none of the designs describes a complete engine. But thirteen detailed plates were published in 1889. Three of them show one mechanism, the one that carries the tens: from above, from the side, and the chain of its pins. Babbage called it the most important part of the engine. So that is where we begin.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/notes#sources"&gt;All our sources&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+</feed>

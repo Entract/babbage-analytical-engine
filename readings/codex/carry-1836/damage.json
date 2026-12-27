@@ -1,0 +1,1580 @@
+{
+  "control": {
+    "damage": null,
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 0": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 1": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 1
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 2": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 2
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099000",
+      "peak": [
+        0.564,
+        0.564,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099000",
+      "peak": [
+        0.564,
+        0.564,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 3": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 3
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "090000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "090000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 4": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 4
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "000000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "000000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 0 at 5": {
+    "damage": {
+      "remove": "wire",
+      "k": 0,
+      "level": 5
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 0": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 1": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 1
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 2": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 2
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 3": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 3
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 4": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 4
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "wire 1 at 5": {
+    "damage": {
+      "remove": "wire",
+      "k": 1,
+      "level": 5
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "m": {
+    "damage": {
+      "remove": "m",
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099990",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099990",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "finger": {
+    "damage": {
+      "remove": "finger",
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100090",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100090",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "pad": {
+    "damage": {
+      "remove": "pad",
+      "level": 1
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "r1": {
+    "damage": {
+      "remove": "r",
+      "k": 1,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099990",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": 0,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099990",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": 0,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "read": "099990",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": 0,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    }
+  },
+  "r0": {
+    "damage": {
+      "remove": "r",
+      "k": 0,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "r0 opposite": {
+    "damage": {
+      "remove": "r",
+      "k": 0,
+      "level": 0
+    },
+    "turns": [
+      9,
+      1,
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": 0,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": 0,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "opposite control": {
+    "damage": null,
+    "turns": [
+      9,
+      1,
+      1
+    ],
+    "working": {
+      "read": "100010",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.23644,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "stop": "E rises step 557 storey 1 C_teeth[0] at 0.00000° trapped against S_big[0] at -22.06923°"
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "short pin": {
+    "damage": {
+      "shorten": 0.15,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0.414,
+        0.414,
+        0.414,
+        0.414,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0.414,
+        0.414,
+        0.414,
+        0.414,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "pin right": {
+    "damage": {
+      "pinX": 0.15,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "finger left": {
+    "damage": {
+      "fingerX": -0.2,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "pin clear": {
+    "damage": {
+      "pinX": 0.55,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099900",
+      "peak": [
+        0.564,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "finger clear": {
+    "damage": {
+      "fingerX": -0.36,
+      "level": 0
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100090",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100090",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "open lock": {
+    "damage": {
+      "lock": false
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.85573
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.85573
+    },
+    "rigid": {
+      "stop": "S turns step 131 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "free sectors": {
+    "damage": {
+      "counterweight": false
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "099990",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "099990",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "warning": -18.826,
+      "returnE": 0,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  },
+  "loose springs": {
+    "damage": {
+      "springs": false
+    },
+    "turns": [
+      1
+    ],
+    "working": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": -0.51997,
+      "maxOffset": 0.08128
+    },
+    "square": {
+      "read": "100000",
+      "peak": [
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0.564,
+        0
+      ],
+      "held": [
+        0,
+        0.599,
+        0.599,
+        0.599,
+        0.599,
+        0.599
+      ],
+      "warning": -18.826,
+      "returnE": -0.51997,
+      "maxOffset": 0.08128
+    },
+    "rigid": {
+      "stop": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    }
+  }
+}

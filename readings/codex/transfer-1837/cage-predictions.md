@@ -1,0 +1,8 @@
+# Before fitting the cage
+
+This forecast uses the published transfer dimensions, the independent section readings and a fresh inspection of the cuts. No cage trial has run.
+
+1. Leaving the whole transfer study unchanged should fail already at rest. The first locking row begins .0094 inch below F. The bridge d of Plate 4 reaches 1.700 and the third lock starts at 1.6888. The sleeve from Plate 1 is about .013 inch too large in radius for the bore on 4 at 205 pixels per inch.
+2. The two thin separators should fit. I expect at least .03 inch between their inside edges and fully extended fingers, but less than .02 vertically under wheel 4. I expect no encounter between the short selectors and the ends of the bridge at either lift. A guessed full disc out to the post centres would obstruct the selectors.
+3. I expect a flat support c at S to collide with the guide at b2 and probably the one at b1. The steps at the ends visible on 9 should leave each post free to slide by .47 inch. I expect a positive gap of order .01 inch or less under the revolving S rim. The carrier of the L pegs begins .0044 inch below the foot of L in the old model. Its end should stop above the black frame between courses once the local shoulder on 10 is used.
+4. After registering the shared bearing and thrust faces, I expect a full transfer, up, down and clear to run without crossing any *drawn* fixed part. Expect zero ideal gap at journals, thrust faces and feet. I would not infer the outlines of the frame apertures or new bearings for J and G from this. Try also a deliberately lowered wheel and the old flat support to check that the inspection detects both faults.

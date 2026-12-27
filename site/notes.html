@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes – The Analytical Engine</title>
+<meta name="description" content="How Babbage’s drawings of the Analytical Engine were read and tested, what had to be added, what is still open, and all the sources.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/notes">
+<meta property="og:title" content="Notes – The Analytical Engine">
+<meta property="og:description" content="How Babbage’s drawings of the Analytical Engine were read and tested, what had to be added, what is still open, and all the sources.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/notes">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" type="application/atom+xml" title="The Analytical Engine: the work" href="feed.xml">
+</head>
+<body class="read">
+<a class="skip" href="#shows">Skip to the notes</a>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html" aria-current="page">Notes</a></nav></header>
+<main class="page">
+  <h1>Notes</h1>
+  <p class="lead">How the drawings were read, what we had to add, what we don’t know, and where everything comes from.</p>
+  <nav class="contents" aria-label="On this page"><ul>
+    <li><a href="#shows">What this shows, and what it doesn’t</a></li>
+    <li><a href="#reading">How a drawing becomes a part</a></li>
+    <li><a href="#runs">How the machine runs</a></li>
+    <li><a href="#added">What we had to add</a></li>
+    <li><a href="#open">What we don’t know</a></li>
+    <li><a href="#who">Who does what</a></li>
+    <li><a href="#sources">Sources</a></li>
+    <li><a href="#others">Others who work on it</a></li>
+    <li><a href="#open-source">Use it</a></li>
+  </ul></nav>
+
+  <section id="shows" class="notes"><h2>What this shows, and what it doesn’t</h2>
+    <p>It shows that the shapes on Babbage’s drawings of 1836, with the small changes listed below, can bring the wheels to nought, add and take away. The shafts are moved from outside. From there on one part pushes the next, apart from a few rules that are on the same list.</p>
+    <p>It doesn’t show that they would run in metal. Friction, weight, the strength of the springs and wear are left out. And this is one mechanism of many. Most of the engine is still a plan.</p>
+  </section>
+
+  <section id="reading" class="notes"><h2>How a drawing becomes a part</h2>
+    <p>A line on paper doesn’t say which side of it is metal, or what lies above what. So we work in these steps.</p>
+    <p>First its outline is traced on the ink. Teeth are found one by one, so their number is counted and not guessed. Then the heights are taken from the side view, where Babbage cut the mechanism open.</p>
+    <p>The size comes from the teeth. Babbage used ten to an inch of diameter, and eight for heavier wheels. Two lifts that are written beside a shaft on Plate 1 lead to nearly the same scale.</p>
+    <p>A second reader works on the same sheet without seeing the first reading. Plate 11 was traced twice that way. On the other sheets one traced and the other measured. Where the two differ we go back to the ink, and where the ink allows both, we say so.</p>
+    <p>At last the parts are pushed, turned and lifted as the engine would do it. If one doesn’t reach its neighbour, or runs into it, we look again: at the tracing, at how the sheets fit on each other, and at what we added ourselves.</p>
+  </section>
+
+  <section id="runs" class="notes"><h2>How the machine runs</h2>
+    <p>A program moves the shafts, so far up and so far round. The order follows the historian Allan Bromley’s account. The strokes and moments that he leaves open are ours. At each small step it looks which edge would enter which, and moves that part just out of the way. No line of it asks for a nine, a carry or a result.</p>
+    <p>Then it had to pass these tests.</p>
+    <table class="numbers"><tbody>
+      <tr><td>20,000</td><td>sums with two-digit numbers, every pair there is, to add and to take away, on three storeys. All were right. What falls below nought is read as what is left when it is taken from 1000.</td></tr>
+      <tr><td>80</td><td>sums with forty digits. All were right.</td></tr>
+      <tr><td>92,355</td><td>movements in four whole calculations. For each one a cause was found: another part that pushed or lifted, a shaft that is moved from outside, or one of our rules on the list below.</td></tr>
+      <tr><td>1,751</td><td>positions, every eleventh of four calculations, searched for two parts in the same place, over two neighbouring storeys. Less than 0.012 inch isn’t counted, because the reading itself can be wrong by that much. There was one such pair, at the catch of the counterweight, 81 times. We don’t understand that catch yet, and the machine on this site runs without its shape. The cams and the counting wheels, whose heights aren’t drawn, were left out.</td></tr>
+      <tr><td>23</td><td>sums with something changed on purpose. There were thirteen changes, twelve of shapes and one of a movement. What should come out was written down first. 22 times it did. Once the machine jammed instead.</td></tr>
+      <tr><td>2,600</td><td>trials of the number wheels, which handed a number straight across, moved it one place up or down, or went back to nought. All were right, first without their frame and then in it. For many moves in a row they need the pegs that line them up, and small wedges that hold them. The wedges are ours.</td></tr>
+    </tbody></table>
+    <p>In 1980 Bromley reckoned that the ends of the pins would have to be true to about three thousandths of an inch, or too much of the lift would be lost on its way up. With three thousandths missing at both ends of every loose pin, our carry still gets through forty storeys. With four it doesn’t. This depends on when the counterweight takes over, and that is one of the things on the list below.</p>
+  </section>
+
+  <section id="added" class="notes"><h2>What we had to add</h2>
+    <p>Where the drawing is silent, or leaves no play, we had to choose. This is ours in the shapes of the carriage:</p>
+    <ul>
+      <li>The print is 1.3 percent longer one way than the other. We took that out, so that round things are round.</li>
+      <li>On the six rows of teeth, every tooth has the average form of its row, and they stand evenly. Babbage drew no play between them, and without any they jam. So their edges are set back by 0.0066 inch, the size of one point of our scan.</li>
+      <li>The tongue of the warning sits just as tightly in the fork of the lever. It is thinner by 0.01 inch on each side.</li>
+      <li>Shafts and holes are exactly round, and the holes are wider by 0.003 inch all round.</li>
+      <li>The parts that lift each other touch when they are at rest. On the drawing there is up to 0.03 inch between them. That is as closely as we can measure on it.</li>
+      <li>At the lever and the lock a few heights aren’t drawn, so we chose them.</li>
+    </ul>
+    <p>And this is ours in the movement:</p>
+    <ul>
+      <li>The shafts are moved from outside. In the engine, cams would do it.</li>
+      <li>At the very start, the small wheel is turned by a quarter of a degree, so that its teeth stand free of the pinion beside it.</li>
+      <li>The springs draw a warning into its next notch, and bend over the ring as they do. How strong they are is not worked out. When taking away, one of the two arms brings the warning only to within half a degree of the notch, but its prong still reaches the pin.</li>
+      <li>Once a sector is lifted by three tenths of an inch, its counterweight takes it the rest of the way. Bromley only speaks of a small amount, and the drawing doesn’t show us how it works.</li>
+      <li>From the side, the teeth of the sectors slope at the top, and those of the carry wheels at the bottom. How these slopes lead the teeth into gear is our guess.</li>
+      <li>The collars on the shaft of the sectors are fixed to it, and push the lifted sectors down again. That fits the drawing, but we know no text that says so.</li>
+      <li>The arms that push the wheels to nought rest half a degree back from where they are drawn. Otherwise they can catch a lug on their way down.</li>
+    </ul>
+    <p>The colours are ours too: brass for what holds and passes on the digits, copper for the pins that pass a carry up, steel for what is driven from outside.</p>
+  </section>
+
+  <section id="open" class="notes"><h2>What we don’t know</h2>
+    <ul>
+      <li>How the counterweight works inside its box, and how its catch lets go. The dashed lines don’t make it clear.</li>
+      <li>What the comb of nine teeth inside each carry wheel is for. The arms on the shaft can rise into it, but we have found no text that says when.</li>
+      <li>How the sectors get through the framing plate when they rise. On the print the opening lets their teeth through, but not the rim behind them.</li>
+      <li>How the number wheels were joined to the carriage. One side has 28 teeth, the other 32. At the distance that suits their size, the teeth as we read them bind.</li>
+      <li>What the frame of the number wheels looks like as a whole. The sheets only show it cut open.</li>
+      <li>How much play Babbage meant his wheels to have. On these prints we can’t measure any.</li>
+    </ul>
+    <p>If you can answer one of these, <a href="https://guyentract.com/">we would like to hear from you</a>.</p>
+  </section>
+
+  <section id="who" class="notes"><h2>Who does what</h2>
+    <p><strong>Claude Opus 5.6</strong>, at effort max, traced the carriage, built its model, tested both mechanisms and made this site.</p>
+    <p><strong>Astra 6.3</strong> in Codex, at effort xhigh, traced the carriage too, without seeing Claude’s lines, and Plates 1 to 10. It built the wheels that hold the numbers, with their frame, and wrote the programs in which the parts push each other. Before this site went online, it compared every sentence on it with the prints, the sources and the tests.</p>
+    <p><strong><a href="https://guyentract.com/">Guy Entract</a></strong> set the task, and the rule that every shape has to come from Babbage’s own drawings.</p>
+    <p>Before this we made a computer model of <a href="https://guyentract.com/babbage">Difference Engine No. 2</a>.</p>
+  </section>
+
+  <section id="sources"><h2>Sources</h2>
+    <dl class="sources">
+      <div><dt><a href="https://www.cambridge.org/core/books/babbages-calculating-engines/19A536A19390F1A7965A63C0F3798DAB">Babbage’s Calculating Engines</a></dt><dd>Edited by his son Henry Babbage, 1889. The thirteen numbered plates on this site come from it. It is out of copyright.</dd></div>
+      <div><dt><a href="https://commons.wikimedia.org/wiki/File:Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg">General Plan 25, 6 August 1840</a></dt><dd>Photographed by ArnoldReinhold at the Computer History Museum, CC BY 4.0. The chalk lines on our floor are the lines of this print, straightened and without the paper.</dd></div>
+      <div><dt><a href="https://web.archive.org/web/20070831154358/http://www.it.usyd.edu.au/research/tr/tr166.pdf">The Mechanism of Charles Babbage’s Analytical Engine circa 1838</a></dt><dd>Allan Bromley, University of Sydney, 1980. He explains the carriage step by step, and shows a print of Plate 11 with Babbage’s letters, lifts and date. Without this report we would have understood much less.</dd></div>
+      <div><dt><a href="https://doi.org/10.1109/MAHC.1982.10028">Charles Babbage’s Analytical Engine, 1838</a></dt><dd>Allan Bromley, 1982. How the version of 1838 was to work.</dd></div>
+      <div><dt><a href="https://www.gutenberg.org/ebooks/57532">Passages from the Life of a Philosopher</a></dt><dd>Charles Babbage, 1864. His own words about the engine, the carriage and his way of drawing.</dd></div>
+      <div><dt><a href="https://www.fourmilab.ch/babbage/sketch.html">Sketch of the Analytical Engine</a></dt><dd>Luigi Menabrea, translated and with notes by Ada Lovelace, 1843. What the engine was meant to do. Lovelace’s Note G has a table of the operations that would work out the Bernoulli numbers.</dd></div>
+      <div><dt><a href="https://blog.plan28.org/2026/10/the-form-of-gear-teeth-for-analytical.html">The form of gear teeth</a></dt><dd>Tim Robinson, Plan 28, 2026. Babbage’s teeth, how many to the inch and how high. This gave us the scale.</dd></div>
+      <div><dt><a href="https://blog.plan28.org/2026/11/framework-of-analytical-engine.html">The framework of the engine</a></dt><dd>Tim Robinson, Plan 28, 2026. How thick the framing plates are, and what Babbage never drew in detail.</dd></div>
+      <div><dt><a href="https://worldsfirstcomputer.blogspot.com/2024/10/the-anticipating-carriage.html">The anticipating carriage</a></dt><dd>Len Shustek, 2024. How the later carriage works, by someone who builds working trials of it in printed plastic.</dd></div>
+      <div><dt><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000233">The Babbage papers</a></dt><dd>Science Museum, London. The original sheets. We know them from descriptions and small pictures only.</dd></div>
+    </dl>
+  </section>
+
+  <section id="others" class="notes"><h2>Others who work on it</h2>
+    <p><a href="https://plan28.org/">Plan 28</a> is studying Babbage’s papers, so that the engine can one day be built in metal. Its <a href="https://blog.plan28.org/">blog</a> is where to follow the research. We have no connection with it.</p>
+    <p>Jude St John has made <a href="https://github.com/generousjj/analytical-engine">a study of Plan 25 for the browser</a>. It has an overview of the engine, some of its mechanisms, and a separate program for the arithmetic.</p>
+  </section>
+
+  <section id="open-source" class="notes"><h2>Use it</h2>
+    <p>The plates, both readings, the shapes, the programs and the tests are in <a href="https://github.com/Entract/babbage-analytical-engine">a public repository</a>, with a guide to running everything yourself.</p>
+    <p>The programs are under the MIT licence. The shapes, pictures and texts are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them for anything, name this site, link the licence and say what you changed. The plates of 1889 are out of copyright. The photograph of the general plan is by ArnoldReinhold, also under CC BY 4.0, and our chalk lines were made from it.</p>
+    <p>The page draws with <a href="https://threejs.org/">three.js</a> (MIT). The typeface is Old Standard by Alexey Kryukov (<a href="fonts/OFL.txt">OFL</a>).</p>
+  </section>
+</main>
+</body>
+</html>

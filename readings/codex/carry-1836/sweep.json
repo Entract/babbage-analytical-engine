@@ -1,0 +1,81 @@
+{
+  "deep": 0.02,
+  "high": 0.004,
+  "solids": 74,
+  "rigid_until_jam": {
+    "poses": 28,
+    "same": 168,
+    "adjacent": 140,
+    "hits": {
+      "E_springs[5] / E_detent[0]": 2
+    },
+    "worst": {
+      "E_springs[5] / E_detent[0]": {
+        "width": 0.025,
+        "height": 0.128,
+        "xy": [
+          2.62,
+          -3.32
+        ],
+        "stage": "S turns",
+        "step": 260,
+        "level": 0,
+        "listed": true
+      }
+    },
+    "maxLeafDegrees": [
+      0,
+      0
+    ]
+  },
+  "page_as_rigid": {
+    "poses": 153,
+    "same": 918,
+    "adjacent": 765,
+    "hits": {
+      "E_springs[5] / E_detent[0]": 14,
+      "E_springs[4] / E_detent[0]": 2
+    },
+    "worst": {
+      "E_springs[5] / E_detent[0]": {
+        "width": 0.025,
+        "height": 0.128,
+        "xy": [
+          2.62,
+          -3.32
+        ],
+        "stage": "S turns",
+        "step": 260,
+        "level": 0,
+        "listed": true
+      },
+      "E_springs[4] / E_detent[0]": {
+        "width": 0.02,
+        "height": 0.128,
+        "xy": [
+          1.38,
+          -3.41
+        ],
+        "stage": "S turns",
+        "step": 330,
+        "level": 0,
+        "listed": true
+      }
+    },
+    "maxLeafDegrees": [
+      0,
+      0
+    ]
+  },
+  "working": {
+    "poses": 153,
+    "same": 918,
+    "adjacent": 765,
+    "hits": {},
+    "worst": {},
+    "maxLeafDegrees": [
+      1.684457397460938,
+      2.4152801513671873
+    ]
+  }
+}

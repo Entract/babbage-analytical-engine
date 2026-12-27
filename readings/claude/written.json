@@ -1,0 +1,41 @@
+{
+ "rows": [
+  {
+   "what": "Room for the sector to rise, up to the framing plate",
+   "written": "− .6",
+   "ours": 0.6,
+   "fits": true
+  },
+  {
+   "what": "How far the fixed pin goes up with the warning, which rises .65",
+   "written": "+ .6",
+   "ours": 0.57,
+   "fits": true
+  },
+  {
+   "what": "From the two arms down to the middle row of inner teeth",
+   "written": "− .225",
+   "ours": 0.24,
+   "fits": true
+  },
+  {
+   "what": "From the two arms down to the bottom row",
+   "written": "− .4",
+   "ours": 0.47,
+   "fits": true
+  },
+  {
+   "what": "From the two arms up to the comb",
+   "written": "+ .225",
+   "ours": 0.26,
+   "fits": true
+  }
+ ],
+ "play": 0.078,
+ "sector": [
+  2.981,
+  3.551,
+  3.039,
+  3.401
+ ]
+}

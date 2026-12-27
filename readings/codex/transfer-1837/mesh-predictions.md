@@ -1,0 +1,8 @@
+# Forecast for a single mesh between Plates 8 and 11
+
+Before any run of this pair. Use the mean profiles behind the two readings, before either motion model trims the teeth. Distances are between centres in inches. Play is the full angle between contact on opposite flanks while the other shaft is held.
+
+- I expect bottoming at 3.750. The carriage test model already loses a pixel on S and still needs .00457 inch at the root. The flanks look more restrictive. My estimate of the first distance that turns through the whole mesh in both directions is **3.815** (roughly 3.80 to 3.83).
+- At the limiting distance I expect zero play at the tightest point, about **.15° on S** on average and **.17° on L**, with some cyclic lead and lag. I expect the neighbouring tooth to take over on both flanks through **3.86**, losing continuous drive around **3.90**. Test beyond the requested range if needed. Overlap of tip circles alone is insufficient.
+- Prefer the shortest separation that leaves a real entry window at every whole-figure stop, without a large change in transmission. Both rows advance by two teeth at a time. If registered once I expect square ends to enter at every exact figure setting, but even **.25°** of displacement of loose L to need correction near that separation. I expect an independent test of the pegs to be necessary for a real connection.
+- I expect the conclusions to be identical with either shaft driving. I will check both, including the handover between adjoining teeth. I will count a pause, a jump, or a reversal in the follower as a failed handover even if the driver can turn in empty space.

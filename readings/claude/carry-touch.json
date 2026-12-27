@@ -1,0 +1,174 @@
+[
+ {
+  "sums": "099999+1",
+  "read": "100000",
+  "positions": 1522,
+  "why": {
+   "double pinion turns": {
+    "from outside: the second number": 92,
+    "between": 57,
+    "sector": 715
+   },
+   "wheel in between turns": {
+    "long": 853,
+    "wheel": 15
+   },
+   "carry wheel turns": {
+    "between": 841,
+    "wedge": 49
+   },
+   "lever turns": {
+    "block1": 81,
+    "the tongue of the warning, drawn by its springs": 83,
+    "from outside: the cams lead it back": 71
+   },
+   "warning turns": {
+    "fork": 124,
+    "ours: springs": 101
+   },
+   "fixed pin rises or sinks": {
+    "prong": 113,
+    "loose pin": 457
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 456
+   },
+   "sector rises or sinks": {
+    "finger below": 290,
+    "ours: counterweight": 20,
+    "collar on the shaft": 295
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "374958+625043",
+  "read": "000001",
+  "positions": 2242,
+  "why": {
+   "double pinion turns": {
+    "from outside: the second number": 1907,
+    "between": 978,
+    "sector": 715
+   },
+   "wheel in between turns": {
+    "long": 3589,
+    "wheel": 15
+   },
+   "carry wheel turns": {
+    "between": 3565,
+    "wedge": 64
+   },
+   "lever turns": {
+    "block1": 81,
+    "the tongue of the warning, drawn by its springs": 83,
+    "from outside: the cams lead it back": 71
+   },
+   "warning turns": {
+    "fork": 124,
+    "ours: springs": 101
+   },
+   "fixed pin rises or sinks": {
+    "prong": 113,
+    "loose pin": 570,
+    "down to its place": 1
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 570
+   },
+   "sector rises or sinks": {
+    "finger below": 290,
+    "ours: counterweight": 20,
+    "collar on the shaft": 295
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "099999+1+999999",
+  "read": "099999",
+  "positions": 4192,
+  "why": {
+   "double pinion turns": {
+    "from outside: the second number": 5322,
+    "between": 2603,
+    "sector": 715
+   },
+   "wheel in between turns": {
+    "long": 8624,
+    "wheel": 30
+   },
+   "carry wheel turns": {
+    "between": 8590,
+    "wedge": 93
+   },
+   "lever turns": {
+    "block1": 162,
+    "the tongue of the warning, drawn by its springs": 166,
+    "from outside: the cams lead it back": 142
+   },
+   "warning turns": {
+    "fork": 248,
+    "ours: springs": 202
+   },
+   "fixed pin rises or sinks": {
+    "prong": 226,
+    "loose pin": 458
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 456
+   },
+   "sector rises or sinks": {
+    "finger below": 290,
+    "ours: counterweight": 20,
+    "collar on the shaft": 295
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "587264+319846+92890",
+  "read": "000000",
+  "positions": 5348,
+  "why": {
+   "double pinion turns": {
+    "from outside: the second number": 5658,
+    "between": 2848,
+    "sector": 1299,
+    "ours: slope at the teeth of the sector": 40
+   },
+   "wheel in between turns": {
+    "long": 9777,
+    "wheel": 39
+   },
+   "carry wheel turns": {
+    "between": 9717,
+    "wedge": 140
+   },
+   "lever turns": {
+    "block1": 324,
+    "the tongue of the warning, drawn by its springs": 409,
+    "from outside: the cams lead it back": 355,
+    "block0": 83
+   },
+   "warning turns": {
+    "fork": 625,
+    "ours: springs": 499
+   },
+   "fixed pin rises or sinks": {
+    "prong": 565,
+    "loose pin": 574,
+    "down to its place": 1
+   },
+   "sector rises or sinks": {
+    "finger below": 522,
+    "ours: counterweight": 36,
+    "collar on the shaft": 531
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 570
+   }
+  },
+  "without_cause": 0
+ }
+]

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Analytical Engine</title>
+<meta name="description" content="Charles Babbage designed a computer in the 1830s, and nobody has ever built it. Here it takes shape in the browser, one mechanism at a time, from his own drawings. The first one adds.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/">
+<meta property="og:title" content="The Analytical Engine">
+<meta property="og:description" content="Charles Babbage designed a computer in the 1830s, and nobody has ever built it. Here it takes shape in the browser, one mechanism at a time, from his own drawings. The first one adds.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="js/stage.js">
+<link rel="modulepreload" href="js/machine.js">
+</head>
+<body class="home">
+<a class="skip" href="#plan">Skip to the story</a>
+<header class="top"><a class="name" href="./" aria-current="page">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<div id="floor"></div>
+<main class="story">
+  <section class="stop" id="start"><div class="words">
+    <h1>The Analytical Engine</h1>
+    <p>In 1834 Charles Babbage began to design a machine that was to carry out any calculation. Punched cards, in his later plans, would tell it what to do. Apart from a few trial pieces, it was never built.</p>
+    <p>This is his own plan of it, in chalk on the floor, at the size that its scale gives. One mechanism stands on it, built from his drawings, and it works.</p>
+    <div class="go"><a class="plate" href="#plan">Walk over the plan</a><a href="machine.html">Make it add</a><a href="drawings.html">Look at the drawings</a></div>
+    <p class="small latest" id="latest"></p>
+  </div></section>
+
+  <section class="stop" id="plan"><div class="words">
+    <h2>A store and a mill</h2>
+    <p>This plan is dated 6 August 1840. Babbage had it printed in Paris. Most of its circles are the tops of tall columns, with one wheel for each digit.</p>
+    <p>In the two long rows on the right the numbers wait. He called that part the <button data-spot="store">store</button>. A toothed <button data-spot="rack">rack</button> takes them to the <button data-spot="mill">mill</button>, the wheels around the large ring, where they are worked on. The mill gets its orders from three <button data-spot="barrels">barrels</button> with studs, and those from punched <button data-spot="cards">cards</button>.</p>
+  </div></section>
+
+  <section class="stop" id="foresee"><div class="words">
+    <h2>Teaching a machine to foresee</h2>
+    <p>A wheel that passes nine has to move the next one on. If that one stands at nine too, it does the same, and so on. His own example is 8473 plus 1528:</p>
+    <table><tbody>
+      <tr><td>999<span class="moves">1</span></td><td>All the digits are added</td></tr>
+      <tr><td>99<span class="moves">0</span>1</td><td>The tens are carried</td></tr>
+      <tr><td>9<span class="moves">0</span>01</td><td>Then the hundreds</td></tr>
+      <tr><td>0<span class="moves">0</span>001</td><td>Then the thousands</td></tr>
+      <tr><td><span class="moves">1</span>0001</td><td>And at last the ten thousands</td></tr>
+    </tbody></table>
+    <p>At a second for every step, he reckoned, fifty digits would take nine seconds to add and up to fifty to carry.</p>
+    <blockquote><p>“… it occurred to me that it might be possible to teach mechanism to accomplish another mental process, namely—to foresee. This idea occurred to me in October, 1834.”</p><footer>Charles Babbage, <a href="https://www.gutenberg.org/ebooks/57532">Passages from the Life of a Philosopher</a>, 1864, page 62</footer></blockquote>
+  </div></section>
+
+  <section class="stop" id="stands"><div class="words">
+    <h2>One storey for every digit</h2>
+    <p>This is the mechanism he found, after his drawing of December 1836. One lift and one turn carry all the tens together.</p>
+    <p>Thirty storeys stand here, 2.8 metres high. The engine was to have forty, and he also wrote of fifty. The plan on the floor is nearly four years younger, and its wheels are a little larger.</p>
+    <p>The program that moves it doesn’t work out the sum, and no line of it says where to carry. It turns and lifts the shafts, and the parts push and lift each other. The digits are read off the wheels.</p>
+  </div></section>
+
+  <section class="stop" id="cut"><div class="words">
+    <h2>Cut it open, and there is his drawing</h2>
+    <p>The parts were traced from two plates in a book that his son published in 1889. One shows them from above, the other from the side. Cut through a storey, and you can lay the metal against his lines. Here and there it is a hair smaller, so that it can turn.</p>
+    <p>Where there are only lines, nothing is built yet: the counting wheels on the left, the cams at the top, and the box with the counterweight.</p>
+    <p><a href="drawings.html#plate-11">See this drawing with everything we found on it</a></p>
+  </div></section>
+
+  <section class="stop" id="add"><div class="words">
+    <h2>Twenty-nine nines, plus one</h2>
+    <p class="wheels" id="wheels" aria-live="off"><span>09999</span><span>99999</span><span>99999</span><span>99999</span><span>99999</span><span>99999</span></p>
+    <p class="says" id="says">Its wheels show twenty-nine nines. Add one, and the carry has to pass through twenty-nine places.</p>
+    <div class="go"><button class="plate" id="addone">Add one</button><a href="machine.html">Use your own numbers</a></div>
+  </div></section>
+
+  <section class="stop" id="tests"><div class="words">
+    <h2>It could have gone wrong</h2>
+    <p>An animation can show anything. This machine had to pass tests that it could fail.</p>
+    <dl class="tests">
+      <dt>20,000 sums</dt><dd>Every pair of two-digit numbers, added and taken away, on three storeys. All of them came out right.</dd>
+      <dt>23 sums with something wrong</dt><dd>Arms too short, blocks missing, storeys too far apart. What should come out was written down first. 22 times it did, and once the machine jammed.</dd>
+      <dt>52 to 58 pounds</dt><dd>That is what the pins and sectors of forty storeys weigh, going by our shapes, in steel or in bronze. Babbage himself estimated about 50.</dd>
+    </dl>
+    <p>None of this shows that it would run in metal. Friction, weight and wear are left out. And where his drawing is silent, or leaves no play, we had to choose. <a href="notes.html#added">This is what we chose</a></p>
+  </div></section>
+
+  <section class="stop" id="rest"><div class="words">
+    <h2>The rest is still chalk</h2>
+    <p>One <button data-spot="standing">carriage</button> stands. On this later plan Babbage wrote “Carriage” in three places.</p>
+    <p>The <button data-spot="read">wheels that hold the numbers</button> work too, in a frame of their own. They hand a number on, or move it up one place, which makes it ten times as large. Adding again and again, and moving up: multiplying is made of these two. For that the wheels have to be joined to the carriage, and we have found no drawing that shows how.</p>
+    <p>Not begun: the rest of the mill, the store, the barrels, the cards and the printer. Babbage never finished the design. Where he left something open we have to choose, and then we say so.</p>
+  </div></section>
+
+  <section class="stop" id="follow"><div class="words">
+    <h2>Follow the work</h2>
+    <div id="log"></div>
+    <div class="go"><a class="plate" href="work.html">Read the whole log</a><a href="notes.html">Who made this, and from what</a></div>
+    <p class="small">Claude Opus 5.6 built the carriage and this site. Astra 6.3 in Codex read the drawings too, on its own, and wrote the programs in which the parts push each other. Both tested them. Guy Entract gave them the task. Drawings, shapes and programs are <a href="notes.html#open-source">free to use</a>.</p>
+  </div></section>
+</main>
+<script type="module" src="js/story.js"></script>
+</body>
+</html>

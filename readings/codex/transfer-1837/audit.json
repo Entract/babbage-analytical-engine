@@ -1,0 +1,42 @@
+{
+  "cycles": {
+    "clear": 526,
+    "move": 748,
+    "up": 724,
+    "down": 774
+  },
+  "pieces": 230,
+  "pairs": 25149,
+  "checks": 430077,
+  "tolerance": 6e-05,
+  "movements": 16111,
+  "contacts": {
+    "wedge0 -> lock0": 12,
+    "wedge1 -> lock1": 11,
+    "wedge2 -> lock2": 4,
+    "wedge3 -> lock3": 13,
+    "arm0 -> b0/0": 840,
+    "arm0 -> b0/1": 1080,
+    "arm1 -> b0/2": 880,
+    "arm1 -> b0/3": 1000,
+    "A1 -> G": 1528,
+    "G -> A1": 1528,
+    "A3 -> G": 884,
+    "G -> A3": 884,
+    "A4 -> J": 1845,
+    "J -> A4": 1845,
+    "G -> S fine": 2389,
+    "S fine -> G": 2388,
+    "A2 -> J": 680,
+    "J -> A2": 680,
+    "J -> L fine": 2520,
+    "L fine -> J": 2520,
+    "S head -> L head": 844,
+    "L head -> S head": 844,
+    "S head -> L foot": 1568,
+    "L foot -> S head": 1568
+  },
+  "unexplained": {},
+  "penetrations": {},
+  "first": {}
+}

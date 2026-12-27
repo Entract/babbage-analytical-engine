@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The machine – The Analytical Engine</title>
+<meta name="description" content="Babbage’s carriage of 1836 with thirty storeys. Give it two numbers. Its parts push each other, and the result is read off the wheels.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/machine">
+<meta property="og:title" content="The machine – The Analytical Engine">
+<meta property="og:description" content="Babbage’s carriage of 1836 with thirty storeys. Give it two numbers. Its parts push each other, and the result is read off the wheels.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/machine">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/machine.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="js/stage.js">
+<link rel="modulepreload" href="js/machine.js">
+</head>
+<body>
+<a class="skip" href="#sum">Skip to the numbers</a>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html" aria-current="page"><span>The </span>machine</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<div id="floor"><ol id="figures" aria-hidden="true"></ol>
+  <div class="deck" hidden><div class="views" role="group" aria-label="Where to stand"><button type="button" data-view="near" aria-pressed="true">Close</button><button type="button" data-view="whole" aria-pressed="false">The whole tower</button><button type="button" data-view="above" aria-pressed="false">From above</button></div>
+    <div class="time"><button type="button" id="play">Pause</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Where in the movement"><label><input type="checkbox" id="slow">Slowly</label></div></div>
+</div>
+<main class="panel">
+  <h1>The machine</h1>
+  <p>Babbage’s carriage with thirty storeys, one for each digit. Give it two whole numbers of up to thirty digits. A program moves the shafts, and the parts push each other. The result is read off the wheels.</p>
+  <form id="sum" autocomplete="off">
+    <label class="hide" for="first">First number</label><input id="first" inputmode="numeric" value="123 456 789" enterkeyhint="next">
+    <div class="signs" role="radiogroup" aria-label="What to do"><label><input type="radio" name="op" value="+" checked>Add</label><label><input type="radio" name="op" value="-">Take away</label></div>
+    <label class="hide" for="second">Second number</label><input id="second" inputmode="numeric" value="987 654 321" enterkeyhint="go">
+    <p id="wrong" role="alert"></p>
+    <div class="go"><button class="plate" id="go">Work it out</button><button type="button" id="any">Any two numbers</button></div>
+  </form>
+  <div id="result"><p class="wheels" id="wheels"></p><p id="verdict" role="status"></p></div>
+  <section id="now" hidden><h2 id="nowtitle"></h2><p id="nowtext"></p><p id="nowfact"></p></section>
+  <section><h2>Break something</h2><p>Is it really the shapes that carry? Take a part out, or make it differently, and see what the wheels say.</p><ul class="changes" id="changes"></ul></section>
+  <section><h2>What is real here</h2><p>The working parts were traced from two of Babbage’s drawings. Some were made a little smaller, so that they can turn. A program moves the shafts, and the parts push each other. Only the springs, the counterweights and a few returns to rest follow rules that we wrote. Nothing in the program works out the sum. The sentence under the wheels does that by itself, afterwards.</p><p>Friction, weight and wear are left out, so this doesn’t show that it would run in metal. <a href="notes.html#added">What we had to add</a></p><p><a href="drawings.html#plate-11">The drawing it stands on</a></p></section>
+</main>
+<script type="module" src="js/play.js"></script>
+</body>
+</html>

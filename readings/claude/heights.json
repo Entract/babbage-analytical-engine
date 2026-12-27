@@ -1,0 +1,798 @@
+{
+ "pixels_per_inch": 213.0,
+ "cage": 3.681,
+ "parts": {
+  "plate_over": {
+   "z0": 3.21,
+   "z1": 3.695,
+   "plate": "13a",
+   "x": [
+    700,
+    700
+   ],
+   "y": [
+    1049.5,
+    1152.8
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the framing plate above"
+  },
+  "plate_under": {
+   "z0": -0.49,
+   "z1": -0.002,
+   "plate": "13a",
+   "x": [
+    600,
+    600
+   ],
+   "y": [
+    1837,
+    1941.0
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": "the framing plate below: half an inch"
+  },
+  "S_big": {
+   "z0": 3.039,
+   "z1": 3.401,
+   "plate": "13a",
+   "x": [
+    596,
+    596
+   ],
+   "y": [
+    1112.0,
+    1189.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the disc sits in the opening of the plate above, its lower half looks out below"
+  },
+  "S_long": {
+   "z0": -0.138,
+   "z1": 3.037,
+   "plate": "13a",
+   "x": [
+    535,
+    530
+   ],
+   "y": [
+    1189.6,
+    1866.0
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the long teeth run down the whole cage"
+  },
+  "C_cover": {
+   "z0": 2.844,
+   "z1": 2.951,
+   "plate": "13a",
+   "x": [
+    690,
+    690
+   ],
+   "y": [
+    1207.9,
+    1230.6
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "a thin plate over the teeth"
+  },
+  "C_teeth": {
+   "z0": 2.381,
+   "z1": 2.844,
+   "plate": "13a",
+   "x": [
+    670,
+    670
+   ],
+   "y": [
+    1230.7,
+    1329.3
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "C_drum": {
+   "z0": 0.209,
+   "z1": 2.609,
+   "plate": "13a",
+   "x": [
+    860,
+    860
+   ],
+   "y": [
+    1280.8,
+    1792.0
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "C_ring": {
+   "z0": 0.607,
+   "z1": 0.811,
+   "plate": "13a",
+   "x": [
+    1055,
+    1055
+   ],
+   "y": [
+    1663.8,
+    1707.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "a narrow ring on the side towards W only"
+  },
+  "C_flange": {
+   "z0": -0.001,
+   "z1": 0.204,
+   "plate": "13a",
+   "x": [
+    1090,
+    1000
+   ],
+   "y": [
+    1793.1,
+    1836.8
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "rests on the plate"
+  },
+  "C_lug": {
+   "z0": 2.382,
+   "z1": 2.609,
+   "plate": "13a",
+   "x": [
+    930,
+    930
+   ],
+   "y": [
+    1280.8,
+    1329.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the lug p on the tube, under the nose of the catch"
+  },
+  "C_recess": {
+   "z0": -0.001,
+   "z1": 0.463,
+   "plate": "13a",
+   "x": [
+    858,
+    1000
+   ],
+   "y": [
+    1737.8,
+    1836.8
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the tube is hollowed out at its foot, so that the collar has room in it"
+  },
+  "C_collar": {
+   "z0": -0.489,
+   "z1": 0.414,
+   "plate": "13a",
+   "x": [
+    858,
+    745
+   ],
+   "y": [
+    1748.4,
+    1940.6
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the collar on the shaft: hatched where the plate is cut, dashed inside the foot of the sector, drawn in full on the top storey"
+  },
+  "C_key": {
+   "z0": 0.414,
+   "z1": 3.474,
+   "plate": "13a",
+   "x": [
+    800,
+    858
+   ],
+   "y": [
+    1096.5,
+    1748.4
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the keys stand on the collar and end in the collar above"
+  },
+  "W_finger": {
+   "z0": 2.237,
+   "z1": 3.7,
+   "plate": "13a",
+   "x": [
+    1078,
+    1078
+   ],
+   "y": [
+    1050,
+    1361.5
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": "goes up through a slot in the plate above, to just under the next flange"
+  },
+  "W_plate": {
+   "z0": 2.237,
+   "z1": 2.554,
+   "plate": "13a",
+   "x": [
+    1120,
+    1080
+   ],
+   "y": [
+    1294.1,
+    1361.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "W_upper_lug": {
+   "z0": 2.229,
+   "z1": 2.552,
+   "plate": "13a",
+   "x": [
+    1240,
+    1250
+   ],
+   "y": [
+    1294.4,
+    1363.1
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "W_lower_lug": {
+   "z0": 1.628,
+   "z1": 1.772,
+   "plate": "13a",
+   "x": [
+    1200,
+    1200
+   ],
+   "y": [
+    1460.5,
+    1491.3
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "W_pad": {
+   "z0": 1.162,
+   "z1": 1.326,
+   "plate": "13a",
+   "x": [
+    1350,
+    1350
+   ],
+   "y": [
+    1555.5,
+    1590.4
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "its lower rim is bevelled, from 1584 on"
+  },
+  "W_wire": {
+   "z0": 1.324,
+   "z1": 3.721,
+   "plate": "13a",
+   "x": [
+    1345,
+    1345
+   ],
+   "y": [
+    1045.5,
+    1556.0
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": "the fixed wire: ends just above the top of the plate above"
+  },
+  "W_tube": {
+   "z0": 0.005,
+   "z1": 2.233,
+   "plate": "13a",
+   "x": [
+    1130,
+    1130
+   ],
+   "y": [
+    1362.3,
+    1837
+   ],
+   "measured": [
+    true,
+    false
+   ],
+   "note": "the tube of the piece. On 13b its left side runs on past the lower lug without a joint, so it belongs to the piece, and at rest the piece stands on it"
+  },
+  "wire": {
+   "z0": 0.035,
+   "z1": 1.165,
+   "plate": "13a",
+   "x": [
+    1350,
+    1350
+   ],
+   "y": [
+    1590.4,
+    1831.0
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the movable wire, loose in the arm of F. Its bevelled ends meet the bevels of the fixed ones above and below: the inner line of each pair is its own"
+  },
+  "F_rim": {
+   "z0": 2.087,
+   "z1": 3.174,
+   "plate": "13b",
+   "x": [
+    345,
+    345
+   ],
+   "y": [
+    1158,
+    1389.5
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": "reaches up to the plate above, so F cannot rise"
+  },
+  "F_ring_A": {
+   "z0": 2.967,
+   "z1": 3.174,
+   "plate": "13b",
+   "x": [
+    310,
+    310
+   ],
+   "y": [
+    1158,
+    1201.9
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": "inner teeth, upper row"
+  },
+  "F_finger": {
+   "z0": 2.748,
+   "z1": 2.875,
+   "plate": "13b",
+   "x": [
+    240,
+    240
+   ],
+   "y": [
+    1221.6,
+    1248.7
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the two arms on the shaft of F"
+  },
+  "F_ring_B": {
+   "z0": 2.505,
+   "z1": 2.646,
+   "plate": "13b",
+   "x": [
+    310,
+    310
+   ],
+   "y": [
+    1270.3,
+    1300.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "inner teeth, middle row"
+  },
+  "F_ring_C": {
+   "z0": 2.263,
+   "z1": 2.426,
+   "plate": "13b",
+   "x": [
+    310,
+    310
+   ],
+   "y": [
+    1317.2,
+    1351.9
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "inner teeth, lower row"
+  },
+  "F_web": {
+   "z0": 2.086,
+   "z1": 2.207,
+   "plate": "13b",
+   "x": [
+    270,
+    300
+   ],
+   "y": [
+    1363.8,
+    1389.7
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the floor of the wheel"
+  },
+  "F_lock": {
+   "z0": 2.872,
+   "z1": 3.109,
+   "plate": "13b",
+   "x": [
+    400,
+    400
+   ],
+   "y": [
+    1171.9,
+    1222.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "F_gear": {
+   "z0": 2.465,
+   "z1": 2.766,
+   "plate": "13b",
+   "x": [
+    400,
+    400
+   ],
+   "y": [
+    1244.9,
+    1309.0
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "F_gear_bevel": {
+   "z0": 2.385,
+   "z1": 2.465,
+   "plate": "13b",
+   "x": [
+    400,
+    400
+   ],
+   "y": [
+    1309.0,
+    1326.0
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the teeth are bevelled below"
+  },
+  "F_arm": {
+   "z0": 0.636,
+   "z1": 1.072,
+   "plate": "13b",
+   "x": [
+    400,
+    400
+   ],
+   "y": [
+    1605.7,
+    1698.6
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the arm that carries the movable wire"
+  },
+  "F_hub_upper": {
+   "z0": 1.07,
+   "z1": 1.545,
+   "plate": "13b",
+   "x": [
+    null,
+    null
+   ],
+   "y": [
+    1505,
+    1606
+   ],
+   "measured": [
+    false,
+    false
+   ],
+   "note": "the thicker part of the hub: r 146 on Plate 11, so here sit the slanted arms T and B"
+  },
+  "F_cam_side": {
+   "z0": 2.102,
+   "z1": 2.396,
+   "plate": "13a",
+   "x": [
+    1492,
+    1492
+   ],
+   "y": [
+    1328.1,
+    1390.9
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "a small block under the teeth, beside the rim: one of the slanted cams R and L"
+  },
+  "F_cam_hub": {
+   "z0": 1.278,
+   "z1": 1.496,
+   "plate": "13b",
+   "x": [
+    14,
+    14
+   ],
+   "y": [
+    738.2,
+    784.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the slanted arm t, drawn on the hub in the storey above"
+  },
+  "F_bush": {
+   "z0": -0.492,
+   "z1": 2.208,
+   "plate": "13b",
+   "x": [
+    187,
+    187
+   ],
+   "y": [
+    1363.7,
+    1938.9
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the fixed tube on which F turns, hatched the other way"
+  },
+  "F_flange": {
+   "z0": -0.195,
+   "z1": -0.0,
+   "plate": "13b",
+   "x": [
+    300,
+    300
+   ],
+   "y": [
+    1834.0,
+    1875.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "its flange, let into the plate"
+  },
+  "E_fork": {
+   "z0": 1.782,
+   "z1": 2.151,
+   "plate": "13b",
+   "x": [
+    1100,
+    1100
+   ],
+   "y": [
+    415.9,
+    494.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "E_upper_lug": {
+   "z0": 2.222,
+   "z1": 2.537,
+   "plate": "13b",
+   "x": [
+    1010,
+    1010
+   ],
+   "y": [
+    333.7,
+    400.7
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the same lug of W, seen from the other side"
+  },
+  "E_lower_lug": {
+   "z0": 1.633,
+   "z1": 1.784,
+   "plate": "13b",
+   "x": [
+    1020,
+    1020
+   ],
+   "y": [
+    494.1,
+    526.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the same"
+  },
+  "E_pad": {
+   "z0": 1.157,
+   "z1": 1.323,
+   "plate": "13b",
+   "x": [
+    810,
+    820
+   ],
+   "y": [
+    594.4,
+    629.8
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the same"
+  },
+  "E_collar": {
+   "z0": 0.241,
+   "z1": 0.634,
+   "plate": "13b",
+   "x": [
+    1300,
+    1300
+   ],
+   "y": [
+    737.9,
+    821.5
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": ""
+  },
+  "E_ring": {
+   "z0": 0.076,
+   "z1": 0.238,
+   "plate": "13b",
+   "x": [
+    1220,
+    1220
+   ],
+   "y": [
+    822.1,
+    856.7
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the ring with the notches"
+  },
+  "E_foot": {
+   "z0": -0.003,
+   "z1": 0.079,
+   "plate": "13b",
+   "x": [
+    1220,
+    1220
+   ],
+   "y": [
+    856,
+    873.4
+   ],
+   "measured": [
+    false,
+    true
+   ],
+   "note": ""
+  },
+  "E_block": {
+   "z0": 0.072,
+   "z1": 1.07,
+   "plate": "13b",
+   "x": [
+    1420,
+    1460
+   ],
+   "y": [
+    641.7,
+    854.2
+   ],
+   "measured": [
+    true,
+    true
+   ],
+   "note": "the block with the click springs"
+  }
+ }
+}

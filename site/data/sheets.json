@@ -1,0 +1,170 @@
+[
+ {
+  "id": "plan-25",
+  "set": "engine",
+  "colour": 1,
+  "title": "The whole engine from above",
+  "no": "General Plan 25",
+  "date": "6 August 1840",
+  "text": "The mill stands around the large ring. The store stands along the rack on the right. Babbage had this plan printed in Paris.",
+  "read": "Its lines are the chalk on the floor of this site. The scale comes from the three feet drawn at the bottom.",
+  "credit": "Photograph by ArnoldReinhold, Wikimedia Commons, CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg",
+  "w": 3000,
+  "h": 2021
+ },
+ {
+  "id": "plate-11",
+  "set": "carriage",
+  "title": "The carriage from above",
+  "no": "Plate 11",
+  "date": "4 December 1836",
+  "text": "One storey, for one digit. The carry wheel is in the middle. Towards the top of the sheet are the warning and the row of pins, on the right the toothed sector and the long pinion. The wheels on the left count.",
+  "read": "Traced by Claude and by Astra, each without seeing the other’s lines, and then compared. The inside of the box with the counterweight is still open.",
+  "w": 2701,
+  "h": 1613
+ },
+ {
+  "id": "plate-13a",
+  "set": "carriage",
+  "title": "The carriage from the side, left half",
+  "no": "Plate 13",
+  "date": "4 December 1836",
+  "text": "The same mechanism cut from top to bottom, one storey for each digit. It gives the heights that can’t be seen from above.",
+  "read": "Astra traced the cut faces, and both measured the heights.",
+  "w": 1741,
+  "h": 2306
+ },
+ {
+  "id": "plate-13b",
+  "set": "carriage",
+  "title": "The carriage from the side, right half",
+  "no": "Plate 13",
+  "date": "4 December 1836",
+  "text": "The carry wheel cut open, and the warning on the right. The fold of the book runs between the two halves.",
+  "read": "Astra traced the cut faces, and both measured the heights.",
+  "w": 1707,
+  "h": 2301
+ },
+ {
+  "id": "plate-12",
+  "set": "carriage",
+  "title": "The chain of pins",
+  "no": "Plate 12",
+  "date": "4 December 1836",
+  "text": "Seven storeys of the pins that carry through a row of nines. Where the pins stand in line, each one lifts the next.",
+  "read": "Compared with the other plates, not traced yet.",
+  "w": 410,
+  "h": 1964
+ },
+ {
+  "id": "plate-01",
+  "set": "wheels",
+  "title": "A number wheel from above",
+  "no": "Plate 1",
+  "date": "1837",
+  "text": "Forty teeth on the rim, two for each digit, and the figures 0 to 9 twice round. Two arms on the shaft push two lugs inside the wheel. The numbers beside the shaft say how far it is raised or lowered to reach a wheel.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1330,
+  "h": 1130
+ },
+ {
+  "id": "plate-02",
+  "set": "wheels",
+  "title": "The wheels on their shaft",
+  "no": "Plate 2",
+  "date": "10 May 1837",
+  "text": "Four wheels to a storey, cut open. How far the shaft is raised or lowered decides which of the four its arms push.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1027,
+  "h": 2043
+ },
+ {
+  "id": "plate-03",
+  "set": "wheels",
+  "title": "The frame",
+  "no": "Plate 3",
+  "date": "10 May 1837",
+  "text": "Plates, uprights and thin rings, without the wheels.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1651,
+  "h": 1855
+ },
+ {
+  "id": "plate-04",
+  "set": "wheels",
+  "title": "Frame and wheels together",
+  "no": "Plate 4",
+  "date": "10 May 1837",
+  "text": "The wheels of Plate 2 in the frame of Plate 3. A column like this holds four numbers, one digit of each in every storey.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1701,
+  "h": 2013
+ },
+ {
+  "id": "plate-05",
+  "set": "wheels",
+  "title": "The top, with the sign",
+  "no": "Plate 5",
+  "date": "10 May 1837",
+  "text": "The upper end of a column. A rod beside it lifts the arms of the top wheels by themselves. We take those for the wheels that hold the sign, plus or minus.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1614,
+  "h": 2163
+ },
+ {
+  "id": "plate-06",
+  "set": "wheels",
+  "title": "The top again, without letters",
+  "no": "Plate 6",
+  "date": "1837",
+  "text": "The same parts once more. There are four wheels at the top here instead of two, and we don’t know what the second pair is for.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1575,
+  "h": 2138
+ },
+ {
+  "id": "plate-07",
+  "set": "wheels",
+  "title": "The top again, with letters",
+  "no": "Plate 7",
+  "date": "1837",
+  "text": "The letters connect this sheet with Plates 2 to 5. Here too there are four wheels at the top.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1703,
+  "h": 2151
+ },
+ {
+  "id": "plate-08",
+  "set": "hand",
+  "title": "The long wheels from above",
+  "no": "Plate 8",
+  "date": "April 1837",
+  "text": "The large wheel holds a digit. The two small ones take it off, and the two long ones at the bottom hand it on, either to another number or one place up.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1692,
+  "h": 1936
+ },
+ {
+  "id": "plate-09",
+  "set": "hand",
+  "title": "Set to hand a number on",
+  "no": "Plate 9",
+  "date": "April 1837",
+  "text": "The same wheels from the side. The long wheels S are down, so every digit crosses over at its own height.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing.",
+  "w": 1716,
+  "h": 2155
+ },
+ {
+  "id": "plate-10",
+  "set": "hand",
+  "title": "Set to move it by one place",
+  "no": "Plate 10",
+  "date": "1837 or 1838",
+  "text": "The long wheels S are raised by about half an inch and now reach the storey above. In one direction every digit moves up one place, in the other it moves down.",
+  "read": "Traced by Astra, and measured by Claude without seeing that tracing. A copy with Babbage’s letters is dated April 1838. Bromley counts the sheet among those of 1837.",
+  "w": 1677,
+  "h": 2155
+ }
+]

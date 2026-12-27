@@ -1,0 +1,32 @@
+[
+  {
+    "part": "E_fork[1]",
+    "old": "Unchanged model.json, one pixel (1/152 inch) already inset by model.py. No simultaneous fit of the two jaws from N ≈ 2.21° to 5.87°.",
+    "new": "Inset the outline by a further 0.5/152 = 0.00328947 inch normal to each edge, using intersecting parallel offsets at corners. No height or centre change. relief:false disables this.",
+    "reason": "Required clearance measured on the opposed walls of lever2[2]. 0.003 inch still binds. Half a pixel leaves at least 0.017 degree of motion for e. It is a choice within the ink width, not an observed manufacturing dimension."
+  },
+  {
+    "part": "S_long[0] / G[0]",
+    "old": "Start both S and P at zero.",
+    "new": "Seat free P to the nearest contact with S, initially -0.26388 degree. No change of outline or bearing.",
+    "reason": "The outlines overlap at their common origin. P is clear of D and free to turn before it rises."
+  },
+  {
+    "part": "C_collar[1] / C_drum[0]",
+    "old": "Nominal stop .601 inch.",
+    "new": "Use the actual faces, giving .599 inch. Stop at bottom zero within .001 inch when G descends .600.",
+    "reason": "3.697 - .489 - 2.609 is .599. No height in the model was changed."
+  },
+  {
+    "part": "C_teeth[0] / S_big[0]",
+    "old": "Square upper edges on the prism up to 2.951 inches. No lead when entering mesh.",
+    "new": "Allow S to slide to the nearest free flank during the first .107 inch of engagement (shoulder 2.844, tip 2.951). Linear take-up of angular interference over that height. bevels:false disables this.",
+    "reason": "The third consecutive operation catches at the tip. The height is from a1-bevel. Plate 8 supports sloped flanks. Linear lead is our approximation, not a reconstruction of the actual bevel surface."
+  },
+  {
+    "part": "E_springs[4], E_springs[5]",
+    "old": "Undeformed leaves moving as one with E overlap the E_detent[0] ring between notches.",
+    "new": "For the interference check and close views use springTips(model, E_angle) to open each leaf about its outermost attachment until just clear. No outline or z edits. Poses keep the specified common E transform.",
+    "reason": "The springs must bend over the ring. Rotation at the root approximates opening and comes from the two actual polygons. Stiffness is unknown. The independent check includes the rigid rendering too."
+  }
+]

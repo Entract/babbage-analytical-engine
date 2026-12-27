@@ -1,0 +1,26 @@
+{
+  "count": 200,
+  "correct": 200,
+  "negative": 48,
+  "adds": 103,
+  "clearFailures": 0,
+  "entryFailures": 0,
+  "topErrors": 0,
+  "warnings": 0,
+  "jams": 0,
+  "worstZero": 0.44554,
+  "worstStep": 0.1875,
+  "firstJam": null,
+  "firstWrong": null,
+  "final": "464290",
+  "strokes": {
+    "steps": 1075191,
+    "top": 0.5639999999999997,
+    "lower": 508,
+    "lowerMax": 0.7756848144690593,
+    "maxStep": 0.18750000000363798,
+    "maxLead": 0.2665875244201743,
+    "entries": 273,
+    "backdrives": 863
+  }
+}

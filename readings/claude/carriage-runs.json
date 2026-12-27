@@ -1,0 +1,14 @@
+[
+{"storeys": 3, "op": "-", "sums": 2500, "right": 2500, "wrong": 0, "first": [], "seconds": 521},
+{"storeys": 3, "op": "-", "sums": 2500, "right": 2500, "wrong": 0, "first": [], "seconds": 553},
+{"storeys": 3, "op": "-", "sums": 2500, "right": 2500, "wrong": 0, "first": [], "seconds": 564},
+{"storeys": 3, "op": "-", "sums": 2500, "right": 2500, "wrong": 0, "first": [], "seconds": 587},
+{"storeys": 3, "op": "+", "sums": 1667, "right": 1667, "wrong": 0, "first": [], "seconds": 554},
+{"storeys": 3, "op": "+", "sums": 1667, "right": 1667, "wrong": 0, "first": [], "seconds": 556},
+{"storeys": 3, "op": "+", "sums": 1667, "right": 1667, "wrong": 0, "first": [], "seconds": 542},
+{"storeys": 3, "op": "+", "sums": 1667, "right": 1667, "wrong": 0, "first": [], "seconds": 520},
+{"storeys": 3, "op": "+", "sums": 1666, "right": 1666, "wrong": 0, "first": [], "seconds": 479},
+{"storeys": 3, "op": "+", "sums": 1666, "right": 1666, "wrong": 0, "first": [], "seconds": 579},
+{"storeys": 40, "op": "-", "sums": 40, "right": 40, "wrong": 0, "first": [], "seconds": 176},
+{"storeys": 40, "op": "+", "sums": 40, "right": 40, "wrong": 0, "first": [], "seconds": 284}
+]

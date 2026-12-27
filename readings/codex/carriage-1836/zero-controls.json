@@ -1,0 +1,37 @@
+{
+  "drawn": {
+    "count": 100,
+    "correct": 54,
+    "negative": 0,
+    "adds": 0,
+    "clearFailures": 0,
+    "entryFailures": 0,
+    "topErrors": 0,
+    "warnings": 0,
+    "jams": 46,
+    "worstZero": 0.4368,
+    "worstStep": 0.1875,
+    "firstJam": {
+      "i": 2,
+      "initial": 614296,
+      "row": "+",
+      "message": "u sinks step 151 storey 1 F_finger[0] at 0.00000° trapped against F_inner[1] at 0.00000°"
+    },
+    "firstWrong": null
+  },
+  "square": {
+    "count": 100,
+    "correct": 100,
+    "negative": 0,
+    "adds": 0,
+    "clearFailures": 0,
+    "entryFailures": 0,
+    "topErrors": 0,
+    "warnings": 0,
+    "jams": 0,
+    "worstZero": 0.43785,
+    "worstStep": 0.1875,
+    "firstJam": null,
+    "firstWrong": null
+  }
+}

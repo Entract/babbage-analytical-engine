@@ -1,0 +1,35 @@
+{
+  "plus": {
+    "poses": 4500,
+    "counts": {
+      "same": 27000,
+      "box candidates": 3052425,
+      "adjacent": 22500
+    },
+    "unique": 349834,
+    "interferences": 0,
+    "examples": []
+  },
+  "minus": {
+    "poses": 3392,
+    "counts": {
+      "same": 23744,
+      "box candidates": 2695105,
+      "adjacent": 20352
+    },
+    "unique": 208657,
+    "interferences": 0,
+    "examples": []
+  },
+  "other": {
+    "poses": 3362,
+    "counts": {
+      "same": 23534,
+      "box candidates": 2667729,
+      "adjacent": 20172
+    },
+    "unique": 187892,
+    "interferences": 0,
+    "examples": []
+  }
+}

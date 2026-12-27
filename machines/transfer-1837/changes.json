@@ -1,0 +1,91 @@
+{
+  "pairs": [
+    {
+      "a": "A",
+      "b": "G",
+      "d": 3,
+      "observed": 2.986984173,
+      "error": -0.013015827,
+      "rawMinPitch": -0.020764476,
+      "relief": 0.0033,
+      "minPitch": 0.000243957
+    },
+    {
+      "a": "A",
+      "b": "J",
+      "d": 3,
+      "observed": 2.995625752,
+      "error": -0.004374248,
+      "rawMinPitch": -0.023918296,
+      "relief": 0.0038,
+      "minPitch": 0.000273256
+    },
+    {
+      "a": "J",
+      "b": "L-fine",
+      "d": 2.4,
+      "observed": 2.399458874,
+      "error": -0.000541126,
+      "rawMinPitch": 0.011704329,
+      "relief": 0,
+      "minPitch": 0.011704289
+    },
+    {
+      "a": "G",
+      "b": "S-fine",
+      "d": 2.4,
+      "observed": 2.414453187,
+      "error": 0.014453187,
+      "rawMinPitch": 0.036409592,
+      "relief": 0,
+      "minPitch": 0.036409576
+    },
+    {
+      "a": "L-broad",
+      "b": "S-broad",
+      "d": 3.5,
+      "observed": 3.556525449,
+      "error": 0.056525449,
+      "rawMinPitch": -0.009888535,
+      "relief": 0.0021,
+      "minPitch": 0.000397808
+    }
+  ],
+  "phase": {
+    "A": 0.3415213,
+    "G": 0.046505623,
+    "J": -1.133689605,
+    "L": 0.515550834,
+    "S": -0.44984283
+  },
+  "relief": {
+    "G": 0.0033,
+    "J": 0.0038,
+    "L-fine": 0,
+    "S-fine": 0,
+    "L-broad": 0.00105,
+    "S-broad": 0.00105
+  },
+  "storey": 3.697,
+  "tipRegistrationPx": {
+    "arms": 5,
+    "lugs": 3.8
+  },
+  "inferences": [
+    "Centre opposed tips on the hub of Plate 1. The raw offsets admit no common parking angle.",
+    "Whole wheels are mounted at the recorded phases. The broad to fine phase is preserved on L and S.",
+    "Far end of L repeats its measured broad row. S has a single broad course.",
+    "Pegs use the pointed axial section and 14 equally spaced bores at their mean radius. Shaft held against rotation.",
+    "Wedge, control order and free sliding constraints are ours. See the report for the contact approximations."
+  ],
+  "lockTip": {
+    "observed": 1.913703227,
+    "limit": 1.89056331,
+    "working": 1.8905
+  },
+  "bore": {
+    "observed": 1.166664012,
+    "swept": 1.167226547,
+    "working": 1.1679
+  }
+}

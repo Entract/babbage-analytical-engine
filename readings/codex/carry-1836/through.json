@@ -1,0 +1,58 @@
+{
+  "working": {
+    "total": 100,
+    "correct": 100,
+    "jams": 0,
+    "wrong": 0,
+    "firstJam": null,
+    "firstWrong": null,
+    "maxOffset": 0.08289,
+    "maxLead": 0,
+    "maxStep": 0.14378,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 0,
+    "backdrives": 765,
+    "steps": 203940,
+    "unreached": 0
+  },
+  "rigid": {
+    "total": 100,
+    "correct": 0,
+    "jams": 100,
+    "wrong": 0,
+    "firstJam": {
+      "i": 0,
+      "a": 99,
+      "b": 1,
+      "where": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    },
+    "firstWrong": null,
+    "maxOffset": 0,
+    "maxLead": 0,
+    "maxStep": 0,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 0,
+    "backdrives": 0,
+    "steps": 0,
+    "unreached": 0
+  },
+  "square": {
+    "total": 100,
+    "correct": 100,
+    "jams": 0,
+    "wrong": 0,
+    "firstJam": null,
+    "firstWrong": null,
+    "maxOffset": 0.08289,
+    "maxLead": 0,
+    "maxStep": 0.14378,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 0,
+    "backdrives": 765,
+    "steps": 203940,
+    "unreached": 0
+  }
+}

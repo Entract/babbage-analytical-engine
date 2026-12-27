@@ -1,0 +1,262 @@
+{
+ "fixed pin 0.15 inch longer": {
+  "new": 19,
+  "first": [
+   [
+    40,
+    0.426,
+    "the two arms sink and turn (their lugs are pushed: not counted)",
+    "W_wire[0]",
+    "wire[0]",
+    "above"
+   ],
+   [
+    11,
+    0.426,
+    "warnings and pins rise, the wheel above at any digit",
+    "W_wire[0]",
+    "wire[0]",
+    "above"
+   ]
+  ]
+ },
+ "loose pins 0.15 longer at the foot": {
+  "new": 19,
+  "first": [
+   [
+    40,
+    0.426,
+    "the two arms sink and turn (their lugs are pushed: not counted)",
+    "W_wire[0]",
+    "wire[0]",
+    "above"
+   ],
+   [
+    11,
+    0.426,
+    "warnings and pins rise, the wheel above at any digit",
+    "W_wire[0]",
+    "wire[0]",
+    "above"
+   ]
+  ]
+ },
+ "arm c of the lever 0.1 higher": {
+  "new": 12,
+  "first": [
+   [
+    80,
+    0.089,
+    "the wheel turns once round, lever raised",
+    "F_gear[0]",
+    "lever2[1]",
+    ""
+   ],
+   [
+    36,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "F_cams2[1]",
+    "lever2[1]",
+    ""
+   ]
+  ]
+ },
+ "flat piece of the lever 0.1 higher": {
+  "new": 4,
+  "first": [
+   [
+    80,
+    0.112,
+    "the wheel turns once round, lever raised",
+    "F_body[1]",
+    "lever2[0]",
+    ""
+   ],
+   [
+    80,
+    0.072,
+    "the wheel turns once round, lever raised",
+    "F_body[0]",
+    "lever2[0]",
+    ""
+   ]
+  ]
+ },
+ "sector 0.1 higher": {
+  "new": 4,
+  "first": [
+   [
+    40,
+    0.14,
+    "the wheel turns once round, lever raised",
+    "C_teeth[0]",
+    "S_big[0]",
+    ""
+   ],
+   [
+    40,
+    0.14,
+    "the wheel turns once round, lever lowered",
+    "C_teeth[0]",
+    "S_big[0]",
+    ""
+   ]
+  ]
+ },
+ "collars of the warnings 0.15 higher": {
+  "new": 32,
+  "first": [
+   [
+    110,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "E_fork[2]",
+    "E_detent[1]",
+    ""
+   ],
+   [
+    110,
+    0.046,
+    "warnings and pins rise, the wheel above at any digit",
+    "E_springs[0]",
+    "E_detent[1]",
+    ""
+   ]
+  ]
+ },
+ "warnings moved aside by 0.2 inch": {
+  "new": 51,
+  "first": [
+   [
+    110,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "E_fork[2]",
+    "E_shaft[0]",
+    "above"
+   ],
+   [
+    110,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "E_fork[2]",
+    "E_shaft[0]",
+    ""
+   ]
+  ]
+ },
+ "lower lug 0.2 higher": {
+  "new": 16,
+  "first": [
+   [
+    110,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "W_lug[0]",
+    "E_fork[0]",
+    ""
+   ],
+   [
+    80,
+    0.14,
+    "the wheel turns once round, lever raised",
+    "W_lug[0]",
+    "E_fork[0]",
+    ""
+   ]
+  ]
+ },
+ "fixed pin moved aside by 0.15 inch": {
+  "new": 0,
+  "first": []
+ },
+ "sector moved aside by 0.12 inch": {
+  "new": 3,
+  "first": [
+   [
+    6,
+    0.089,
+    "the lifted sectors turn, all wheels with them",
+    "C_teeth[0]",
+    "S_big[0]",
+    ""
+   ],
+   [
+    4,
+    0.089,
+    "the shaft sinks and the collars push them down",
+    "C_teeth[0]",
+    "S_big[0]",
+    ""
+   ]
+  ]
+ },
+ "arms of the loose pins 0.15 lower": {
+  "new": 32,
+  "first": [
+   [
+    110,
+    0.175,
+    "warnings and pins rise, the wheel above at any digit",
+    "F_arms[3]",
+    "F_bush[1]",
+    ""
+   ],
+   [
+    110,
+    0.072,
+    "warnings and pins rise, the wheel above at any digit",
+    "F_arms[2]",
+    "F_bush[1]",
+    ""
+   ]
+  ]
+ },
+ "finger moved aside by 0.2 inch": {
+  "new": 0,
+  "first": []
+ },
+ "wheel in between 0.57 higher at rest": {
+  "new": 9,
+  "first": [
+   [
+    110,
+    0.175,
+    "warnings and pins rise, the wheel above at any digit",
+    "S_big[0]",
+    "G[0]",
+    ""
+   ],
+   [
+    80,
+    0.175,
+    "the wheel turns once round, lever raised",
+    "S_big[0]",
+    "G[0]",
+    ""
+   ]
+  ]
+ },
+ "lifting plate 0.1 higher": {
+  "new": 32,
+  "first": [
+   [
+    110,
+    1.041,
+    "warnings and pins rise, the wheel above at any digit",
+    "S_long[0]",
+    "bridge[0]",
+    ""
+   ],
+   [
+    110,
+    0.14,
+    "warnings and pins rise, the wheel above at any digit",
+    "S_long[1]",
+    "bridge[0]",
+    ""
+   ]
+  ]
+ }
+}

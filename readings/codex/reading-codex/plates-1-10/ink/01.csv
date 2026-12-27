@@ -1,0 +1,116 @@
+component,x,y,width,height,pixels,search area (provisional)
+115,642,990,35,62,925,index below zero
+34,598,428,115,26,774,arrows and printed spindle values
+32,1176,418,38,39,506,"rim, lock or eye interruption"
+31,137,408,37,38,498,"rim, lock or eye interruption"
+15,577,230,113,19,445,arrows and printed spindle values
+41,639,464,39,36,439,arrows and printed spindle values
+20,586,257,110,16,393,arrows and printed spindle values
+63,914,522,29,26,378,"a b letters, lug contours or dotted alternative"
+70,616,578,31,24,338,arrows and printed spindle values
+66,357,559,22,38,328,"a b letters, lug contours or dotted alternative"
+60,616,520,30,24,317,arrows and printed spindle values
+52,377,515,28,24,312,"a b letters, lug contours or dotted alternative"
+44,938,469,24,34,302,"a b letters, lug contours or dotted alternative"
+107,777,897,24,26,297,numeral band or lock point
+69,668,577,34,26,271,arrows and printed spindle values
+100,884,845,21,26,269,numeral band or lock point
+7,536,150,19,25,260,arrows and printed spindle values
+98,426,840,21,26,256,numeral band or lock point
+82,1023,644,21,24,254,numeral band or lock point
+29,278,393,19,26,244,numeral band or lock point
+13,426,201,20,25,238,numeral band or lock point
+53,261,516,27,26,236,numeral band or lock point
+61,1044,521,26,27,230,numeral band or lock point
+87,965,756,31,33,229,numeral band or lock point
+30,1024,404,27,26,228,numeral band or lock point
+109,654,918,20,23,227,numeral band or lock point
+58,681,519,16,25,225,arrows and printed spindle values
+81,273,644,26,25,220,numeral band or lock point
+72,715,578,19,23,215,arrows and printed spindle values
+86,338,753,21,24,209,numeral band or lock point
+12,893,199,16,23,197,"rim, lock or eye interruption"
+4,657,129,20,20,174,arrows and printed spindle values
+71,697,578,16,24,171,arrows and printed spindle values
+56,715,517,16,25,167,arrows and printed spindle values
+22,987,290,12,24,143,"rim, lock or eye interruption"
+108,533,899,13,22,133,numeral band or lock point
+59,701,519,8,24,124,arrows and printed spindle values
+6,785,144,16,22,115,"rim, lock or eye interruption"
+21,344,287,17,13,96,numeral band or lock point
+103,914,857,19,27,96,"rim, lock or eye interruption"
+88,979,794,31,18,89,"rim, lock or eye interruption"
+24,337,302,13,18,85,numeral band or lock point
+38,638,460,5,17,62,arrows and printed spindle values
+28,1037,358,20,11,57,"rim, lock or eye interruption"
+8,867,152,12,24,55,"rim, lock or eye interruption"
+39,631,461,5,17,55,arrows and printed spindle values
+54,948,516,10,12,51,"a b letters, lug contours or dotted alternative"
+25,979,304,7,8,46,numeral band or lock point
+64,712,532,6,10,45,arrows and printed spindle values
+42,965,466,8,10,44,"a b letters, lug contours or dotted alternative"
+68,864,575,8,9,31,"a b letters, lug contours or dotted alternative"
+16,983,236,7,9,27,"rim, lock or eye interruption"
+9,419,165,9,9,26,"rim, lock or eye interruption"
+62,672,522,6,6,24,arrows and printed spindle values
+92,976,823,8,9,23,"rim, lock or eye interruption"
+55,1019,516,7,5,22,"rim, lock or eye interruption"
+90,965,813,8,7,22,"rim, lock or eye interruption"
+102,363,851,9,8,21,"rim, lock or eye interruption"
+110,508,922,4,9,20,"rim, lock or eye interruption"
+111,503,937,4,10,18,"rim, lock or eye interruption"
+65,657,538,7,3,17,arrows and printed spindle values
+43,1074,467,6,4,16,"rim, lock or eye interruption"
+51,870,514,4,6,16,"a b letters, lug contours or dotted alternative"
+75,1084,591,6,4,16,"rim, lock or eye interruption"
+80,966,607,5,4,15,"a b letters, lug contours or dotted alternative"
+37,1065,459,6,4,14,"rim, lock or eye interruption"
+50,1059,483,5,5,14,"rim, lock or eye interruption"
+57,1008,517,5,4,14,"rim, lock or eye interruption"
+40,246,464,5,4,13,"rim, lock or eye interruption"
+45,234,471,5,4,13,"rim, lock or eye interruption"
+49,1092,476,7,3,13,"rim, lock or eye interruption"
+76,240,593,5,4,12,"rim, lock or eye interruption"
+46,1083,473,5,3,11,"rim, lock or eye interruption"
+112,572,958,3,6,9,"rim, lock or eye interruption"
+3,614,94,3,4,8,arrows and printed spindle values
+73,231,588,3,3,7,"rim, lock or eye interruption"
+79,255,606,3,4,7,"rim, lock or eye interruption"
+83,984,648,2,4,7,"rim, lock or eye interruption"
+113,638,969,2,6,7,"rim, lock or eye interruption"
+26,389,323,2,4,6,"fringe or small dash, unresolved"
+77,1065,596,2,3,6,"fringe or small dash, unresolved"
+36,994,439,3,2,5,"fringe or small dash, unresolved"
+48,224,475,3,3,5,"fringe or small dash, unresolved"
+78,249,600,3,2,5,"fringe or small dash, unresolved"
+23,1030,291,3,2,4,"fringe or small dash, unresolved"
+74,1096,589,3,2,4,"fringe or small dash, unresolved"
+97,380,839,4,4,4,"fringe or small dash, unresolved"
+99,375,844,4,4,4,"fringe or small dash, unresolved"
+14,465,228,2,2,3,"fringe or small dash, unresolved"
+17,470,246,2,2,3,"fringe or small dash, unresolved"
+35,349,434,2,2,3,"fringe or small dash, unresolved"
+47,466,474,3,3,3,"fringe or small dash, unresolved"
+67,876,569,2,2,3,"fringe or small dash, unresolved"
+93,879,826,3,3,3,"fringe or small dash, unresolved"
+11,570,179,1,2,2,"fringe or small dash, unresolved"
+33,729,423,2,1,2,"fringe or small dash, unresolved"
+1,684,91,1,1,1,"fringe or small dash, unresolved"
+2,684,93,1,1,1,"fringe or small dash, unresolved"
+5,482,133,1,1,1,"fringe or small dash, unresolved"
+10,469,178,1,1,1,"fringe or small dash, unresolved"
+18,575,248,1,1,1,"fringe or small dash, unresolved"
+19,322,256,1,1,1,"fringe or small dash, unresolved"
+27,969,329,1,1,1,"fringe or small dash, unresolved"
+84,1036,699,1,1,1,"fringe or small dash, unresolved"
+85,301,738,1,1,1,"fringe or small dash, unresolved"
+89,964,811,1,1,1,"fringe or small dash, unresolved"
+91,974,821,1,1,1,"fringe or small dash, unresolved"
+94,851,828,1,1,1,"fringe or small dash, unresolved"
+95,883,829,1,1,1,"fringe or small dash, unresolved"
+96,452,834,1,1,1,"fringe or small dash, unresolved"
+101,373,849,1,1,1,"fringe or small dash, unresolved"
+104,357,860,1,1,1,"fringe or small dash, unresolved"
+105,534,861,1,1,1,"fringe or small dash, unresolved"
+106,933,885,1,1,1,"fringe or small dash, unresolved"
+114,640,976,1,1,1,"fringe or small dash, unresolved"

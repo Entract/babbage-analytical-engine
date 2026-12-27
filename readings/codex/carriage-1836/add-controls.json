@@ -1,0 +1,46 @@
+{
+  "drawn": {
+    "count": 500,
+    "correct": 254,
+    "negative": 0,
+    "adds": 254,
+    "clearFailures": 0,
+    "entryFailures": 0,
+    "topErrors": 0,
+    "warnings": 0,
+    "jams": 246,
+    "worstZero": 0.04501,
+    "worstStep": 0.1875,
+    "firstJam": {
+      "i": 5,
+      "initial": 91211,
+      "row": "+",
+      "a": 516105,
+      "b": 575226,
+      "message": "u sinks step 151 storey 4 F_finger[0] at 0.00000° trapped against F_inner[1] at 0.00000°"
+    },
+    "firstWrong": null
+  },
+  "square": {
+    "count": 500,
+    "correct": 0,
+    "negative": 0,
+    "adds": 0,
+    "clearFailures": 0,
+    "entryFailures": 0,
+    "topErrors": 0,
+    "warnings": 0,
+    "jams": 500,
+    "worstZero": 0.43785,
+    "worstStep": 0.1875,
+    "firstJam": {
+      "i": 0,
+      "initial": 434410,
+      "row": "+",
+      "a": 711044,
+      "b": 550844,
+      "message": "P rises step 27 storey 1 G[0] at -0.26388° trapped against F_gear[0] at 161.56215°"
+    },
+    "firstWrong": null
+  }
+}

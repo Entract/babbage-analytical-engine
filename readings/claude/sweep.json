@@ -1,0 +1,403 @@
+{
+ "the lock opens": {
+  "positions": 15,
+  "free": true,
+  "hits": []
+ },
+ "the lock closed at every digit": {
+  "positions": 10,
+  "free": true,
+  "hits": []
+ },
+ "the wheel in between rises into gear, at every digit": {
+  "positions": 110,
+  "free": true,
+  "hits": []
+ },
+ "the wheel turns, the one in between out of gear": {
+  "positions": 120,
+  "free": true,
+  "hits": []
+ },
+ "the double pinion rises": {
+  "positions": 11,
+  "free": true,
+  "hits": []
+ },
+ "the carry lever is raised and lowered": {
+  "positions": 13,
+  "free": true,
+  "hits": []
+ },
+ "the wheel turns once round, lever in the middle": {
+  "positions": 240,
+  "free": true,
+  "hits": []
+ },
+ "the wheel turns once round, lever raised": {
+  "positions": 240,
+  "free": true,
+  "hits": [
+   {
+    "pair": [
+     "E_fork[1]",
+     "lever2[2]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": true,
+    "times": 240,
+    "deep": 0.072,
+    "high": 0.241,
+    "at": [
+     0.99,
+     -2.73
+    ],
+    "worst": "0.0",
+    "where": [
+     "0.0",
+     "-358.5"
+    ]
+   },
+   {
+    "pair": [
+     "E_springs[5]",
+     "E_detent[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 240,
+    "deep": 0.012,
+    "high": 0.128,
+    "at": [
+     2.55,
+     -3.44
+    ],
+    "worst": "0.0",
+    "where": [
+     "0.0",
+     "-358.5"
+    ]
+   }
+  ]
+ },
+ "the wheel turns once round, lever lowered": {
+  "positions": 240,
+  "free": true,
+  "hits": [
+   {
+    "pair": [
+     "E_fork[1]",
+     "lever2[2]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": true,
+    "times": 240,
+    "deep": 0.072,
+    "high": 0.238,
+    "at": [
+     0.84,
+     -3.26
+    ],
+    "worst": "0.0",
+    "where": [
+     "0.0",
+     "-358.5"
+    ]
+   },
+   {
+    "pair": [
+     "F_cams[1]",
+     "lever2[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 1,
+    "deep": 0.015,
+    "high": 0.218,
+    "at": [
+     0.32,
+     -1.83
+    ],
+    "worst": "-166.5",
+    "where": [
+     "-166.5",
+     "-166.5"
+    ]
+   },
+   {
+    "pair": [
+     "E_springs[5]",
+     "E_detent[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 240,
+    "deep": 0.012,
+    "high": 0.128,
+    "at": [
+     2.67,
+     -3.09
+    ],
+    "worst": "0.0",
+    "where": [
+     "0.0",
+     "-358.5"
+    ]
+   }
+  ]
+ },
+ "warnings and pins rise, the wheel above at any digit": {
+  "positions": 330,
+  "free": true,
+  "hits": [
+   {
+    "pair": [
+     "E_fork[1]",
+     "lever2[2]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": true,
+    "times": 180,
+    "deep": 0.015,
+    "high": 0.369,
+    "at": [
+     0.98,
+     -2.75
+    ],
+    "worst": "(-14.7, 0, 0.0)",
+    "where": [
+     "(-14.7, 0, 0.0)",
+     "(16.9, 9, 0.52)"
+    ]
+   },
+   {
+    "pair": [
+     "E_springs[5]",
+     "E_detent[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 220,
+    "deep": 0.012,
+    "high": 0.128,
+    "at": [
+     2.55,
+     -3.44
+    ],
+    "worst": "(-14.7, 0, 0.0)",
+    "where": [
+     "(-14.7, 0, 0.0)",
+     "(16.9, 9, 0.65)"
+    ]
+   }
+  ]
+ },
+ "the sectors turn, all down": {
+  "positions": 19,
+  "free": true,
+  "hits": []
+ },
+ "the sectors rise": {
+  "positions": 13,
+  "free": false,
+  "hits": [
+   {
+    "pair": [
+     "C_drum[5]",
+     "trip[0]",
+     ""
+    ],
+    "meant": false,
+    "height_ours": true,
+    "times": 10,
+    "deep": 0.175,
+    "high": 0.227,
+    "at": [
+     3.68,
+     -2.21
+    ],
+    "worst": "0.05",
+    "where": [
+     "0.05",
+     "0.5"
+    ]
+   }
+  ]
+ },
+ "the lifted sectors turn, all wheels with them": {
+  "positions": 19,
+  "free": true,
+  "hits": []
+ },
+ "the shaft sinks and the collars push them down": {
+  "positions": 13,
+  "free": true,
+  "hits": []
+ },
+ "the two arms sink and turn (their lugs are pushed: not counted)": {
+  "positions": 122,
+  "free": true,
+  "hits": [
+   {
+    "pair": [
+     "F_inner[1]",
+     "F_finger[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 5,
+    "deep": 0.089,
+    "high": 0.123,
+    "at": [
+     -1.19,
+     -0.4
+    ],
+    "worst": "(-0.225, -168.0)",
+    "where": [
+     "(-0.225, -165.0)",
+     "(-0.225, -177.0)"
+    ]
+   },
+   {
+    "pair": [
+     "F_inner[3]",
+     "F_finger[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 5,
+    "deep": 0.089,
+    "high": 0.078,
+    "at": [
+     -1.25,
+     0.02
+    ],
+    "worst": "(-0.4, -9.0)",
+    "where": [
+     "(-0.4, -3.0)",
+     "(-0.4, -15.0)"
+    ]
+   },
+   {
+    "pair": [
+     "F_inner[4]",
+     "F_finger[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 5,
+    "deep": 0.089,
+    "high": 0.078,
+    "at": [
+     1.26,
+     0.01
+    ],
+    "worst": "(-0.4, -6.0)",
+    "where": [
+     "(-0.4, -3.0)",
+     "(-0.4, -15.0)"
+    ]
+   },
+   {
+    "pair": [
+     "F_inner[2]",
+     "F_finger[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 5,
+    "deep": 0.072,
+    "high": 0.123,
+    "at": [
+     1.19,
+     0.4
+    ],
+    "worst": "(-0.225, -168.0)",
+    "where": [
+     "(-0.225, -165.0)",
+     "(-0.225, -177.0)"
+    ]
+   }
+  ]
+ },
+ "the warning turns, the lever with it": {
+  "positions": 21,
+  "free": true,
+  "hits": [
+   {
+    "pair": [
+     "E_springs[5]",
+     "E_detent[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 19,
+    "deep": 0.029,
+    "high": 0.128,
+    "at": [
+     2.65,
+     -3.21
+    ],
+    "worst": "4.3",
+    "where": [
+     "-14.7",
+     "16.9"
+    ]
+   },
+   {
+    "pair": [
+     "E_fork[1]",
+     "lever2[2]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": true,
+    "times": 3,
+    "deep": 0.015,
+    "high": 0.369,
+    "at": [
+     0.98,
+     -2.75
+    ],
+    "worst": "-14.7",
+    "where": [
+     "-14.7",
+     "-11.5"
+    ]
+   },
+   {
+    "pair": [
+     "E_springs[4]",
+     "E_detent[0]",
+     ""
+    ],
+    "meant": true,
+    "height_ours": false,
+    "times": 14,
+    "deep": 0.015,
+    "high": 0.128,
+    "at": [
+     1.44,
+     -3.5
+    ],
+    "worst": "-10.0",
+    "where": [
+     "-11.5",
+     "12.2"
+    ]
+   }
+  ]
+ }
+}

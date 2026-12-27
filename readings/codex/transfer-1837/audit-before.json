@@ -1,0 +1,145 @@
+{
+  "cycles": {
+    "clear": 526,
+    "move": 748,
+    "up": 724,
+    "down": 774
+  },
+  "pieces": 230,
+  "pairs": 25149,
+  "checks": 485243,
+  "tolerance": 0.00006,
+  "movements": 16111,
+  "contacts": {
+    "wedge0 -> lock0": 8,
+    "wedge1 -> lock1": 8,
+    "wedge2 -> lock2": 4,
+    "wedge3 -> lock3": 9,
+    "arm0 -> b0/0": 840,
+    "arm0 -> b0/1": 1080,
+    "arm1 -> b0/2": 880,
+    "arm1 -> b0/3": 1000,
+    "A1 -> G": 1528,
+    "G -> A1": 1528,
+    "G -> lock0": 895,
+    "lock0 -> G": 891,
+    "A3 -> G": 884,
+    "G -> A3": 884,
+    "G -> lock2": 528,
+    "lock2 -> G": 506,
+    "A4 -> J": 1845,
+    "J -> A4": 1845,
+    "lock3 -> J": 1054,
+    "J -> lock3": 1066,
+    "G -> S fine": 2389,
+    "S fine -> G": 2388,
+    "A2 -> J": 680,
+    "J -> A2": 680,
+    "lock1 -> J": 408,
+    "J -> lock1": 357,
+    "J -> L fine": 2520,
+    "L fine -> J": 2520,
+    "S head -> L head": 844,
+    "L head -> S head": 844,
+    "peg carrier -> L fine": 13,
+    "S head -> L foot": 1568,
+    "L foot -> S head": 1568
+  },
+  "unexplained": {
+    "A3:0": [
+      1,
+      1160,
+      "close wedges"
+    ],
+    "A1:1": [
+      1,
+      1885,
+      "close wedges"
+    ],
+    "A3:1": [
+      1,
+      1160,
+      "close wedges"
+    ],
+    "A1:2": [
+      1,
+      1885,
+      "close wedges"
+    ],
+    "A1:3": [
+      1,
+      1885,
+      "close wedges"
+    ],
+    "A3:3": [
+      1,
+      1160,
+      "close wedges"
+    ],
+    "A3:4": [
+      1,
+      1160,
+      "close wedges"
+    ]
+  },
+  "penetrations": {
+    "G / lock0": 912,
+    "G / lock1": 270,
+    "G / lock2": 528,
+    "J / lock1": 678,
+    "J / lock3": 1129,
+    "peg carrier / L foot": 15300,
+    "peg carrier / L fine": 2556
+  },
+  "first": {
+    "G / lock0": [
+      787,
+      "move",
+      "sweep",
+      "G:0",
+      "A0:0"
+    ],
+    "G / lock1": [
+      236,
+      "clear",
+      "sweep",
+      "G:0",
+      "A1:0"
+    ],
+    "G / lock2": [
+      1563,
+      "up",
+      "sweep",
+      "G:0",
+      "A2:0"
+    ],
+    "J / lock1": [
+      236,
+      "clear",
+      "sweep",
+      "J:0",
+      "A1:0"
+    ],
+    "J / lock3": [
+      786,
+      "move",
+      "sweep",
+      "J:0",
+      "A3:0"
+    ],
+    "peg carrier / L foot": [
+      0,
+      "clear",
+      "rest",
+      "pegs:0",
+      "L:0"
+    ],
+    "peg carrier / L fine": [
+      527,
+      "move",
+      "insert pegs",
+      "pegs:0",
+      "L:0"
+    ]
+  }
+}

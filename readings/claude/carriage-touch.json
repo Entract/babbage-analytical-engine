@@ -1,0 +1,249 @@
+[
+ {
+  "sums": "100000-1",
+  "read": "099999",
+  "positions": 3362,
+  "why": {
+   "shaft K": {
+    "from outside": 1120
+   },
+   "shaft D": {
+    "from outside": 1040
+   },
+   "carry wheel turns": {
+    "arms on the lugs s": 2451,
+    "wedge": 106,
+    "between": 992
+   },
+   "wheel in between rises or sinks": {
+    "from outside": 1368
+   },
+   "wheel in between turns": {
+    "ours: slope under the teeth of the carry wheel": 40,
+    "wheel": 5,
+    "long": 1000
+   },
+   "double pinion turns": {
+    "between": 146,
+    "from outside: a number": 187,
+    "sector": 715
+   },
+   "shaft N": {
+    "from outside": 58
+   },
+   "lever turns": {
+    "t0": 74,
+    "ours: the cams lead it back": 48,
+    "the tongue of the warning, drawn by its springs": 35
+   },
+   "warning turns": {
+    "fork": 91,
+    "ours: springs": 56
+   },
+   "shaft E": {
+    "from outside": 130
+   },
+   "fixed pin rises or sinks": {
+    "prong": 113,
+    "loose pin": 457
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 456
+   },
+   "sector rises or sinks": {
+    "finger below": 290,
+    "ours: counterweight": 20,
+    "collar on the shaft": 295
+   },
+   "shaft G": {
+    "from outside": 408
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "300207-912345",
+  "read": "387862",
+  "positions": 5408,
+  "why": {
+   "shaft K": {
+    "from outside": 1120
+   },
+   "shaft D": {
+    "from outside": 1040
+   },
+   "carry wheel turns": {
+    "arms on the lugs s": 2451,
+    "wedge": 108,
+    "between": 5730
+   },
+   "wheel in between rises or sinks": {
+    "from outside": 1368
+   },
+   "wheel in between turns": {
+    "ours: slope under the teeth of the carry wheel": 40,
+    "wheel": 5,
+    "long": 5750
+   },
+   "double pinion turns": {
+    "between": 1781,
+    "from outside: a number": 3448,
+    "sector": 572
+   },
+   "shaft N": {
+    "from outside": 58
+   },
+   "lever turns": {
+    "t1": 355,
+    "the tongue of the warning, drawn by its springs": 325,
+    "ours: the cams lead it back": 345
+   },
+   "warning turns": {
+    "fork": 535,
+    "ours: springs": 460
+   },
+   "shaft E": {
+    "from outside": 130
+   },
+   "fixed pin rises or sinks": {
+    "prong": 565,
+    "down to its place": 3,
+    "loose pin": 2
+   },
+   "sector rises or sinks": {
+    "finger below": 232,
+    "ours: counterweight": 16,
+    "collar on the shaft": 236
+   },
+   "shaft G": {
+    "from outside": 408
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "041999+58001",
+  "read": "100000",
+  "positions": 5508,
+  "why": {
+   "shaft K": {
+    "from outside": 1120
+   },
+   "shaft D": {
+    "from outside": 1006
+   },
+   "carry wheel turns": {
+    "arms on the lugs a": 2870,
+    "wedge": 70,
+    "between": 7292
+   },
+   "wheel in between rises or sinks": {
+    "from outside": 1368
+   },
+   "wheel in between turns": {
+    "ours: slope under the teeth of the carry wheel": 40,
+    "wheel": 20,
+    "long": 7325
+   },
+   "double pinion turns": {
+    "between": 2236,
+    "from outside: a number": 4438,
+    "sector": 707
+   },
+   "shaft N": {
+    "from outside": 58
+   },
+   "lever turns": {
+    "block1": 81,
+    "the tongue of the warning, drawn by its springs": 83,
+    "ours: the cams lead it back": 71
+   },
+   "warning turns": {
+    "fork": 124,
+    "ours: springs": 101
+   },
+   "shaft E": {
+    "from outside": 130
+   },
+   "fixed pin rises or sinks": {
+    "prong": 113,
+    "loose pin": 457
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 456
+   },
+   "sector rises or sinks": {
+    "finger below": 290,
+    "ours: counterweight": 20,
+    "collar on the shaft": 295
+   },
+   "shaft G": {
+    "from outside": 408
+   }
+  },
+  "without_cause": 0
+ },
+ {
+  "sums": "640000-250730",
+  "read": "389270",
+  "positions": 4976,
+  "why": {
+   "shaft K": {
+    "from outside": 1120
+   },
+   "shaft D": {
+    "from outside": 1040
+   },
+   "carry wheel turns": {
+    "arms on the lugs s": 2451,
+    "wedge": 104,
+    "between": 4441
+   },
+   "wheel in between rises or sinks": {
+    "from outside": 1368
+   },
+   "wheel in between turns": {
+    "ours: slope under the teeth of the carry wheel": 40,
+    "wheel": 5,
+    "long": 4456
+   },
+   "double pinion turns": {
+    "between": 1341,
+    "from outside: a number": 2592,
+    "sector": 572
+   },
+   "shaft N": {
+    "from outside": 58
+   },
+   "lever turns": {
+    "t1": 213,
+    "the tongue of the warning, drawn by its springs": 195,
+    "ours: the cams lead it back": 207
+   },
+   "warning turns": {
+    "fork": 321,
+    "ours: springs": 276
+   },
+   "shaft E": {
+    "from outside": 130
+   },
+   "fixed pin rises or sinks": {
+    "prong": 339,
+    "loose pin": 115,
+    "down to its place": 2
+   },
+   "sector rises or sinks": {
+    "finger below": 232,
+    "ours: counterweight": 16,
+    "collar on the shaft": 236
+   },
+   "loose pin rises or sinks": {
+    "fixed pin below": 114
+   },
+   "shaft G": {
+    "from outside": 408
+   }
+  },
+  "without_cause": 0
+ }
+]

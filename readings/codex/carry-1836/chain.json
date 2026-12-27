@@ -1,0 +1,65 @@
+{
+  "working": {
+    "total": 200,
+    "correct": 200,
+    "jams": 0,
+    "wrong": 0,
+    "firstJam": null,
+    "firstWrong": null,
+    "maxOffset": 0.08289,
+    "maxLead": 0.24866,
+    "maxStep": 0.14424,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 494,
+    "backdrives": 3938,
+    "steps": 503628,
+    "final": "564523",
+    "unreached": 0
+  },
+  "rigid": {
+    "total": 200,
+    "correct": 0,
+    "jams": 1,
+    "wrong": 0,
+    "firstJam": {
+      "i": 0,
+      "a": 99999,
+      "b": 1,
+      "where": "S turns step 271 storey 0 lever2[2] at 2.24691° trapped against E_fork[1] at -6.41591°"
+    },
+    "firstWrong": null,
+    "maxOffset": 0,
+    "maxLead": 0,
+    "maxStep": 0,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 0,
+    "backdrives": 0,
+    "steps": 0,
+    "unreached": 199
+  },
+  "square": {
+    "total": 200,
+    "correct": 2,
+    "jams": 1,
+    "wrong": 0,
+    "firstJam": {
+      "i": 2,
+      "a": 99999,
+      "b": 111111,
+      "where": "E rises step 557 storey 1 C_teeth[0] at 0.00000° trapped against S_big[0] at -247.06923°"
+    },
+    "firstWrong": null,
+    "maxOffset": 0.0822,
+    "maxLead": 0,
+    "maxStep": 0.14254,
+    "returnAngle": 0,
+    "returnHeight": 0,
+    "entries": 0,
+    "backdrives": 30,
+    "steps": 4190,
+    "final": "099999",
+    "unreached": 197
+  }
+}

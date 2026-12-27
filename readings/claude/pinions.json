@@ -1,0 +1,114 @@
+{
+ "written": {
+  "P": 0.57,
+  "S": 0.5,
+  "plates_2_and_4": [
+   0.6,
+   1.1
+  ]
+ },
+ "plate_2": {
+  "pixels_per_inch": 210.4,
+  "bevels_from_top_to_bottom": [
+   "none",
+   "underneath",
+   "on top",
+   "none"
+  ],
+  "from_the_middle_of_the_storey_to_the_wheels": [
+   {
+    "strip": "left, storey 1",
+    "inner": 0.591,
+    "outer": 1.105
+   },
+   {
+    "strip": "right, storey 1",
+    "inner": 0.594,
+    "outer": 1.105
+   },
+   {
+    "strip": "right, storey 2",
+    "inner": 0.594,
+    "outer": 1.104
+   }
+  ]
+ },
+ "plate_4": {
+  "pixels_per_inch": 207.2,
+  "bevels_from_top_to_bottom": [
+   "none",
+   "underneath",
+   "on top",
+   "none"
+  ],
+  "from_the_middle_of_the_storey_to_the_wheels": [
+   {
+    "strip": "left, storey 1",
+    "inner": 0.59,
+    "outer": 1.104
+   },
+   {
+    "strip": "left, storey 2",
+    "inner": 0.59,
+    "outer": 1.107
+   },
+   {
+    "strip": "right, storey 1",
+    "inner": 0.592,
+    "outer": 1.103
+   },
+   {
+    "strip": "right, storey 2",
+    "inner": 0.594,
+    "outer": 1.104
+   }
+  ]
+ },
+ "plate_9": {
+  "pixels_per_inch": 185.1,
+  "from_rest_into_gear": {
+   "raised": [
+    1.126,
+    1.102
+   ],
+   "lowered": [
+    1.108,
+    1.108
+   ]
+  },
+  "lifting_plate": {
+   "plate": [
+    -0.295,
+    -0.127
+   ],
+   "raised_end": [
+    0.149,
+    0.354
+   ],
+   "boss": [
+    0.354,
+    1.335
+   ],
+   "bevel_of_the_boss_ends_at": 1.41,
+   "teeth_of_the_long_pinion_reach_to": 1.491,
+   "raised_end_begins_at": [
+    1.669,
+    1.883
+   ]
+  }
+ },
+ "double_pinion": {
+  "middle_of_its_coarse_wheel_above_the_middle_of_the_framing_plate": {
+   "plate_9": [
+    -0.231,
+    -0.23
+   ],
+   "plate_10": [
+    0.234,
+    0.234
+   ]
+  },
+  "from_one_place_to_the_other": 0.464,
+  "the_same_on_plate_13": -0.216
+ }
+}
