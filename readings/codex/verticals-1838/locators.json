@@ -1,0 +1,364 @@
+{
+  "collection": "Science Museum Group, Charles Babbage papers. Photograph numbers start at 1 in the 9 April 2025 export. These are locators on private study copies. See each museum record for terms.",
+  "regions": "Left, top, width, height in pixels of the stated view, from the top left. Regions overlap.",
+  "views": {
+    "F-075-1_1": {
+      "ref": "BAB/F/075/1",
+      "view": 1,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000609",
+      "sha256": "6b2a04018599bd04b3f4b8f735788580d4f082a97104831809104a5388987938",
+      "size": [
+        991,
+        1536
+      ],
+      "where": "Notes b, d and e",
+      "areas": [
+        [
+          84,
+          595,
+          812,
+          664
+        ]
+      ]
+    },
+    "F-075-1_2": {
+      "ref": "BAB/F/075/1",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000609",
+      "sha256": "52ad05d31c509ea4a0fb732e225ac984eca85dc26cd7d2f436f32c386db52f89",
+      "size": [
+        1536,
+        1220
+      ],
+      "where": "Turns 17 to 22 in the two pairs of figure columns. Verticals in the narrow central strip. Counters and written orders at right.",
+      "areas": [
+        [
+          288,
+          451,
+          225,
+          150
+        ],
+        [
+          743,
+          415,
+          38,
+          555
+        ],
+        [
+          1143,
+          278,
+          386,
+          726
+        ]
+      ]
+    },
+    "F-075-2_2": {
+      "ref": "BAB/F/075/2",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000610",
+      "sha256": "8eacc50db81d8194908cf6ae6c6ac770d1f6f60c8a17b76b9ce8bc1fe37e7a17",
+      "size": [
+        1536,
+        1241
+      ],
+      "where": "Turns 17 to 22, verticals, counters and orders as above.",
+      "areas": [
+        [
+          294,
+          447,
+          203,
+          161
+        ],
+        [
+          757,
+          416,
+          35,
+          463
+        ],
+        [
+          1109,
+          336,
+          390,
+          527
+        ]
+      ]
+    },
+    "F-087_1": {
+      "ref": "BAB/F/087",
+      "view": 1,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000626",
+      "sha256": "9c873bfdf51a0b4aae20dfa208bb6c8e0b5af94f005677b07e78b3b03f1f243d",
+      "size": [
+        1112,
+        1536
+      ],
+      "where": "Replacement by 96",
+      "areas": [
+        [
+          325,
+          57,
+          522,
+          306
+        ]
+      ]
+    },
+    "F-087_2": {
+      "ref": "BAB/F/087",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000626",
+      "sha256": "4363b37e10ac4142c3465e1dfa7b83c0009ce76bfda6b60087439e5a8ff80432",
+      "size": [
+        1536,
+        1077
+      ],
+      "where": "Order of division and lower square bracket 1 to 4",
+      "areas": [
+        [
+          492,
+          121,
+          949,
+          673
+        ]
+      ]
+    },
+    "F-093-2_1": {
+      "ref": "BAB/F/093/2",
+      "view": 1,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000635",
+      "sha256": "3e50ff4f0fb252cd4f576ceceb1ac41117f7b52ec423215edf402b1c7d278b57",
+      "size": [
+        1536,
+        1261
+      ],
+      "where": "Normal examples at left, columns for odd alignments, corrections and no preliminary steps at foot.",
+      "areas": [
+        [
+          124,
+          144,
+          700,
+          674
+        ],
+        [
+          157,
+          810,
+          658,
+          432
+        ]
+      ]
+    },
+    "F-093-2_2": {
+      "ref": "BAB/F/093/2",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000635",
+      "sha256": "74f489a8c50e2f90b350324d4528cde1ad80df5aec04231cb68607dae9ddeef8",
+      "size": [
+        962,
+        1536
+      ],
+      "where": "Date, early stops and later sign note",
+      "areas": [
+        [
+          59,
+          120,
+          866,
+          612
+        ]
+      ]
+    },
+    "F-093-3_2": {
+      "ref": "BAB/F/093/3",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000636",
+      "sha256": "25fd4d0df67ba0eb5832d4b382fadf510ade1563621be75532066ccd4c3c9325",
+      "size": [
+        1536,
+        1261
+      ],
+      "where": "Approximation takes different verticals",
+      "areas": [
+        [
+          16,
+          404,
+          1380,
+          649
+        ]
+      ]
+    },
+    "F-096-1_1": {
+      "ref": "BAB/F/096/1",
+      "view": 1,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000640",
+      "sha256": "87dd19ae365c093a8d03f2f210013ffecc9c456015521f915ea335bfe8131da0",
+      "size": [
+        1105,
+        1536
+      ],
+      "where": "Cover and table of references",
+      "areas": [
+        [
+          181,
+          63,
+          874,
+          474
+        ]
+      ]
+    },
+    "F-096-1_2": {
+      "ref": "BAB/F/096/1",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000640",
+      "sha256": "831d12cac69d080f5d67ad2bb575e4537ed80a06e4907ac683d4dbc1df265ed6",
+      "size": [
+        1105,
+        1536
+      ],
+      "where": "Key and example",
+      "areas": [
+        [
+          70,
+          209,
+          953,
+          588
+        ]
+      ]
+    },
+    "F-096-1_3": {
+      "ref": "BAB/F/096/1",
+      "view": 3,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000640",
+      "sha256": "3b7df4cff562050625cc84f0cadb5804eb3a7aa38148aee7dd51515011849d68",
+      "size": [
+        1536,
+        1071
+      ],
+      "where": "Zero tests, counting forks, alignment and lower circuit",
+      "areas": [
+        [
+          112,
+          124,
+          550,
+          249
+        ],
+        [
+          444,
+          331,
+          889,
+          234
+        ],
+        [
+          610,
+          539,
+          692,
+          133
+        ],
+        [
+          632,
+          626,
+          547,
+          373
+        ]
+      ]
+    },
+    "F-096-2_3": {
+      "ref": "BAB/F/096/2",
+      "view": 3,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000641",
+      "sha256": "68df1ede08cb886c0fd0a53934e659a759996a98b56f8e1c644d2765bfb06c78",
+      "size": [
+        1536,
+        1085
+      ],
+      "where": "Approximation, ink",
+      "areas": [
+        [
+          285,
+          74,
+          1053,
+          620
+        ]
+      ]
+    },
+    "F-096-2_4": {
+      "ref": "BAB/F/096/2",
+      "view": 4,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000641",
+      "sha256": "afb3d35914826a6489f5dda650a30cb483213362253098d245bb6f10b8a38466",
+      "size": [
+        1536,
+        1085
+      ],
+      "where": "Approximation, pencil",
+      "areas": [
+        [
+          426,
+          48,
+          909,
+          610
+        ]
+      ]
+    },
+    "F-098_1": {
+      "ref": "BAB/F/098",
+      "view": 1,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000643",
+      "sha256": "50cd3e45bb9f64614884854b886f11e0f9d47ffa08b71a9c20f62becdf1dee03",
+      "size": [
+        1536,
+        1085
+      ],
+      "where": "Left half and footnotes",
+      "areas": [
+        [
+          9,
+          58,
+          758,
+          989
+        ]
+      ]
+    },
+    "F-098_2": {
+      "ref": "BAB/F/098",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000643",
+      "sha256": "e4978b81426c37f9ff2e5ebb82f14d24667687ce40dfea2ced7167781b84c13f",
+      "size": [
+        1113,
+        1536
+      ],
+      "where": "Cover and cross references",
+      "areas": [
+        [
+          192,
+          94,
+          854,
+          492
+        ]
+      ]
+    },
+    "F-097_2": {
+      "ref": "BAB/F/097",
+      "view": 2,
+      "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000642",
+      "sha256": "26d66b0a16c2d5a1de68c3816d19fb10ed85b4cd18402bddd0477080d55c031b",
+      "size": [
+        1536,
+        1085
+      ],
+      "where": "Matching reference to the next operation in the multiplication card columns",
+      "areas": [
+        [
+          431,
+          565,
+          253,
+          66
+        ],
+        [
+          1196,
+          558,
+          243,
+          76
+        ]
+      ]
+    }
+  }
+}

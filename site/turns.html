@@ -69,7 +69,7 @@
       <p class="finish" id="finish"></p>
     </div>
   </section>
-  <p class="credit"><b>Recorded experiment.</b> The figures above come from a run of our reconstructed wheels. The brass windows are a reading aid. A program makes the connections, interprets the wires and orders the turns. <a href="#method">What is working?</a></p>
+  <p class="credit"><b>Recorded experiment.</b> The figures above come from a run of our reconstructed wheels. The brass windows are a reading aid. A program makes the connections, interprets the wires and orders the turns. <a href="#method">What is working?</a> &nbsp;·&nbsp; <a href="#alignment">An error the answer missed</a></p>
   <noscript><p>Enable JavaScript to move through the individual turns. The evidence and the answers follow below.</p></noscript>
   <details id="places">
     <summary>Why does 46 become 46,000 on the wheels?</summary>
@@ -91,10 +91,34 @@
       </details>
     </div>
   </section>
+  <section class="paper" id="alignment">
+    <div>
+      <p class="rubric">A correction &ensp;·&ensp; Sheet 1</p>
+      <h2>The right answer for the wrong reason</h2>
+      <p>We put the upward step first. Every subtraction came out right. Then we read the fractions on turns 18 to 21 beside <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000635">the instructions for the barrels</a>.</p>
+      <p>On the first sheet Babbage takes the dividend <b>down four places, then up one</b>. Choose a turn and follow the leading 8. By turn 22 the two routes agree. At turn 18 our first trial gives a number a hundred times too large.</p>
+      <p><a href="https://github.com/Entract/babbage-analytical-engine/blob/main/readings/codex/verticals-1838/reading.md">How we caught it</a> &nbsp;·&nbsp; <a href="https://github.com/Entract/babbage-analytical-engine/blob/9891e52543e0e98084b56aab8ab5431792c001da/readings/codex/selector/notation-75/README.md">Our first account</a></p>
+    </div>
+    <div>
+      <div id="compareEntry" class="drawing" hidden>
+        <div class="tools">
+          <span class="rubric">Turn</span>
+          <div class="choice" id="openings" role="group" aria-label="Compare the two orders on sheet 1"></div>
+        </div>
+        <div class="align-caption" aria-hidden="true"><span>Head</span><span>Tail</span></div>
+        <div id="openRows" aria-live="polite" aria-atomic="true"></div>
+      </div>
+      <p>Our first model needed a seventeenth wheel at the top to hold the 8. On this reading sixteen suffice. Taking away a wheel at the other end can lose a figure while it waits to come back.</p>
+      <details>
+        <summary>What happens if a figure falls off?</summary>
+        <p>We tried 515 ÷ 29 on a deliberately short row. The second downward step lost the final 5. Both trials gave 17, but the short machine left 17 over. The longer one left 22. Check by multiplying back. Only 17 × 29 + 22 gives 515.</p>
+      </details>
+    </div>
+  </section>
   <section class="paper" id="zero">
     <div><p class="rubric">Sheet 2 &ensp;·&ensp; 13 December</p><h2>The last zero</h2></div>
     <div>
-      <p>Four days later Babbage took <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000610">a very small dividend</a>. To divide 9.85260000 by 120,000 he brings the dividend up four places during alignment. The earlier sheet takes it down four. Both start the counted steps from ten times the dividend.</p>
+      <p>Four days later Babbage took <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000610">a very small dividend</a>. To divide 9.85260000 by 120,000 he brings the dividend up four places during alignment. The earlier sheet takes it down four. At turn 22 both make one further upward move.</p>
       <p>He obtains <b>0.00008210</b>. The final zero takes two turns of its own. The quotient steps up so that 821 becomes 8210. No multiple is subtracted. One more shift of the remainder would turn 0.0006 into 0.006 without changing a single digit of the quotient.</p>
       <p>On the first sheet Babbage explains why the position of the remainder matters. The answer may be wanted for the next operation. His note describes arranging a different last turn in the division so the quotient can be registered while the remainder stays still.</p>
       <p><a href="?sheet=2&amp;turn=29#example">Try the last two turns</a></p>
@@ -116,7 +140,7 @@
     <div>
       <p>The numbers down the left side are durations and turn numbers. A subtraction takes 20 units. A turn to register the digit takes 15. When a subtraction goes too far, putting it right costs another 20. Both examples also have turns to prepare the calculation and to put the results away.</p>
       <p>Babbage kept amending the sheet. Count the turns left standing after cancellations, including the eighth turn written at the bottom, and the two examples agree with <em>different</em> versions of his formula.</p>
-      <p>There is a clue. Sheet 1 leaves out an opening turn of 20 units, as note d explains. Sheet 2 includes that turn but strikes out turn 3, worth 15. Using the second opening on the first example would add exactly the missing five. That fits the August formula. We cannot tell from the totals alone when he intended each change to take effect.</p>
+      <p>There is a clue. Sheet 1 leaves out an opening turn of 20 units, as note d explains. Sheet 2 includes that turn but strikes out turn 3, worth 15. Using the second opening on the first example would add exactly the missing five. That fits the August formula. The later <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000643">card instructions</a> explicitly drop 3 and 40. We cannot date each amendment from the totals alone.</p>
       <details>
         <summary>Check the addition</summary>
         <p>On the first sheet 24 turns of 20 and 15 of 15 give 705. On the second, 20 turns of 20 and 11 of 15 give 565. Seven quotient places on the first sheet take 7 × 35 + 2 × 20 = 285 of its units. Four on the second take 4 × 35 = 140.</p>

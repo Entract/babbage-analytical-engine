@@ -2,7 +2,7 @@ import {model} from '../../carriage-1836/common.mjs';
 import {framed} from '../../transfer-1837/common.mjs';
 import {work,settings} from './head.mjs';
 import assert from 'node:assert/strict';
-import {paper,check,timing,audit} from './audit.mjs';
+import {paper,check,timing,audit,checkOpening} from './audit.mjs';
 import {divideSelected} from '../../../../machines/selector/trial.mjs';
 
 const [a,b]=paper.sheets;
@@ -24,18 +24,32 @@ function checkEarlier(x,pair){
 const f=solve(A);
 const verified=audit(a,f);
 assert.equal(verified.n,2);
-assert.deepEqual(f.entry.map(s=>s.guard+s.head+s.tail),
+assert.deepEqual(f.entry.map(s=>s.guard+s.head+s.tail+s.foot),
+  ['8730934300000000','0873093430000000','0087309343000000','0008730934300000','0000873093430000','0008730934300000']);
+assert.equal(f.plan.guard,0);
+const early=solve(A,'upFirst');
+assert.deepEqual(check(A,early),check(A,f));
+assert.deepEqual(early.stages,f.stages);
+assert.equal(early.plan.guard,1);
+assert.deepEqual(early.entry.map(s=>s.guard+s.head+s.tail),
   ['08730934300000000','87309343000000000','08730934300000000','00873093430000000','00087309343000000','00008730934300000']);
+assert.throws(()=>checkOpening(a,early),/Written movement at turn 18/);
+assert.throws(()=>audit(a,early),/Written movement at turn 18/);
+console.log('Both orders of the opening give identical subtraction traces. Only one survives the test at 18.');
 assert.deepEqual(f.stages.map(s=>+s.tail[0]),[3,4,3,0,0,0,0]);
 checkEarlier(f,[87309343,46]);
 const g=solve(B);
 audit(b,g);
+assert.deepEqual(checkOpening(b,g),[0,1,2,3,4,5]);
+assert.deepEqual(g.entry.map(s=>s.head),['0000009','0000098','0000985','0009852','0098526','0985260']);
 checkEarlier(g,[985260000,120000]);
 assert.equal(g.stages.at(-1).shifted,g.stages.at(-1).quotient);
 assert.equal(g.stages.at(-1).advance,false);
 assert.equal(g.stages.at(-1).station,0);
 
 for(const edit of [
+  h=>h.entry[3].tail='34000000',
+  h=>h.entry[4].head='00008731',
   h=>h.stages[3].pair='06',
   h=>h.stages[1].top=0,
   h=>h.stages[2].tail='0',
@@ -66,6 +80,33 @@ assert.equal(short.stages[1].station,2);
 assert.throws(()=>audit(b,short),assert.AssertionError);
 console.log('Sheet 2 agrees at two widths. One fewer zero in P predicts an extra place.');
 
+// The deepest step of a wider calculation really needs a lower position.
+// Dropping the last five silently leaves the same integer quotient.
+const tight={R:'515',P:'29',head:4,tail:1,omit:0,places:3};
+const intact=solve(tight),lost=solve(tight,'shortRow');
+assert.equal(intact.plan.foot,1);
+assert.deepEqual(intact.entry.map(s=>s.foot),['0','0','5','0']);
+assert.deepEqual(check(tight,intact),{quotient:'17',remainder:'22'});
+assert.equal(lost.quotient,intact.quotient);assert.equal(+lost.head,17);
+assert.throws(()=>check(tight,lost),assert.AssertionError);
+assert.equal(settings({...tight,R:'510'}).foot,0);
+assert.throws(()=>settings({...tight,head:10,tail:18,places:12,R:'1234567890123456789012'}),RangeError);
+console.log('515 divided by 29. Omitting the low spare changes 22 to 17 with the same quotient.');
+
+// Compare three capacities. Neither the dividend nor the unit of the
+// answer has changed. Only the zeros omitted from the table differ.
+for(const [omit,head,tail] of [[0,'0029','00'],[1,'0002','90'],[2,'0000','29']]){
+  const p={R:'129',P:'100',head:4,tail:2,places:2,omit};
+  const trial=solve(p);
+  assert.deepEqual(check(p,trial),{quotient:'1',remainder:'29'});
+  assert.deepEqual([trial.head,trial.tail],[head,tail]);
+  if(omit){
+    const blank={...trial,tail:'00'};
+    assert.throws(()=>check(p,blank),assert.AssertionError);
+  }
+}
+console.log('129 divided by 100. All three placements of the 29 agree. Clearing a significant tail fails.');
+
 assert.throws(()=>solve(A,'read06'),/Head out of range at turn 31: 03233430/);
 assert.throws(()=>solve(A,'dropCarry'),/receiver lost the carriage movement, 00009093 for 99999093/);
 for(const [fault,q,h] of [
@@ -80,4 +121,4 @@ for(const [fault,q,h] of [
 const last=solve(B,'stepLast');
 assert.equal(last.quotient,g.quotient);assert.equal(+last.head,+g.head*10);
 assert.throws(()=>check(B,last),assert.AssertionError);
-console.log('The literal 06, a missed carry, a missing initial step, an uncoupled reversal and both extra final steps were caught.');
+console.log('The literal 06, a missed carry, a missing upward step, an uncoupled reversal and both extra final steps were caught.');

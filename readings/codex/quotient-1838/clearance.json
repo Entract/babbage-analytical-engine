@@ -1,0 +1,511 @@
+{
+  "bands": [
+    {
+      "w": 0,
+      "J": [
+        0.13785,
+        0.96262
+      ],
+      "G": [
+        0.07428,
+        0.96131
+      ],
+      "L": [
+        -0.60986,
+        -0.08838
+      ]
+    },
+    {
+      "w": 0.15,
+      "J": [
+        0.28785,
+        0.81262
+      ],
+      "G": [
+        0.22428,
+        0.81131
+      ],
+      "L": [
+        -0.45986,
+        -0.23838
+      ]
+    }
+  ],
+  "clear": [
+    {
+      "anchor": 1,
+      "teeth": 255,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 1,
+      "teeth": 259,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 1,
+      "teeth": 260,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 1,
+      "teeth": 261,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 1,
+      "teeth": 262,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 9,
+      "teeth": 255,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 9,
+      "teeth": 259,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 9,
+      "teeth": 260,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 9,
+      "teeth": 261,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    },
+    {
+      "anchor": 9,
+      "teeth": 262,
+      "parts": 103,
+      "known": 27,
+      "pairs": 5072,
+      "closest": 0.021614,
+      "footAtT": 0.021614,
+      "footAtA": 0.068631,
+      "liftAtA": 0.17821
+    }
+  ],
+  "first": {
+    "label": "J4 gear / T4 foot",
+    "radial": -0.008386,
+    "vertical": -0.54882,
+    "clearance": -0.008386
+  },
+  "locks": [
+    {
+      "changes": {
+        "lash": 0
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.004788
+    },
+    {
+      "changes": {
+        "lash": 0.0005
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.004784
+    },
+    {
+      "changes": {
+        "lash": 0.001
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.00409
+    },
+    {
+      "changes": {
+        "lash": 0.0015
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "lash": 0.002
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.002062
+    },
+    {
+      "changes": {
+        "lash": 0.0025
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.001048
+    },
+    {
+      "changes": {
+        "lash": 0.003
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.000034
+    },
+    {
+      "changes": {
+        "lash": 0.0035
+      },
+      "names": "123456789",
+      "issue": "select table — End clash C / J4"
+    },
+    {
+      "changes": {
+        "lash": 0.004
+      },
+      "names": "123456789",
+      "issue": "select table — End clash C / J4"
+    },
+    {
+      "changes": {
+        "lash": 0.005
+      },
+      "names": "123456789",
+      "issue": "select table — End clash C / J4"
+    },
+    {
+      "changes": {
+        "lash": 0.01
+      },
+      "names": "123456789",
+      "issue": "select table — End clash C / J4"
+    }
+  ],
+  "thin": [
+    {
+      "changes": {
+        "trim": 0.014
+      },
+      "issue": "No gap at installation of C with J1"
+    },
+    {
+      "changes": {
+        "trim": 0.015
+      },
+      "issue": "No gap at installation of C with J1"
+    },
+    {
+      "changes": {
+        "trim": 0.016
+      },
+      "names": "123456789",
+      "issue": "select table — End clash C / J4"
+    },
+    {
+      "changes": {
+        "trim": 0.017
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.000076
+    },
+    {
+      "changes": {
+        "trim": 0.018
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.001076
+    },
+    {
+      "changes": {
+        "trim": 0.019
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.002076
+    },
+    {
+      "changes": {
+        "trim": 0.02
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "trim": 0.021
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.004076
+    }
+  ],
+  "sweep": [
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.59,
+          "gap": 4.95
+        }
+      },
+      "issue": "index the table — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.59,
+          "gap": 5.3
+        }
+      },
+      "issue": "index the table — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.59,
+          "gap": 5.75
+        }
+      },
+      "names": "123456789",
+      "issue": "reverse one — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.59,
+          "gap": 6.1
+        }
+      },
+      "names": "123456789",
+      "issue": "reverse one — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.6,
+          "gap": 4.95
+        }
+      },
+      "issue": "index the table — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.6,
+          "gap": 5.3
+        }
+      },
+      "names": "123456789",
+      "issue": "reverse one — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.6,
+          "gap": 5.75
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.6,
+          "gap": 6.1
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.61,
+          "gap": 4.95
+        }
+      },
+      "names": "123456789",
+      "issue": "reverse one — Paddle strikes the rim of M"
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.61,
+          "gap": 5.3
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.61,
+          "gap": 5.75
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.61,
+          "gap": 6.1
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.62,
+          "gap": 4.95
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.62,
+          "gap": 5.3
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.62,
+          "gap": 5.75
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.62,
+          "gap": 6.1
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.63,
+          "gap": 4.95
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.63,
+          "gap": 5.3
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.63,
+          "gap": 5.75
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    },
+    {
+      "changes": {
+        "paddle": {
+          "d": 2.63,
+          "gap": 6.1
+        }
+      },
+      "names": "123456789",
+      "answers": "3408516472",
+      "minEntry": 0.003076
+    }
+  ]
+}

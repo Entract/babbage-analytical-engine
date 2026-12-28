@@ -1,0 +1,248 @@
+{
+  "wires": 19900,
+  "strings": 37870,
+  "strokes": 344078,
+  "variants": 8,
+  "record": [
+    {
+      "sheet": 1,
+      "input": {
+        "p": 5,
+        "r": 8,
+        "d": 3,
+        "high": false
+      },
+      "uncertain": [
+        17,
+        21,
+        22,
+        23,
+        26,
+        35,
+        41
+      ],
+      "mismatches": [
+        {
+          "turn": 21,
+          "reading": "'''v",
+          "prediction": "''v"
+        }
+      ],
+      "dials": [
+        29
+      ],
+      "joins": [
+        [
+          20,
+          "'t",
+          "'u",
+          "''v"
+        ],
+        [
+          25,
+          "4",
+          "1",
+          "'z"
+        ],
+        [
+          34,
+          "4",
+          "1",
+          "'z"
+        ],
+        [
+          37,
+          "2",
+          "3",
+          "w"
+        ]
+      ],
+      "cycles": 39,
+      "units": 705,
+      "cardUnits": 710,
+      "columns": [
+        "turn",
+        "vertical",
+        "action",
+        "next",
+        "counter1",
+        "counter2",
+        "runUpR",
+        "powerOfR",
+        "quotient"
+      ],
+      "rows": [
+        [2, "a", "inspectP", "'c", null, null, null, null, null],
+        [3, "'c", "oldOpening", "'c", null, null, null, null, null],
+        [4, "'c", "clear", "d", null, null, null, null, null],
+        [5, "d", "inspectR", "e", null, null, null, null, null],
+        [6, "e", "inspectLow", "g", null, null, null, null, null],
+        [7, "g", "setR", "h", null, null, null, null, null],
+        [8, "h", "prepare", "i", null, null, null, null, null],
+        [9, "i", "prepare", "k", null, null, null, null, null],
+        [10, "k", "prepare", "l", null, null, null, null, null],
+        [11, "l", "prepare", "m", null, null, null, null, null],
+        [12, "m", "prepare", "n", null, null, null, null, null],
+        [13, "n", "subtractLength", "'p", 96, 96, null, null, null],
+        [14, "'p", "testEquality", "q", 97, 93, null, null, null],
+        [15, "q", "completeTable", "r", 97, 93, null, null, null],
+        [16, "r", "route", "'''s", 97, 93, null, null, null],
+        [17, "'''s", "selectMode", "'t", 97, 93, null, null, null],
+        [
+          18,
+          "'t",
+          "align",
+          "'u",
+          98,
+          93,
+          null,
+          -1,
+          null
+        ],
+        [
+          19,
+          "'u",
+          "align",
+          "'t",
+          99,
+          93,
+          null,
+          -2,
+          null
+        ],
+        [
+          20,
+          "'t",
+          "align",
+          "''v",
+          0,
+          93,
+          null,
+          -3,
+          null
+        ],
+        [
+          21,
+          "''v",
+          "align",
+          "'1",
+          1,
+          93,
+          null,
+          -4,
+          null
+        ],
+        [
+          22,
+          "'1",
+          "raise",
+          "'2",
+          1,
+          93,
+          null,
+          -3,
+          null
+        ],
+        [23, "'2", "subtract", "3", 1, 94, false, null, null],
+        [24, "3", "enter", "4", 1, 94, null, null, "1"],
+        [25, "4", "subtract", "'z", 1, 95, true, null, null],
+        [26, "'z", "correct", "1", 1, 95, null, null, null],
+        [27, "1", "enter", "2", 1, 95, null, null, "18"],
+        [28, "2", "subtract", "3", 1, 96, false, null, null],
+        [29, "3", "enter", "4", 1, 96, null, null, "189"],
+        [30, "4", "subtract", "1", 1, 97, false, null, null],
+        [31, "1", "enter", "2", 1, 97, null, null, "1898"],
+        [32, "2", "subtract", "3", 1, 98, false, null, null],
+        [33, "3", "enter", "4", 1, 98, null, null, "18980"],
+        [34, "4", "subtract", "'z", 1, 99, true, null, null],
+        [35, "'z", "correct", "1", 1, 99, null, null, null],
+        [36, "1", "enter", "2", 1, 99, null, null, "189802"],
+        [37, "2", "subtract", "w", 1, 0, false, null, null],
+        [38, "w", "enter", "x", 1, 0, null, null, "1898029"],
+        [39, "x", "giveQ", "y", null, null, null, null, null],
+        [41, "y", "giveR", "0", null, null, null, null, null]
+      ]
+    },
+    {
+      "sheet": 2,
+      "input": {
+        "p": 14,
+        "r": 9,
+        "d": 8,
+        "high": false
+      },
+      "uncertain": [
+        17,
+        21,
+        22,
+        23,
+        30,
+        31,
+        33
+      ],
+      "mismatches": [],
+      "dials": [],
+      "joins": [
+        [
+          20,
+          "t",
+          "u",
+          "v"
+        ],
+        [
+          29,
+          "4",
+          "1",
+          "'w"
+        ]
+      ],
+      "cycles": 31,
+      "units": 565,
+      "cardUnits": 565,
+      "columns": [
+        "turn",
+        "vertical",
+        "action",
+        "next",
+        "counter1",
+        "counter2",
+        "runUpR",
+        "powerOfR",
+        "quotient"
+      ],
+      "rows": [
+        [1, "0", "start", "a", null, null, null, null, null],
+        [2, "a", "inspectP", "'c", null, null, null, null, null],
+        [4, "'c", "clear", "d", null, null, null, null, null],
+        [5, "d", "inspectR", "e", null, null, null, null, null],
+        [6, "e", "inspectLow", "g", null, null, null, null, null],
+        [7, "g", "setR", "h", null, null, null, null, null],
+        [8, "h", "prepare", "i", null, null, null, null, null],
+        [9, "i", "prepare", "k", null, null, null, null, null],
+        [10, "k", "prepare", "l", null, null, null, null, null],
+        [11, "l", "prepare", "m", null, null, null, null, null],
+        [12, "m", "prepare", "n", null, null, null, null, null],
+        [13, "n", "subtractLength", "p", 4, 4, null, null, null],
+        [14, "p", "testEquality", "q", 3, 96, null, null, null],
+        [15, "q", "completeTable", "r", 3, 96, null, null, null],
+        [16, "r", "route", "'s", 3, 96, null, null, null],
+        [17, "'s", "selectMode", "t", 2, 96, null, null, null],
+        [18, "t", "align", "u", 1, 96, null, 1, null],
+        [19, "u", "align", "t", 0, 96, null, 2, null],
+        [20, "t", "align", "v", 99, 96, null, 3, null],
+        [21, "v", "align", "'1", 98, 96, null, 4, null],
+        [22, "'1", "raise", "'2", 98, 96, null, 5, null],
+        [23, "'2", "subtract", "3", 98, 97, false, null, null],
+        [24, "3", "enter", "4", 98, 97, null, null, "8"],
+        [25, "4", "subtract", "1", 98, 98, false, null, null],
+        [26, "1", "enter", "2", 98, 98, null, null, "82"],
+        [27, "2", "subtract", "3", 98, 99, false, null, null],
+        [28, "3", "enter", "4", 98, 99, null, null, "821"],
+        [29, "4", "subtract", "'w", 98, 0, false, null, null],
+        [30, "'w", "enter", "'x", 98, 0, null, null, "8210"],
+        [31, "'x", "giveQ", "'y", null, null, null, null, null],
+        [33, "'y", "giveR", "0", null, null, null, null, null]
+      ]
+    }
+  ]
+}

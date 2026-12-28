@@ -13,7 +13,7 @@ const integer = (s,d) => {
   return v;
 };
 
-export function settings({R,P,head,tail,omit,places}){
+export function settings({R,P,head,tail,omit,places},{upFirst=false,shortRow=false}={}){
   const d=R.split('.')[1]?.length??0;
   const a=integer(R,d),b=integer(P,d);
   if(![head,tail,omit,places].every(Number.isInteger)||head<2||head>10||
@@ -22,9 +22,13 @@ export function settings({R,P,head,tail,omit,places}){
   const p=b.length, r=a.length, step=p-r-1, q=d-step;
   const divisor=b.slice(0,p-omit), load=a+'0'.repeat(tail-omit);
   if(divisor.length+1>head||q<=0||q>places||places>12||places<d)throw RangeError('Insufficient cages');
-  const guard=Math.max(0,load.length+1-head-tail);
-  if(guard+head+tail>30)throw RangeError('Overlong input');
-  return {d,p,r,step,b:Math.abs(step),q,divisor,load,guard};
+  // Keep the entire dividend during the deepest DOWN step. An upper
+  // spare cannot save a digit that has fallen off the other end.
+  const guard=Math.max(0,load.length+Number(upFirst)-head-tail);
+  const zeros=load.length-load.replace(/0+$/,'').length;
+  const foot=shortRow?0:Math.max(0,-step-zeros-Number(upFirst));
+  if(guard+head+tail+foot>30)throw RangeError('Overlong input');
+  return {d,p,r,step,b:Math.abs(step),q,divisor,load,guard,foot};
 }
 
 // Use the actual S pinions of the head. All of the low wheels participate
@@ -80,30 +84,45 @@ function put(m,Q,counter,step){
   return Q.show();
 }
 
-export function work(model,original,problem,{fault=null,step=.15,dz=.005}={}){
-  if(![null,'omitTen','noReverse','stepLast','dropCarry','read06'].includes(fault))throw RangeError('Unknown alteration');
+// A separate reconstruction may present its output pinion to this port.
+// Engage once and pass only its actual motion, including any lost travel.
+function gearedPut(Q,receiver){
+  let count;
+  for(const drive of Q.axis.port.accept(Q.row(),'G')){
+    if(typeof drive==='function'){
+      if(count)throw Error('Two outlet strokes in one registration');
+      count=receiver.send(delta=>drive(0,delta));
+    }
+  }
+  if(!count)throw Error('No contact with the quotient register');
+  return count;
+}
+
+export function work(model,original,problem,{fault=null,step=.15,dz=.005,receiver=null}={}){
+  if(![null,'upFirst','shortRow','omitTen','noReverse','stepLast','dropCarry','read06'].includes(fault))throw RangeError('Unknown alteration');
   const {head,tail,places}=problem;
-  const plan=settings(problem);
-  const {q,guard,load,divisor}=plan;
+  const upFirst=fault==='upFirst';
+  const plan=settings(problem,{upFirst,shortRow:fault==='shortRow'});
+  const {q,guard,foot,load,divisor}=plan;
   const {m,t}=layout(model,original);
   const prefix=s=>s.slice(head-divisor.length-1,head-divisor.length+1);
   const table=makeTable(model,original,divisor,{levels:head,dz,step});
   const firstTable=table.snapshot();
-  const R=rows(m,head+tail+guard,load,step,dz);
+  if(receiver)receiver.setup();
+  const R=rows(m,head+tail+guard+foot,load+'0'.repeat(foot),step,dz);
   const Q=rows(m,places,'0',step,dz,2);
-  const A=window(R.axis,tail,R.row);
+  const A=window(R.axis,tail+foot,R.row);
   const spare=train(m,head,[],step,dz);
   const F=accumulator(t,head,'-');
   const inspect=()=>{
     const s=R.show();
-    return {guard:s.slice(0,guard),head:s.slice(guard,guard+head),tail:s.slice(-tail)};
+    return {guard:s.slice(0,guard),head:s.slice(guard,guard+head),tail:s.slice(guard+head,guard+head+tail),foot:s.slice(guard+head+tail)};
   };
   const entry=[inspect()];
-  if(fault!=='omitTen')R.move(1);
-  entry.push(inspect());
-  for(let i=0;i<plan.b;i++){
-    R.move(Math.sign(plan.step));entry.push(inspect());
-  }
+  function shift(amount){R.move(amount);entry.push(inspect())}
+  if(upFirst)shift(1);
+  for(let i=0;i<plan.b;i++)shift(Math.sign(plan.step));
+  if(!upFirst&&fault!=='omitTen')shift(1);
   const driver={stroke:(a,ticks,op)=>F.stroke(a,ticks,op,[A],fault==='dropCarry')};
   function agree(){
     const {guard:extra,head:current}=inspect();
@@ -117,7 +136,7 @@ export function work(model,original,problem,{fault=null,step=.15,dz=.005}={}){
     const before=inspect();
     R.move(0,ticks=>F.stroke(A,ticks,'enter'));
     const measured=agree();
-    if(before.tail!==inspect().tail||before.head!==measured)throw Error('The transfer changed the source');
+    if(before.tail!==inspect().tail||before.foot!==inspect().foot||before.head!==measured)throw Error('The transfer changed the source');
     const pairs=table.snapshot().map(prefix);
     if(+measured>=10*Number(divisor))throw Error('Head out of range at turn '+turn+': '+measured);
     const supplied=fault==='read06'&&turn===29?'06':prefix(measured);
@@ -126,9 +145,12 @@ export function work(model,original,problem,{fault=null,step=.15,dz=.005}={}){
     const attempt=++turn;
     // The first step of an all-zero Q is struck out on both sheets.
     const shifted=i?Q.move(1):Q.show();
+    if(receiver)receiver.pick(station);
     const top=station?table.deliver(station,driver,'-'):0;
     const after=agree();
-    const count=register(station,top>0,{noCorrection:fault==='noReverse'});
+    let count;
+    if(receiver)receiver.sense(fault==='noReverse'?0:top);
+    else count=register(station,top>0,{noCorrection:fault==='noReverse'});
     let returned=0,correct=null;
     if(top>0){
       correct=++turn;
@@ -139,21 +161,22 @@ export function work(model,original,problem,{fault=null,step=.15,dz=.005}={}){
       if(!/^0+$/.test(read(spare,1)))throw Error('Spare still occupied');
     }
     const restored=agree();
-    if(before.tail!==inspect().tail)throw Error('An operation on the head changed the tail');
+    if(before.tail!==inspect().tail||before.foot!==inspect().foot)throw Error('An operation on the head changed the tail');
     if(table.snapshot().some((s,j)=>s!==firstTable[j])||table.unused().some(v=>/[^0]/.test(v)))
       throw Error('A table number was lost');
-    if(count.table.some((v,j)=>v!==j+1))throw Error('A small counter did not come home');
     const receipt=++turn;
-    const quotient=put(m,Q,count,step);
+    if(receiver)count=gearedPut(Q,receiver);
+    const quotient=receiver?Q.show():put(m,Q,count,step);
+    if(count.table.some((v,j)=>v!==j+1))throw Error('A small counter did not come home');
     const advance=i+1<q||fault==='stepLast';
     if(advance)R.move(1);
     stages.push({attempt,correct,receipt,head:before.head,tail:before.tail,pair:choice.dividendPair,
       lifted:choice.first,station,after,top,returned,restored,shifted,quotient,
-      pending:count.trace.at(-2).receiver,running:(100-q+i+1)%100,
-      advance,next:inspect().head,rest:inspect().tail});
+      pending:receiver?count.pending:count.trace.at(-2).receiver,running:(100-q+i+1)%100,
+      advance,next:inspect().head,rest:inspect().tail,...(foot?{low:before.foot,lowNext:inspect().foot}:{}),...(receiver?{counter:count}:{})});
     if(i+1<q)F.clear();
   }
   const final=inspect();
   return {plan,entry,table:firstTable,pairs:firstTable.map(prefix),stages,
-    quotient:Q.show(),head:final.head,tail:final.tail};
+    quotient:Q.show(),head:final.head,tail:final.tail,...(foot?{foot:final.foot}:{})};
 }

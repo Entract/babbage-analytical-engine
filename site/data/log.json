@@ -1,8 +1,13 @@
 [
  {
   "day": "2026-12-28",
-  "next": "Next we’ll test what gives the orders.",
+  "next": "Next we’ll let the barrel instructions order the turns on the wheels.",
   "entries": [
+   {
+    "id": "first-step",
+    "title": "Which way did the wheels go?",
+    "short": "A right answer concealed four wrong turns."
+   },
    {
     "id": "wires",
     "title": "One wire gets through",

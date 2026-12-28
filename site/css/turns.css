@@ -77,3 +77,33 @@
 @media(max-width:370px){
  .operands{font-size:1.13rem;letter-spacing:0}
 }
+
+#alignment h2{margin-bottom:.85rem}
+#alignment .drawing{margin-bottom:1.04rem;container-type:inline-size}
+#openings{gap:.23rem}
+#openings button{min-width:2.08rem;min-height:44px;padding:.18em}
+.align-caption{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));font-size:.77rem;line-height:1.1;margin:.9rem 0 .45rem;color:#cfd9dd}
+.align-caption span{display:flex;align-items:center;gap:.45rem;grid-column:span 8}
+.align-caption span:first-child{grid-column:2 / 10;padding-right:.22rem}
+.align-caption span:after,.align-caption span:before{content:"";flex:1;background:#8397a4;height:1px}
+.opening-read{position:relative;display:flex;align-items:baseline;justify-content:space-between;font-size:.86rem;gap:.34rem}
+.opening-read b{font:normal .91rem Georgia,serif;color:var(--gold)}
+.number-row{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));margin:.28rem 0 .72rem;gap:2px;font:clamp(.65rem,4.52cqi,1.8rem)/1 Georgia,serif;text-align:center;color:#162536}
+.number-row span{padding-block:.37em .41em;border-radius:1px;background:linear-gradient(#b8a784,#f5edd3 23%,#fdf7e0 67%,#b5a68b)}
+.number-row span:nth-child(9){margin-right:.16rem}
+.number-row .first-figure{background:linear-gradient(#96632e,#ffd589 24%,#f3c064 70%,#925c21)}
+.number-row .absent{background:none}
+.for-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.opening-note{font-size:.87rem;line-height:1.35;color:#e8edf0;min-height:2.7em;border-top:1px solid #718491;padding-top:.7rem}
+@media(max-width:540px){
+ #openings{width:100%;gap:.16rem}
+ #openings button{flex:1;min-width:0;min-height:44px;font-size:1rem}
+ #alignment .tools .rubric{display:none}
+ #alignment .number-row{font-size:clamp(.65rem,5cqi,1rem)}
+ #alignment .opening-read{font-size:.92rem}
+ .number-row{gap:1px}
+ .opening-note{min-height:4.15em}
+}
+@media(max-width:370px){
+ #alignment .opening-read,#alignment .opening-read b{font-size:.81rem}
+}

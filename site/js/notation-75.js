@@ -1,5 +1,5 @@
 // The site steps through measured states. No subtraction here sets a wheel.
-import {sheets,other} from './turn-data.js';
+import {sheets,other,rejected} from './turn-data.js';
 const $=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
 const group=s=>Number(s).toLocaleString('en-GB');
@@ -129,6 +129,7 @@ function show(at){
     if(rival)path.searchParams.set('digit','5');
     else path.searchParams.delete('digit');
     path.searchParams.set('turn',String(turn));
+    path.hash='example';
     history.replaceState(null,'',path);
   }
 }
@@ -147,3 +148,65 @@ const at=rows.findIndex(x=>x.turn===Number(query.get('turn')??(index?23:25)));
 show(at<0?0:at);
 $('example').hidden=false;
 ready=true;
+
+// The first (rejected) arrangement is another recording of the same
+// wheel trial. Only the order of its shifts differs.
+function earlyTurn(i,save=false){
+  const turn=17+i;
+  const panel=$('openRows');
+  clear(panel);
+  const names=['Before the moves','÷ 10','÷ 100','÷ 1,000','÷ 10,000','÷ 1,000'];
+  function windows(state,label,chance){
+    const title=document.createElement('div'),digits=document.createElement('div');
+    title.className='opening-read';
+    title.append(label);
+    const scale=document.createElement('b');
+    scale.textContent=chance;
+    title.append(scale);
+    digits.className='number-row';
+    digits.setAttribute('aria-hidden','true');
+    const words=document.createElement('span');
+    words.className='for-reader';
+    words.textContent=(state.guard?' Spare '+state.guard+'.':'')+' Head '+state.head+', tail '+state.tail+'.';
+    title.append(words);
+    for(const n of (state.guard||' ')+state.head+state.tail){
+      const cell=document.createElement('span');
+      if(n==='8')cell.classList.add('first-figure');
+      if(n===' ')cell.classList.add('absent');
+      cell.textContent=n;
+      digits.append(cell);
+    }
+    panel.append(title,digits);
+  }
+  windows(sheets[0].entry[i],'On the sheet',names[i]);
+  windows(rejected[i],'Our first trial',[names[0],'× 10','Original value',names[1],names[2],names[3]][i]);
+  const note=document.createElement('div');
+  note.className='opening-note';
+  note.textContent=[
+    'Both trials start with the same dividend. The first model has an extra wheel at the left.',
+    'The sheet has a small 1 over 10. Our first trial carries the 8 on to the extra wheel.',
+    'The first model has just returned to the starting number.',
+    'The sheet already has the number we need. One more downward step is still to come.',
+    'The 9 is waiting in the tail. It will come back on the next turn.',
+    'Both heads now read 87,309. Even checking every turn from here on would miss the error.'
+  ][i];
+  panel.append(note);
+  [...$('openings').children].forEach((el,k)=>el.setAttribute('aria-pressed',String(i===k)));
+  if(save){
+    const url=new URL(location.href);
+    url.searchParams.set('opening',turn);
+    url.hash='alignment';
+    history.replaceState(null,'',url);
+  }
+}
+for(let i=0;i<6;i++){
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=17+i;
+  button.setAttribute('aria-label','Compare turn '+(17+i));
+  button.addEventListener('click',()=>earlyTurn(i,true));
+  $('openings').append(button);
+}
+const start=Number(query.get('opening'));
+earlyTurn(Number.isInteger(start)&&start>=17&&start<=22?start-17:1);
+$('compareEntry').hidden=false;

@@ -5,6 +5,8 @@ import {resolve} from 'node:path';
 import assert from 'node:assert/strict';
 export const paper=JSON.parse(readFileSync(new URL('./paper.json',import.meta.url),'utf8'));
 
+const openings=JSON.parse(readFileSync(new URL('../../verticals-1838/marks.json',import.meta.url),'utf8')).sections;
+
 export function images(folder){
   for(const [name,digest] of Object.entries(paper.sha256)){
     const pic=readFileSync(resolve(folder,name+'.jpg'));
@@ -28,7 +30,13 @@ export function check(problem,trial){
   const last=BigInt(trial.head+trial.tail),factor=10n**BigInt(tail-omit);
   assert.equal(quotient,a*s/b);
   assert.equal(last,(a*s%b)*factor);
-  assert.equal(BigInt(trial.tail),0n);
+  // P and R*10^d are both multiples of 10^min(omit,d). If we shorten
+  // P past its fractional part, real remainder digits can occupy the tail.
+  // The identity above checks their values. Only the unused end must clear.
+  assert.equal(trial.tail.length,tail);
+  const padded=tail-omit+Math.min(omit,d);
+  assert.equal(BigInt(trial.tail)%10n**BigInt(padded),0n);
+  assert.equal(BigInt(trial.foot||'0'),0n);
   assert.equal(quotient*b*factor+last,a*s*factor);
   return {quotient:fixed(quotient,d),remainder:fixed(last/factor,2*d)};
 }
@@ -50,6 +58,28 @@ export function timing(sheet){
   return {all,totals,...evaluate(all.length-short,short)};
 }
 
+// The same head can be reached by two different orders of motion. The
+// intended test is the sequence of powers read beside the wheel groups.
+export function checkOpening(sheet,t){
+  const key=sheet.ref.slice(4).replaceAll('/','-')+'_2';
+  const mark=openings.find(m=>m.view===key);
+  const a=digits(sheet.problem.R);
+  const {head,tail,omit}=sheet.problem;
+  const {guard,foot}=t.plan;
+  const powers=[0,...Object.values(mark.powers)];
+  assert.equal(t.entry.length,powers.length);
+  for(const [i,n] of powers.entries()){
+    const s=t.entry[i],value=BigInt(s.guard+s.head+s.tail+s.foot);
+    assert.deepEqual([s.guard.length,s.head.length,s.tail.length,s.foot.length],[guard,head,tail,foot]);
+    const e=tail-omit+foot+n;
+    assert.equal(value*10n**BigInt(Math.max(-e,0)),a*10n**BigInt(Math.max(0,e)),
+      'Written movement at turn '+(17+i));
+  }
+  assert.equal(t.entry.at(-1).head,t.stages[0].head);
+  assert.equal(t.entry.at(-1).tail,t.stages[0].tail);
+  return powers;
+}
+
 export function audit(sheet,t){
   const {plan,stages}=t;
   assert.equal(plan.step,sheet.step);
@@ -57,6 +87,7 @@ export function audit(sheet,t){
   assert.equal(plan.q,100-sheet.counter);
   assert.equal(plan.q,sheet.rows.length);
   assert.equal(stages.length,sheet.rows.length);
+  checkOpening(sheet,t);
   const times=timing(sheet);
   const uncertain=[];
   const rowTimes=[];

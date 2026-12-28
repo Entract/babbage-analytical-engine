@@ -15,10 +15,13 @@ import sys
 HERE = Path(__file__).resolve().parent
 EARLY = HERE.parent / 'selector'
 LATE = HERE.parent / 'selector-1840'
+ROUTE = HERE.parent / 'verticals-1838'
+TRAIN = HERE.parent / 'quotient-1838'
 # The two layouts use the same commands. The research copy needs an
 # assembled site for the archive count, supplied by --site.
 PUBLIC = HERE.parent.name == 'codex'
 BASE = HERE.parents[2] if PUBLIC else HERE.parents[3]
+MACHINES = BASE / 'machines' if PUBLIC else BASE / 'artifacts' / 'analytical-engine'
 
 
 def trials(site, both):
@@ -42,6 +45,17 @@ def trials(site, both):
             node(EARLY / 'notation-75', 'record.mjs'),
             node(EARLY / 'notation-75', 'test.mjs'),
         ],
+        'barrels': [node(ROUTE, 'verify.mjs')],
+        'return': [
+            py(TRAIN, 'choose.py', '--check'),
+            py(TRAIN, '-m', 'unittest', '-q', 'test_choice'),
+            node(TRAIN, 'survey.mjs'),
+            node(TRAIN, 'shapes.mjs'),
+            node(TRAIN, 'clearance.mjs'),
+            node(TRAIN, 'breaks.mjs'),
+            node(TRAIN, 'transitions.mjs'),
+            node(TRAIN, 'worksheets.mjs', '--damage'),
+        ],
         'choice': [
             py(LATE, '-m', 'unittest', '-q'),
             py(LATE, 'audit.py', '--check'),
@@ -59,6 +73,11 @@ def trials(site, both):
     if both:
         gates['excess'].append(node(EARLY, 'test_live.mjs', '--all', '--fine'))
         gates['turns'].append(node(EARLY / 'notation-75', 'record.mjs', '--fine'))
+        gates['return'].extend([
+            node(TRAIN, 'breaks.mjs', '--exact'),
+            node(TRAIN, 'worksheets.mjs', '--fine'),
+            node(TRAIN, 'transitions.mjs', '--full'),
+        ])
     return gates
 
 
@@ -69,7 +88,9 @@ def fingerprint(site):
     fingerprint. No reliance on a particular clone or Git configuration.
     """
     digest, count = hashlib.sha256(), 0
-    for name, folder in [('papers', HERE), ('early', EARLY), ('later', LATE), ('site', site)]:
+    for name, folder in [('papers', HERE), ('early', EARLY), ('later', LATE),
+                         ('barrels', ROUTE), ('return', TRAIN),
+                         ('counter', MACHINES / 'quotient-1838'), ('site', site)]:
         for path in sorted(folder.rglob('*'), key=lambda p:p.as_posix()):
             if path.suffix not in ('.md','.py','.mjs','.json','.js','.html','.css') or not path.is_file():
                 continue
@@ -83,10 +104,10 @@ def fingerprint(site):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('groups', nargs='*', metavar='GROUP',
-                        help='papers, excess, turns, choice, rules, cams. Default runs all six.')
+                        help='papers, excess, turns, barrels, return, choice, rules, cams. Default runs every group.')
     parser.add_argument('--site', type=Path, default=BASE / 'site')
     parser.add_argument('--full', action='store_true',
-                        help='All 1290 on wheels twice for excess, both increments for turns.')
+                        help='Add both traversals of 1290 inputs, fine movement and full contact checks.')
     parser.add_argument('--json', action='store_true', help='Print one JSON report instead of a transcript.')
     args = parser.parse_args()
     site = args.site.resolve()

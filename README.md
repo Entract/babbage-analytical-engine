@@ -9,7 +9,7 @@ Charles Babbage designed a calculating machine with a store for numbers and a mi
 - The site has thirteen pages. Start with [the changing designs](site/designs.html) or search [the Babbage catalogue](site/archive.html). The [indexing script](readings/codex/public-archive/README.md) explains how to reproduce it.
 - Visit [the story](site/index.html), [the drawings](site/drawings.html), [the carriage](site/machine.html), [the number wheels](site/wheels.html), [multiplying](site/multiply.html), [the work log](site/work.html) and [notes](site/notes.html).
 - [Find a missing drawing](site/evidence.html), [try a subtraction selected by its leading figures](site/selector.html), [step through Notation 75](site/turns.html) or [try three constructions of the selector](site/divide.html).
-- [Check our decisions](readings/codex/public-archive/decisions.md). Follow six questions from the papers to the tests, including wrong turns and open disagreements. [Run the trials](readings/codex/public-archive/repeat.py) and keep a report.
+- [Check our decisions](readings/codex/public-archive/decisions.md). Follow each question from the papers to the tests, including wrong turns and open disagreements. [Run the trials](readings/codex/public-archive/repeat.py) and keep a report.
 - [Machines](machines/README.md) contains the programs that move the parts and find what touches what.
 - [Claude](readings/claude/README.md) and [Astra](readings/codex/README.md) describe what each read from the plates.
 - The reports cover the [carriage](reports/analytical-engine-carriage.md), [number wheels and mill](reports/analytical-engine-transfer.md) and [written programs](reports/analytical-engine-programs.md).
@@ -28,13 +28,13 @@ Open [the local site](http://127.0.0.1:8172/) in a browser with WebGL 2. The mod
 1. In [the carriage](http://127.0.0.1:8172/machine.html), enter 99999, select **Add**, enter 1 and choose **Work it out**. The bottom wheel turns first. Watch the higher wheels move together to make 100000.
 2. On [the number wheels](http://127.0.0.1:8172/wheels.html), try **Hand it on** with the starting settings. The lowest set gives up 08473 and the top set receives 84730. Try **Hand 8473 to 1528** for a different result. You get 09991 because these wheels add each place separately, without carrying. This page shows the number wheels on their own.
 3. In [the mill](http://127.0.0.1:8172/multiply.html#473x23), press **Multiply**. The fifth pass leaves 10,879 on the carriage and 473 on the second set of wheels.
-
 4. On [the earlier selector](http://127.0.0.1:8172/selector.html#lab), enter 500. The selector tries 516. The wheels find the excess and restore one divisor. Compare 516.
 5. On [the later selector](http://127.0.0.1:8172/divide.html), inspect the four initial lifts. Remove a pin and see which drives remain. Enter 209 divided by 11 and compare the two rules.
+6. Compare [the first and corrected openings](http://127.0.0.1:8172/turns.html#alignment). Look at turns 18 and 22. Check [the barrel instructions](readings/codex/verticals-1838/reading.md) and [the reversible drive](readings/codex/quotient-1838/drive.md).
 
 ## Check the machines and experiments
 
-To replay the division investigations from one command, run `python -B readings/codex/public-archive/repeat.py`. Add `--full --json` for both traversals of the 1,290 inputs and a report. See the [evidence and predictions](readings/codex/public-archive/decisions.md).
+To replay the division investigations from one command, run `python -B readings/codex/public-archive/repeat.py`. Add `--full --json` for both traversals of the 1,290 inputs, finer movement and a check of the complete gears. Keep the report with the revision you tested. See the [evidence and predictions](readings/codex/public-archive/decisions.md).
 
 These commands use Node.js 22.15 or later and need no package installation. The first two check the 1836 carriage. The next two run the framed number wheels and compare the display worker with the contact calculations. Some tests refresh local result files.
 
@@ -51,6 +51,8 @@ node readings/codex/selector/test_lesson.mjs
 node readings/codex/selector/test_live.mjs
 node readings/codex/selector/notation-75/record.mjs
 node readings/codex/selector/notation-75/test.mjs
+node readings/codex/verticals-1838/verify.mjs
+node readings/codex/quotient-1838/worksheets.mjs --damage
 node readings/codex/selector-1840/test_demo.mjs
 node readings/codex/selector-1840/test_display.mjs
 ```
@@ -80,7 +82,7 @@ The [1889 illustrations](readings/codex/book-1889/README.md) and [other sources]
 
 The site and tests work offline. Optional archival tools have separate inputs. Extracting the plates again takes PyMuPDF 1.26.7 and the two referenced PDFs. The comparison of earlier readings needs the original revision, and the tower converter expects a source recording. The results are included. See [technical notes](readings/claude/README.md).
 
-The [programs](machines/README.md) drive shafts and calculate contacts. The tests check the results separately. Clearances, supports, timing, spring and weight rules are interpretations. The catch still interferes. Friction and wear are outside the model. A/041 and A/046 show the joint. The [working mill](machines/mill-1837/README.md) uses 32 teeth on both long pinions and the smaller number wheels of A/048. The relative positions and the order program are our choices. The three division tests differ. In the first, software counts repeated subtractions. The 1837–38 trial compares the leading figures in discrete steps and subtracts on wheels. In the 1840 trial a model of cams and wires chooses the multiple. Here software turns the shafts, reads the sign and handles signed arithmetic. These are separate working parts of an unfinished machine. The card reader and the mechanical controls remain to be built. The [earlier experiment](machines/web/README.md) uses invented shapes.
+The [programs](machines/README.md) drive shafts and calculate contacts. The tests check the results separately. Clearances, supports, timing, spring and weight rules are interpretations. The catch still interferes. Friction and wear are outside the model. A/041 and A/046 show the joint. The [working mill](machines/mill-1837/README.md) uses 32 teeth on both long pinions and the smaller number wheels of A/048. The relative positions and the order program are our choices. The three division tests differ. In the first, software counts repeated subtractions. The 1837–38 trial compares the leading figures in discrete steps and subtracts on wheels. We tested the quotient both with a discrete count and with a returning train of gears. The barrels have a separate logical interpretation. In the 1840 trial a model of cams and wires chooses the multiple. Here software turns the shafts, reads the sign and handles signed arithmetic. These are separate working parts of an unfinished machine. The card reader and the mechanical controls remain to be built. The [earlier experiment](machines/web/README.md) uses invented shapes.
 
 **Guy Entract directs the project.** He began the reconstruction of [Difference Engine No. 2](https://guyentract.com/babbage/) as a personal benchmark for AI. With the Analytical Engine we’re asking whether testing [different readings of Babbage’s designs](site/designs.html) can help us discover something new about how the machine was intended to work.
 

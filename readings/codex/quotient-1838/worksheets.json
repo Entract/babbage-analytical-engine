@@ -1,0 +1,421 @@
+[
+  {
+    "ref": "BAB/F/075/1",
+    "problem": {
+      "R": "87309.343",
+      "P": "46.000",
+      "head": 8,
+      "tail": 8,
+      "omit": 0,
+      "places": 8
+    },
+    "quotient": "1898.029",
+    "remainder": "0.009000",
+    "uncertain": [
+      {
+        "turn": 29,
+        "field": "dial",
+        "visible": "06",
+        "alternate": "36"
+      }
+    ],
+    "entries": [
+      {
+        "trial": 23,
+        "correction": null,
+        "receipt": 24,
+        "pair": "08",
+        "station": 1,
+        "wire": 0,
+        "held": 1,
+        "output": 1,
+        "quotient": "00000001",
+        "receiverAfterGive": -17.6412,
+        "receiverBeforeLock": -17.6412,
+        "returnedT": 1,
+        "indicatorBeforeLock": -17.60151,
+        "outletTravel": -22.48313
+      },
+      {
+        "trial": 25,
+        "correction": 26,
+        "receipt": 27,
+        "pair": "41",
+        "station": 9,
+        "wire": 0.564,
+        "held": 8,
+        "output": 8,
+        "quotient": "00000018",
+        "receiverAfterGive": -161.64421,
+        "receiverBeforeLock": -144.78254,
+        "returnedT": 9,
+        "indicatorBeforeLock": -143.60151,
+        "outletTravel": -180
+      },
+      {
+        "trial": 28,
+        "correction": null,
+        "receipt": 29,
+        "pair": "45",
+        "station": 9,
+        "wire": 0,
+        "held": 9,
+        "output": 9,
+        "quotient": "00000189",
+        "receiverAfterGive": -161.64421,
+        "receiverBeforeLock": -161.64421,
+        "returnedT": 9,
+        "indicatorBeforeLock": -161.60151,
+        "outletTravel": -202.5
+      },
+      {
+        "trial": 30,
+        "correction": null,
+        "receipt": 31,
+        "pair": "36",
+        "station": 8,
+        "wire": 0,
+        "held": 8,
+        "output": 8,
+        "quotient": "00001898",
+        "receiverAfterGive": -143.62567,
+        "receiverBeforeLock": -143.62567,
+        "returnedT": 8,
+        "indicatorBeforeLock": -143.60151,
+        "outletTravel": -180
+      },
+      {
+        "trial": 32,
+        "correction": null,
+        "receipt": 33,
+        "pair": "01",
+        "station": 0,
+        "wire": 0,
+        "held": 0,
+        "output": 0,
+        "quotient": "00018980",
+        "receiverAfterGive": 0,
+        "receiverBeforeLock": 0,
+        "returnedT": null,
+        "indicatorBeforeLock": 0,
+        "outletTravel": 0
+      },
+      {
+        "trial": 34,
+        "correction": 35,
+        "receipt": 36,
+        "pair": "13",
+        "station": 3,
+        "wire": 0.564,
+        "held": 2,
+        "output": 2,
+        "quotient": "00189802",
+        "receiverAfterGive": -53.62939,
+        "receiverBeforeLock": -36.78254,
+        "returnedT": 3,
+        "indicatorBeforeLock": -35.60151,
+        "outletTravel": -45
+      },
+      {
+        "trial": 37,
+        "correction": null,
+        "receipt": 38,
+        "pair": "42",
+        "station": 9,
+        "wire": 0,
+        "held": 9,
+        "output": 9,
+        "quotient": "01898029",
+        "receiverAfterGive": -161.64421,
+        "receiverBeforeLock": -161.64421,
+        "returnedT": 9,
+        "indicatorBeforeLock": -161.60151,
+        "outletTravel": -202.5
+      }
+    ]
+  },
+  {
+    "ref": "BAB/F/075/2",
+    "problem": {
+      "R": "9.85260000",
+      "P": "120000.00000000",
+      "head": 7,
+      "tail": 8,
+      "omit": 8,
+      "places": 10
+    },
+    "quotient": "0.00008210",
+    "remainder": "0.0006000000000000",
+    "uncertain": [],
+    "entries": [
+      {
+        "trial": 23,
+        "correction": null,
+        "receipt": 24,
+        "pair": "09",
+        "station": 8,
+        "wire": 0,
+        "held": 8,
+        "output": 8,
+        "quotient": "0000000008",
+        "receiverAfterGive": -143.62567,
+        "receiverBeforeLock": -143.62567,
+        "returnedT": 8,
+        "indicatorBeforeLock": -143.60151,
+        "outletTravel": -179.98313
+      },
+      {
+        "trial": 25,
+        "correction": null,
+        "receipt": 26,
+        "pair": "02",
+        "station": 2,
+        "wire": 0,
+        "held": 2,
+        "output": 2,
+        "quotient": "0000000082",
+        "receiverAfterGive": -35.64009,
+        "receiverBeforeLock": -35.64009,
+        "returnedT": 2,
+        "indicatorBeforeLock": -35.60151,
+        "outletTravel": -45
+      },
+      {
+        "trial": 27,
+        "correction": null,
+        "receipt": 28,
+        "pair": "01",
+        "station": 1,
+        "wire": 0,
+        "held": 1,
+        "output": 1,
+        "quotient": "0000000821",
+        "receiverAfterGive": -17.6412,
+        "receiverBeforeLock": -17.6412,
+        "returnedT": 1,
+        "indicatorBeforeLock": -17.60151,
+        "outletTravel": -22.5
+      },
+      {
+        "trial": 29,
+        "correction": null,
+        "receipt": 30,
+        "pair": "00",
+        "station": 0,
+        "wire": 0,
+        "held": 0,
+        "output": 0,
+        "quotient": "0000008210",
+        "receiverAfterGive": 0,
+        "receiverBeforeLock": 0,
+        "returnedT": null,
+        "indicatorBeforeLock": 0,
+        "outletTravel": 0
+      }
+    ]
+  },
+  {
+    "problem": {
+      "R": "515",
+      "P": "129",
+      "head": 5,
+      "tail": 3,
+      "places": 5,
+      "omit": 0
+    },
+    "quotient": "3",
+    "remainder": "128",
+    "station": 4,
+    "height": 0.564,
+    "outlet": -67.48313,
+    "steps": {
+      "before": {
+        "T": 4,
+        "A": 0,
+        "M": -0.24587,
+        "C": 0.00208,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "given": {
+        "T": 0,
+        "A": -71.61475,
+        "M": 143.52556,
+        "C": -11.05603,
+        "Q": 0,
+        "receiver": 4,
+        "output": 0
+      },
+      "reversed": {
+        "T": 1,
+        "A": -54.78254,
+        "M": 109.0041,
+        "C": -8.402,
+        "Q": 0,
+        "receiver": 3,
+        "output": 0
+      },
+      "held": {
+        "T": 1,
+        "A": -54.0135,
+        "M": 108.6648,
+        "C": -8.34317,
+        "Q": 0,
+        "receiver": 3,
+        "output": 0
+      },
+      "returned": {
+        "T": 4,
+        "A": 0,
+        "M": 0.64078,
+        "C": -0.03356,
+        "Q": -53.60151,
+        "receiver": 0,
+        "output": 3
+      },
+      "after": {
+        "T": 4,
+        "A": 0,
+        "M": 0.24665,
+        "C": -0.00208,
+        "Q": -53.9865,
+        "receiver": 0,
+        "output": 3
+      }
+    }
+  },
+  {
+    "problem": {
+      "R": "516",
+      "P": "129",
+      "head": 5,
+      "tail": 3,
+      "places": 5,
+      "omit": 0
+    },
+    "quotient": "4",
+    "remainder": "0",
+    "station": 4,
+    "height": 0,
+    "outlet": -89.98313,
+    "steps": {
+      "before": {
+        "T": 4,
+        "A": 0,
+        "M": -0.24587,
+        "C": 0.00208,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "given": {
+        "T": 0,
+        "A": -71.61475,
+        "M": 143.52556,
+        "C": -11.05603,
+        "Q": 0,
+        "receiver": 4,
+        "output": 0
+      },
+      "held": {
+        "T": 0,
+        "A": -71.9865,
+        "M": 143.52556,
+        "C": -11.05603,
+        "Q": 0,
+        "receiver": 4,
+        "output": 0
+      },
+      "returned": {
+        "T": 4,
+        "A": 0,
+        "M": 0.64078,
+        "C": -0.03356,
+        "Q": -71.60151,
+        "receiver": 0,
+        "output": 4
+      },
+      "after": {
+        "T": 4,
+        "A": 0,
+        "M": 0.24665,
+        "C": -0.00208,
+        "Q": -71.9865,
+        "receiver": 0,
+        "output": 4
+      }
+    }
+  },
+  {
+    "problem": {
+      "R": "100",
+      "P": "129",
+      "head": 5,
+      "tail": 3,
+      "places": 5,
+      "omit": 0
+    },
+    "quotient": "0",
+    "remainder": "100",
+    "station": 1,
+    "height": 0.564,
+    "outlet": 0,
+    "steps": {
+      "before": {
+        "T": 1,
+        "A": 0,
+        "M": -0.24587,
+        "C": 0.00208,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "given": {
+        "T": 0,
+        "A": -17.6412,
+        "M": 35.5709,
+        "C": -2.75207,
+        "Q": 0,
+        "receiver": 1,
+        "output": 0
+      },
+      "reversed": {
+        "T": 1,
+        "A": -0.78254,
+        "M": 1.0041,
+        "C": -0.09431,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "held": {
+        "T": 1,
+        "A": -0.0135,
+        "M": 0.6648,
+        "C": -0.03548,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "returned": {
+        "T": 1,
+        "A": 0,
+        "M": 0.64078,
+        "C": -0.03356,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      },
+      "after": {
+        "T": 1,
+        "A": 0,
+        "M": 0.24665,
+        "C": -0.00208,
+        "Q": 0,
+        "receiver": 0,
+        "output": 0
+      }
+    }
+  }
+]

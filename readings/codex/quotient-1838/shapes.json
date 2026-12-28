@@ -1,0 +1,566 @@
+{
+  "alternatives": {
+    "compare": [
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.6,
+        "steps": 2048,
+        "bind": 1510,
+        "least": -0.02571494,
+        "widest": 0.00643943,
+        "angle": 0.99609375
+      },
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.602448,
+        "steps": 2048,
+        "bind": 1419,
+        "least": -0.02323569,
+        "widest": 0.00714992,
+        "angle": 0.99609375
+      },
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.605544,
+        "steps": 2048,
+        "bind": 1296,
+        "least": -0.0200999,
+        "widest": 0.00808587,
+        "angle": 0.99609375
+      },
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.625,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.00286735,
+        "widest": 0.01802139,
+        "angle": 0.96484375
+      },
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.6,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.00828506,
+        "widest": 0.04043943,
+        "angle": 0.99609375
+      },
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.6,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.01428506,
+        "widest": 0.04643943,
+        "angle": 0.99609375
+      }
+    ],
+    "newMiddle": [
+      {
+        "pressure": 10,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.02259929,
+          "widest": -0.00972358,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.01740071,
+          "widest": 0.03027642,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.01056971,
+          "widest": 0.02387234,
+          "angle": 0.59423828
+        }
+      },
+      {
+        "pressure": 11,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.02649173,
+          "widest": -0.01513725,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.01350827,
+          "widest": 0.02486275,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.01540074,
+          "widest": 0.02780852,
+          "angle": 0.22216797
+        }
+      },
+      {
+        "pressure": 12,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.03045171,
+          "widest": -0.0204172,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.00954829,
+          "widest": 0.0195828,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.01807271,
+          "widest": 0.02507353,
+          "angle": 0.5
+        }
+      },
+      {
+        "pressure": 13,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.03446319,
+          "widest": -0.02558682,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.00553681,
+          "widest": 0.01441318,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.0127747,
+          "widest": 0.02072045,
+          "angle": 0.86523438
+        }
+      },
+      {
+        "pressure": 14,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.03852094,
+          "widest": -0.03066476,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.00147906,
+          "widest": 0.00933524,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 0,
+          "least": 0.00661936,
+          "widest": 0.01590698,
+          "angle": 0.86962891
+        }
+      },
+      {
+        "pressure": 15,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.04262691,
+          "widest": -0.03567743,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 645,
+          "least": -0.00262691,
+          "widest": 0.00432257,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 161,
+          "least": -0.00025625,
+          "widest": 0.0140491,
+          "angle": 0
+        }
+      },
+      {
+        "pressure": 16,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.04678532,
+          "widest": -0.04063919,
+          "angle": 0
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.00678532,
+          "widest": -0.00063919,
+          "angle": 0
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 1061,
+          "least": -0.00891538,
+          "widest": 0.01192572,
+          "angle": 0
+        }
+      },
+      {
+        "pressure": 20,
+        "old": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.06995654,
+          "widest": -0.06165657,
+          "angle": 0.5
+        },
+        "trial": {
+          "driver": 260,
+          "follower": 32,
+          "d": 14.6,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.02995654,
+          "widest": -0.02165657,
+          "angle": 0.5
+        },
+        "onM": {
+          "driver": 260,
+          "follower": 20,
+          "d": 14,
+          "steps": 2048,
+          "bind": 2048,
+          "least": -0.04491077,
+          "widest": -0.0102107,
+          "angle": 0
+        }
+      }
+    ],
+    "newCuts": [
+      {
+        "driver": 40,
+        "follower": 32,
+        "d": 3.6,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.01619458,
+        "widest": 0.0171173,
+        "angle": 0.5
+      },
+      {
+        "driver": 260,
+        "follower": 32,
+        "d": 14.6,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.01602065,
+        "widest": 0.01642861,
+        "angle": 0.11669922
+      },
+      {
+        "driver": 260,
+        "follower": 20,
+        "d": 14,
+        "steps": 2048,
+        "bind": 0,
+        "least": 0.01603592,
+        "widest": 0.01636331,
+        "angle": 0.93261719
+      }
+    ]
+  },
+  "regular": [
+    {
+      "driver": 40,
+      "follower": 20,
+      "d": 3,
+      "steps": 1024,
+      "minWidth": 0.01272629,
+      "maxWidth": 0.01744297,
+      "reverseError": 0,
+      "cacheError": 0.00000329
+    },
+    {
+      "driver": 20,
+      "follower": 40,
+      "d": 3,
+      "steps": 1024,
+      "minWidth": 0.01265077,
+      "maxWidth": 0.01751377,
+      "reverseError": 0,
+      "cacheError": 0.00000257
+    },
+    {
+      "driver": 20,
+      "follower": 20,
+      "d": 2,
+      "steps": 1024,
+      "minWidth": 0.03233402,
+      "maxWidth": 0.0484462,
+      "reverseError": 0,
+      "cacheError": 0.00000902
+    },
+    {
+      "driver": 40,
+      "follower": 32,
+      "d": 3.6,
+      "steps": 1024,
+      "minWidth": 0.01428507,
+      "maxWidth": 0.04643371,
+      "reverseError": 0,
+      "cacheError": 0.00000101
+    },
+    {
+      "driver": 32,
+      "follower": 40,
+      "d": 3.6,
+      "steps": 1024,
+      "minWidth": 0.01426595,
+      "maxWidth": 0.04874722,
+      "reverseError": 0,
+      "cacheError": 0.00000684
+    },
+    {
+      "driver": 260,
+      "follower": 32,
+      "d": 14.6,
+      "steps": 1024,
+      "minWidth": 0.00954829,
+      "maxWidth": 0.01957747,
+      "reverseError": 0,
+      "cacheError": 1.3e-7
+    },
+    {
+      "driver": 32,
+      "follower": 260,
+      "d": 14.6,
+      "steps": 1024,
+      "minWidth": 0.00945031,
+      "maxWidth": 0.01989045,
+      "reverseError": 0,
+      "cacheError": 2.4e-7
+    },
+    {
+      "driver": 260,
+      "follower": 20,
+      "d": 14,
+      "steps": 1024,
+      "minWidth": 0.01807271,
+      "maxWidth": 0.02506119,
+      "reverseError": 0,
+      "cacheError": 0.00000734
+    },
+    {
+      "driver": 20,
+      "follower": 260,
+      "d": 14,
+      "steps": 1024,
+      "minWidth": 0.01803515,
+      "maxWidth": 0.02605341,
+      "reverseError": 0,
+      "cacheError": 0.00000832
+    },
+    {
+      "driver": 20,
+      "follower": 32,
+      "d": 2.605,
+      "steps": 1024,
+      "minWidth": 0.01111809,
+      "maxWidth": 0.02845962,
+      "reverseError": 0,
+      "cacheError": 0.00000523
+    },
+    {
+      "driver": 32,
+      "follower": 20,
+      "d": 2.605,
+      "steps": 1024,
+      "minWidth": 0.01055023,
+      "maxWidth": 0.02880182,
+      "reverseError": 0,
+      "cacheError": 0.00000602
+    }
+  ],
+  "arms": {
+    "starts": 100,
+    "contacts": 16830,
+    "failures": 0
+  },
+  "ends": [
+    {
+      "width": 0.28,
+      "slots": 20,
+      "gap": 5.75,
+      "ends": [
+        0,
+        162
+      ],
+      "sweepLimit": 27.49180233,
+      "firstTurn": -34.99590117,
+      "samples": 180,
+      "minRoom": 1.71193123
+    },
+    {
+      "width": 0.28,
+      "slots": 20,
+      "gap": 5.75,
+      "ends": [
+        0,
+        180
+      ],
+      "sweepLimit": 27.49180233,
+      "firstTurn": -34.99590117,
+      "samples": 180,
+      "minRoom": 1.71193123
+    },
+    {
+      "width": 0.28,
+      "slots": 10,
+      "gap": 5.75,
+      "ends": [
+        0
+      ],
+      "sweepLimit": 27.49180233,
+      "firstTurn": -25.99590117,
+      "samples": 180,
+      "minRoom": 1.71193123
+    },
+    {
+      "width": 0.24,
+      "slots": 20,
+      "gap": 4.95,
+      "ends": [
+        0,
+        180
+      ],
+      "sweepLimit": 27.49180233,
+      "firstTurn": -35.79590117,
+      "samples": 180,
+      "minRoom": 1.45758221
+    },
+    {
+      "width": 0.24,
+      "slots": 10,
+      "gap": 4.95,
+      "ends": [
+        0
+      ],
+      "sweepLimit": 27.49180233,
+      "firstTurn": -26.79590117,
+      "samples": 180,
+      "minRoom": 1.45758221
+    }
+  ],
+  "moving": {
+    "frames": 16664,
+    "samples": 37026,
+    "contacts": 36941,
+    "broken": 0,
+    "digits": [
+      3,
+      4
+    ]
+  },
+  "twoTeeth": {
+    "frames": 16664,
+    "samples": 37026,
+    "contacts": 36941,
+    "broken": 0,
+    "digits": [
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "method": "Read down the narrow column marked Verticals. Record the label entering each turn. Repeated at the join does not here mean a second full cycle. At a diversion we also record the group between the two acted labels. The leading number in a join is the turn just ending. A leading apostrophe counts the little leading strokes. A tilde marks an uncertain prefix or glyph. The sign of a power of ten belongs to R including its low part. We group the final cycles separately because one was cancelled.",
+  "sections": [
+    {
+      "view": "F-075-1_2",
+      "columnX": 763,
+      "before": {"13":96,"14":97,"17":null},
+      "powers": {"18":-1,"19":-2,"20":-3,"21":-4,"22":-3},
+      "alignCount": {"18":98,"19":99,"20":0,"21":1},
+      "from": 17,
+      "incoming": "'''s~ 't 'u 't '''v~ '1~ '2~ 3 4 'z~ 1 2 3 4 1 2 3 4 'z~ 1 2 w",
+      "joins": [[20,"'t","'u","'''v~"],[25,"4","1","'z~"],[34,"4","1","'z~"],[37,"2","3","w"]],
+      "cancelled": 40,
+      "exit": "x y~ 0",
+      "notes": "The final 0 is below the main column. At 21 I first read three strokes before v. A close comparison with the last v at x=1108 in 96 and the pair in 93 favours two. At 37 the group 2 3 w was first counted as three separate rows. The marks against 17 are crowded and changed. At 18 both figure pairs show a small numerator over 10. The shared reading at 22 is the numerical balance. The group by the long pinions looks like a third power in the denominator. The two z shapes could be mistaken for twos."
+    },
+    {
+      "view": "F-075-2_2",
+      "columnX": 773,
+      "before": {"13":4,"14":3,"17":2},
+      "powers": {"18":1,"19":2,"20":3,"21":4,"22":5},
+      "alignCount": {"18":1,"19":0,"20":99,"21":98},
+      "from": 17,
+      "incoming": "'s~ t u t v~ '1~ '2~ 3 4 1 2 3 4 'w~",
+      "joins": [[20,"t","u","v~"],[29,"4","1","'w~"]],
+      "cancelled": 32,
+      "exit": "'x~ 'y~ 0",
+      "notes": "The second sheet has the positive powers, with the numerical first head shortened. There are changed marks near the end. The x and y labels occur around a cancelled closing line. The final zero stands below the body."
+    }
+  ],
+  "disputes": [
+    ["F-075-1_1", "Note b", "3 in the proposal on the cover. A dated qualification says the operation is now done somewhat differently."],
+    ["F-093-2_1", "29", "I read No. 3 in the run-up note to the left of the fold."],
+    ["F-075-1_2", "23 to 37", "Count in the middle column under No. 2. Compare the explicit No. 2 in the right margin."],
+    ["F-096-1_3", "Below 2 and along the turn from 4", "Both read C.App.2. The marks above the first pair and the return from 4 look like 0 and 20."],
+    ["F-093-2_1", "30 and 31", "Step and transfer instructions are hard to reconcile with the crossed lines at the end of 75."],
+    ["F-098_1", "foot", "Turns 3 and 40 dispensed with. Transfer cards still placed against 39 and 41 or 31 and 33. The last can be blank."]
+  ]
+}

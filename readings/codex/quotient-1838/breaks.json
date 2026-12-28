@@ -1,0 +1,916 @@
+[
+  {
+    "name": "nominal",
+    "options": {},
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "missed",
+    "options": {},
+    "fault": "missed",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -89.9831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "isolated",
+    "options": {},
+    "fault": "isolated",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123356789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 3,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123356789",
+        "delivered": -67.5
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "noReturn",
+    "options": {},
+    "fault": "noReturn",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123156789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 1,
+        "held": 1,
+        "written": 1,
+        "during": "123056789",
+        "after": "123156789",
+        "delivered": -22.5
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "lostLift",
+    "options": {},
+    "fault": "lostLift",
+    "k": 4,
+    "results": [
+      {
+        "received": 0,
+        "held": 9,
+        "written": 9,
+        "during": "123056789",
+        "after": "123056789",
+        "delivered": -202.4831
+      },
+      {
+        "received": 0,
+        "held": 0,
+        "written": 0,
+        "during": "123056789",
+        "after": "123056789",
+        "delivered": 0
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "lateOutput",
+    "options": {},
+    "fault": "lateOutput",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 0,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": 0
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -89.9831
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "earlyOutput",
+    "options": {},
+    "fault": "earlyOutput",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 0,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.8811
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "noSweep",
+    "options": {},
+    "fault": "noSweep",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 0,
+        "during": "123056789",
+        "after": "123156789",
+        "delivered": 0
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -89.9831
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "noArm",
+    "options": {},
+    "fault": "noArm",
+    "k": 4,
+    "results": [
+      {
+        "received": 0,
+        "held": 9,
+        "written": 9,
+        "during": "123456789",
+        "after": "123456789",
+        "delivered": -202.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "second",
+    "options": {},
+    "fault": "second",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123016789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "extra",
+    "options": {},
+    "fault": "extra",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 2,
+        "written": 2,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -44.9831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "stuck",
+    "options": {},
+    "fault": "stuck",
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "raise output pinion",
+    "issue": "raise output pinion — Teeth bind on A / G"
+  },
+  {
+    "name": "noReset",
+    "options": {},
+    "fault": "noReset",
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 7,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "half",
+    "options": {},
+    "fault": "half",
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "seat A before output",
+    "issue": "Lock strikes the rim, away from a notch"
+  },
+  {
+    "name": "short",
+    "options": {
+      "sector": "short"
+    },
+    "fault": null,
+    "k": 6,
+    "results": [
+      {
+        "received": 0,
+        "held": 0,
+        "written": 0,
+        "during": "000000000",
+        "after": "000000000",
+        "delivered": 0
+      },
+      {
+        "received": 0,
+        "held": 0,
+        "written": 0,
+        "during": "000000000",
+        "after": "000000000",
+        "delivered": 0
+      }
+    ],
+    "prepared": "000000000",
+    "cTeeth": 18,
+    "largestHelpM": 0
+  },
+  {
+    "name": "neutral",
+    "options": {
+      "sector": "neutral"
+    },
+    "fault": null,
+    "k": 6,
+    "results": [
+      {
+        "received": 1,
+        "held": 0,
+        "written": 0,
+        "during": "123450789",
+        "after": "123451789",
+        "delivered": 0
+      },
+      {
+        "received": 1,
+        "held": 1,
+        "written": 1,
+        "during": "123450789",
+        "after": "123451789",
+        "delivered": -22.4831
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 174,
+    "largestHelpM": 0
+  },
+  {
+    "name": "forward",
+    "options": {
+      "sector": "forward"
+    },
+    "fault": null,
+    "k": 6,
+    "results": [
+      {
+        "received": 2,
+        "held": 1,
+        "written": 1,
+        "during": "123450789",
+        "after": "123452789",
+        "delivered": -22.4831
+      },
+      {
+        "received": 2,
+        "held": 2,
+        "written": 2,
+        "during": "123450789",
+        "after": "123452789",
+        "delivered": -45
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 196,
+    "largestHelpM": 0
+  },
+  {
+    "name": "both",
+    "options": {
+      "sector": "both"
+    },
+    "fault": null,
+    "k": 6,
+    "results": [
+      {
+        "received": 6,
+        "held": 5,
+        "written": 5,
+        "during": "123450789",
+        "after": "123456789",
+        "delivered": -112.4831
+      },
+      {
+        "received": 6,
+        "held": 6,
+        "written": 6,
+        "during": "123450789",
+        "after": "123456789",
+        "delivered": -135
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 214,
+    "largestHelpM": 0
+  },
+  {
+    "name": "omit T",
+    "options": {
+      "omit": [
+        "T"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "select table",
+    "issue": "select table — End clash J4 / T4"
+  },
+  {
+    "name": "omit J",
+    "options": {
+      "omit": [
+        "J"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "select table",
+    "issue": "select table — End clash J4 / T4"
+  },
+  {
+    "name": "omit C",
+    "options": {
+      "omit": [
+        "C"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "select table",
+    "issue": "select table — End clash C / J4"
+  },
+  {
+    "name": "omit A",
+    "options": {
+      "omit": [
+        "A"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "raise output pinion",
+    "issue": "raise output pinion — End clash A / G"
+  },
+  {
+    "name": "omit G",
+    "options": {
+      "omit": [
+        "G"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "raise output pinion",
+    "issue": "raise output pinion — End clash A / G"
+  },
+  {
+    "name": "omit H",
+    "options": {
+      "omit": [
+        "H"
+      ]
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "restore outlet",
+    "issue": "restore outlet — End clash H / Q"
+  },
+  {
+    "name": "early fit",
+    "options": {
+      "play": 0.0001,
+      "omit": [
+        "S",
+        "G",
+        "H"
+      ],
+      "trim": 0.017,
+      "paddle": {
+        "gap": 5.3
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.3461
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "restore outlet",
+    "issue": "restore outlet — End clash H / Q"
+  },
+  {
+    "name": "R high",
+    "options": {
+      "moveR": 0.32
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "stop": "mount",
+    "issue": "install — End clash A / R"
+  },
+  {
+    "name": "wrong phase",
+    "options": {
+      "clocking": {
+        "J4": 1.75
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "stop": "raise table pinions",
+    "issue": "raise table pinions — End clash J4 / T4"
+  },
+  {
+    "name": "first narrow trial",
+    "options": {
+      "paddle": {
+        "width": 0.24,
+        "gap": 4.95,
+        "spacing": 180
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "reverse one",
+    "issue": "reverse one — Paddle strikes the rim of M"
+  },
+  {
+    "name": "broad arm",
+    "options": {
+      "paddle": {
+        "width": 0.4
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "stop": "index the table",
+    "issue": "index the table — Paddle wider than the slot on M"
+  },
+  {
+    "name": "short arm",
+    "options": {
+      "paddle": {
+        "reach": 0.81
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 0,
+        "held": 0,
+        "written": 0,
+        "during": "000000000",
+        "after": "000000000",
+        "delivered": 0
+      },
+      {
+        "received": 0,
+        "held": 0,
+        "written": 0,
+        "during": "000000000",
+        "after": "000000000",
+        "delivered": 0
+      }
+    ],
+    "prepared": "000000000",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "single 10",
+    "options": {
+      "paddle": {
+        "ends": 1,
+        "slots": 10
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "stop": "seat J1 after drop",
+    "issue": "Lock strikes the rim, away from a notch"
+  },
+  {
+    "name": "single 20",
+    "options": {
+      "paddle": {
+        "ends": 1,
+        "slots": 20
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "stop": "seat T1 after drop",
+    "issue": "Lock strikes the rim, away from a notch"
+  },
+  {
+    "name": "single with substantial locking action",
+    "options": {
+      "paddle": {
+        "ends": 1,
+        "slots": 10
+      },
+      "assist": true
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 9.9771
+  },
+  {
+    "name": "diametric pair",
+    "options": {
+      "paddle": {
+        "spacing": 180
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "M and L sized from elevation",
+    "options": {
+      "paddle": {
+        "radius": 1.7685,
+        "reach": 0.9858,
+        "d": 2.6178
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "one tooth lost at the fourth station",
+    "options": {
+      "removed": {
+        "T4": [
+          12
+        ]
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "reverse one",
+    "issue": "reverse one — Paddle strikes the rim of M"
+  },
+  {
+    "name": "one tooth lost on its idler",
+    "options": {
+      "removed": {
+        "J4": [
+          24
+        ]
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "stop": "reverse one",
+    "issue": "reverse one — Paddle strikes the rim of M"
+  },
+  {
+    "name": "two adjacent indicator teeth lost",
+    "options": {
+      "removed": {
+        "Q": [
+          24,
+          25
+        ]
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 3,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 4,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  },
+  {
+    "name": "three adjacent indicator teeth lost",
+    "options": {
+      "removed": {
+        "Q": [
+          23,
+          24,
+          25
+        ]
+      }
+    },
+    "fault": null,
+    "k": 4,
+    "results": [
+      {
+        "received": 4,
+        "held": 3,
+        "written": 0,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -67.4831
+      },
+      {
+        "received": 4,
+        "held": 4,
+        "written": 0,
+        "during": "123056789",
+        "after": "123456789",
+        "delivered": -90
+      }
+    ],
+    "prepared": "123456789",
+    "cTeeth": 260,
+    "largestHelpM": 0
+  }
+]

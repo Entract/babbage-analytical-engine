@@ -1,0 +1,114 @@
+[
+  {
+    "cfg": {},
+    "material": 260,
+    "used": 148,
+    "freeEntry": {
+      "C-alpha": 0.009207,
+      "C-M": 0.012261,
+      "alpha-A": 0.016736,
+      "G-R": 0.016598,
+      "R-S": 0.006782,
+      "S-H": 0.006212,
+      "H-Q": 0.005125,
+      "J-T": 0.007147,
+      "C-J": 0.001922,
+      "A-G": 0.005619
+    },
+    "requests": 362,
+    "reversals": 171,
+    "stepSum": 1539,
+    "largestSingleErrorS": 0.016875,
+    "worstDriftS": 0.016875,
+    "maxBeforeLockQ": 0.398485,
+    "homeErrorC": 0.002077,
+    "earlyOutputR": 0,
+    "maxLock": {
+      "J": 0.842579,
+      "T": 0.785238,
+      "C": 0.03661,
+      "A": 0.76904,
+      "G": 0.128041,
+      "S": 0.275717,
+      "H": 0.111817,
+      "Q": 0.059964
+    }
+  },
+  {
+    "cfg": {
+      "step": 0.01,
+      "dz": 0.005,
+      "anchor": 1,
+      "sector": "both"
+    },
+    "material": 203,
+    "used": 164,
+    "freeEntry": {
+      "C-alpha": 0.009782,
+      "C-M": 0.012001,
+      "alpha-A": 0.018125,
+      "G-R": 0.016407,
+      "R-S": 0.007009,
+      "S-H": 0.006424,
+      "H-Q": 0.005159,
+      "J-T": 0.007147,
+      "C-J": 0.001922,
+      "A-G": 0.00544
+    },
+    "requests": 362,
+    "reversals": 171,
+    "stepSum": 1540,
+    "largestSingleErrorS": 0.016875,
+    "worstDriftS": 0.016875,
+    "maxBeforeLockQ": 0.400473,
+    "homeErrorC": 0.002077,
+    "earlyOutputR": 0,
+    "maxLock": {
+      "J": 0.859871,
+      "T": 0.799607,
+      "C": 0.039592,
+      "A": 0.79423,
+      "G": 0.124794,
+      "S": 0.276065,
+      "H": 0.115639,
+      "Q": 0.060265
+    }
+  },
+  {
+    "cfg": {
+      "sector": "patches"
+    },
+    "material": 159,
+    "used": 148,
+    "freeEntry": {
+      "C-alpha": 0.009207,
+      "C-M": 0.012261,
+      "alpha-A": 0.016736,
+      "G-R": 0.016598,
+      "R-S": 0.006782,
+      "S-H": 0.006212,
+      "H-Q": 0.005125,
+      "J-T": 0.007147,
+      "C-J": 0.001957,
+      "A-G": 0.005619
+    },
+    "requests": 362,
+    "reversals": 171,
+    "stepSum": 1541,
+    "largestSingleErrorS": 0.016875,
+    "worstDriftS": 0.016875,
+    "maxBeforeLockQ": 0.398485,
+    "homeErrorC": 0.002077,
+    "earlyOutputR": 0,
+    "maxLock": {
+      "J": 0.842579,
+      "T": 0.785238,
+      "C": 0.03661,
+      "A": 0.76904,
+      "G": 0.128041,
+      "S": 0.275717,
+      "H": 0.111817,
+      "Q": 0.059964
+    }
+  }
+]

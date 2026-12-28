@@ -14,7 +14,7 @@ python -B readings/codex/public-archive/repeat.py
 python -B readings/codex/public-archive/repeat.py --full --json > trial.json
 ```
 
-The first checks the two divisions in December 1837. The second runs the six groups below. The third takes longer. It adds two complete runs of 1,290 subtractions and a finer repeat of the worksheets. Keep the report with the revision of the public repository. [The runner](repeat.py) lists the commands, captures the output of each, stops at the first failure and checks that the inputs are unchanged. Its SHA-256 digest covers the text, code and data files in the three study folders and the site, in order, with LF line endings. The report gives the versions used. A zero exit status means the stated predictions, **including recorded discrepancies**, survived those tests.
+The first checks the two divisions in December 1837. The second runs the eight groups below. The third takes longer. It adds two complete runs of 1,290 subtractions and a finer repeat of the worksheets, and the full contact and fault checks on the return. Keep the report with the revision of the public repository. [The runner](repeat.py) lists the commands, captures the output of each, stops at the first failure and checks that the inputs are unchanged. Its SHA-256 digest covers the text, code and data files in the archive guide, the four division studies, the counter assembly and the site, in order, with LF line endings. The report gives the versions used. A zero exit status means the stated predictions, **including recorded discrepancies**, survived those tests.
 
 ## Why some sheets came off the list
 
@@ -33,6 +33,18 @@ Counting by [intervals](../selector/correction.md) predicts 405 excessive trials
 **Run `turns`.** Open [F/075/1, view 2](https://collection.sciencemuseumgroup.org.uk/documents/aa110000609) and [F/075/2, view 2](https://collection.sciencemuseumgroup.org.uk/documents/aa110000610). The [transcription](../selector/notation-75/paper.json) is separate from the [moving parts](../selector/notation-75/head.mjs). Both starting numbers can be divided. Only 87309.343 produces the corrections at turns 26 and 35. After subtracting nine lots at turn 25 the deficit is 907. The alternative beginning 875 needs neither extra turn.
 
 The [working](../selector/notation-75/README.md) preserves a contrary reading. A tiny pair at turn 29 looks like 06. The wheels give 36. Feed in 06 and it tries one lot instead of eight. [See the evidence in context](https://guyentract.com/analytical-engine/turns#clue). On the second sheet a misplaced last shift gives a plausible quotient and ten times the right remainder. [The tests](../selector/notation-75/test.mjs) deliberately try both errors. The order of operations still comes from software.
+
+## How two orders of motion gave the same answer
+
+**Run `barrels` and `turns`.** One small numerator on turn 18 changes the design. Both versions worked through all seven digits of the first quotient with identical subtraction traces. Only four steps down followed by one up agree with the fractions in the wheel columns and the instruction after the steps down in Notation 93. [Compare the first and corrected runs](https://guyentract.com/analytical-engine/turns#alignment). The new test reads each intermediate power separately. A short set of wheels tried on 515 divided by 29 leaves 17 over instead of 22. The quotient is still right. A further test exposed an error in the checker itself. With 129 divided by 100, the position of the final 29 depends on how many zeros we leave off the divisor in the table. Watch for 29 and 00, 2 and 90, or 0 and 29 on the two parts of the register. We had incorrectly required the second part to be empty in all three trials.
+
+The [barrel reading](../verticals-1838/reading.md) preserves the crossed lines, a difference over which counter runs up, and what happens if a change of destination is counted as another turn. It predicts 39 and 31 surviving cycles. [The test](../verticals-1838/verify.mjs) supplies every pattern of sign changes in a limited range. Some of these are deliberately impossible in correct arithmetic. One-place division needs a connection we cannot clearly see.
+
+## How to get three and keep the four
+
+**Run `return`.** The [first reading](../quotient-1838/reading.md) compared a direct mesh with a lifting pinion before the trial. A fresh look changed a reference to Drawing 63 and then the separation between two outlines. A middle wheel and a neighbouring pinion bound on the first attempt. We kept the measured profile in the [comparison](../quotient-1838/breaks.mjs) and re-cut the trial teeth.
+
+The [drive report](../quotient-1838/drive.md) follows the actual flank contacts. The signal from the top wire is read by software. Disconnect the fourth table wheel only during the correction. The quotient receives three as it should. Ask again for four and this time it gives three. Hence the test of all 361 ordered pairs of requests, with an additional full contact run in three arrangements under `--full`. The two worked divisions also run through this drive. No lead time for the control linkage or proof of a working physical assembly is claimed.
 
 ## Why one rising wire was not enough
 

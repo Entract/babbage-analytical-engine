@@ -28,6 +28,10 @@ for(const sheet of paper.sheets){
   out.push({ref,date,record,labels,problem,...t,...a});
 }
 const [one,two]=out;
+const upFirst=solve(one.problem,{fault:'upFirst'});
+assert.throws(()=>audit(paper.sheets[0],upFirst),/Written movement at turn 18/);
+assert.deepEqual(check(one.problem,upFirst),{quotient:one.quotient,remainder:one.remainder});
+assert.deepEqual(upFirst.stages,one.stages);
 assert.deepEqual(one.estimates.map(x=>x.total),[720,705,710]);
 assert.deepEqual(two.estimates.map(x=>x.total),[575,560,565]);
 assert.equal(one.times.total,705);assert.equal(two.times.total,565);
@@ -44,7 +48,8 @@ assert.equal(other.stages.filter(s=>s.top>0).length,0);
 const third={problem:trial,...other,...match};
 const trim=(k,v)=>typeof v==='number'?+v.toFixed(7):v;
 const content='// Computed by the two-row wheel trial. Counts and manuscript readings are kept separately.\nexport const sheets = '+
-  JSON.stringify(out,trim,2)+';\nexport const other = '+JSON.stringify(third,trim,2)+';\n';
+  JSON.stringify(out,trim,2)+';\nexport const other = '+JSON.stringify(third,trim,2)+';\n'+
+  'export const rejected = '+JSON.stringify(upFirst.entry,trim,2)+';\n';
 if(args.includes('--write')){
   if(args.includes('--fine'))throw Error('Use the ordinary angular increment for the record');
   writeFileSync(file,content);
