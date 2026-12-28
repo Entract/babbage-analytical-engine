@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which engine are we building? · The Analytical Engine</title>
+<meta name="description" content="Follow the changes in Charles Babbage’s designs. Try two orders of multiplication and see what the drawings tell us about division.">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/designs">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share.jpg">
+<meta name="theme-color" content="#e9e9e2">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/papers.css">
+<script type="module" src="js/designs.js"></script>
+</head>
+<body class="folio">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast"><a href="./">The Analytical Engine</a>
+<nav aria-label="Pages"><a href="drawings.html">Drawings</a><a href="multiply.html">Machines</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="archive.html" >Archive</a></nav></header>
+<main id="content" class="notebook">
+  <div class="front">
+    <div><p class="rubric">From the drawing office &nbsp; / &nbsp; 1836–1869</p>
+      <h1>Which engine are we building?</h1>
+      <p>One December day Babbage wanted his machine to multiply from one end of a number. Two days later he began at the other end.</p>
+    </div>
+    <a class="engraving" href="drawings.html#plate-08"><img src="pictures/small/plate-08.webp" width="900" alt="Babbage’s plan of the long pinions and adding wheels"><span>Plate VIII &nbsp; · &nbsp; Handing a number on</span></a>
+  </div>
+  <div class="trails"><a href="#joint">The joint</a><a href="#orders">Two days in December</a><a href="#correction">A correction</a><a href="#later">The later designs</a><a href="#choice">Our choice</a></div>
+
+  <div class="chapter" id="joint">
+    <div><p class="rubric">4 December 1836 to April 1837</p>
+      <h2>Which wheels go together?</h2>
+      <p>We had a carriage that could add and a train of wheels that could move a number. Joining them meant choosing a long toothed wheel that would work with both.</p>
+      <p><b>Documented.</b> Our readings of <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000175">A/041</a> and <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000180">A/046</a> give 32 teeth on the long pinions. The arrangement in the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000182">April drawing</a> gives 28. The hole patterns differ too. A change of tooth count alone tells us too little to specify a new gear ratio. We need its mate and the distance between the centres.</p>
+      <p><b>Reconstructed.</b> For the <a href="multiply.html#473x23">working mill</a> we used the early 32-tooth pattern. One long pinion, marked S, serves both trains. We placed the smaller shafts to make that connection. The <a href="wheels.html">separate number wheels</a> preserve the other arrangement.</p>
+    </div>
+    <figure><a href="drawings.html#plate-11"><img src="pictures/small/plate-11.webp" loading="lazy" alt="Carriage with the central pinion between the wheels"></a><figcaption>Plate XI. Look at the space between the large wheels. Moving the shafts apart breaks the transmission. You can try it on the mill.</figcaption></figure>
+  </div>
+
+  <section id="orders" class="trial">
+    <p class="rubric">4 and 6 December 1837 &nbsp; / &nbsp; F/074</p>
+    <h2>Which end of 23 goes first?</h2>
+    <p><b>Documented.</b> On <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000606">the first sheet</a> the highest digit comes first. On <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000607">the second</a>, Babbage strikes out “down” and writes “up”. The lowest digit comes first. He directs us to page 154 of Sketch Book III.</p>
+    <p><b>Experimental.</b> Follow 473 × 23 in both directions. Here we use ordinary addition so you can see the order change. This illustration runs in arithmetic. The <a href="multiply.html#473x23">wheel simulation</a> runs the first order by contact.</p>
+    <div id="comparison">
+      <div class="routes">
+        <div><h3>4 December</h3><span class="figure-note">Tens first · step down</span><output id="high">0</output><p id="high-note">Two lots of 4,730, then three of 473.</p></div>
+        <div><h3>6 December</h3><span class="figure-note">Units first · step up</span><output id="low">0</output><p id="low-note">Three lots of 473, then two of 4,730.</p></div>
+      </div>
+      <div id="controls" hidden><button class="plate" id="advance">Add once</button><button id="restart">Start again</button><span id="step" role="status">Ready to multiply</span></div>
+      <noscript>Both orders give 10,879. Enable JavaScript to step through the five additions.</noscript>
+    </div>
+    <p>Both manuscripts describe a table of multiples and allow carries to accumulate. With 946 and 1,419 already on wheels, the machine could select two lots of 473 or three at once. Five separate additions would tell us very little about the timing of those selections. Our <a href="work.html#table">table trial</a> still uses software to choose a multiple and deals with carries immediately.</p>
+  </section>
+
+  <div class="chapter" id="correction">
+    <div><p class="rubric">3 March 1838 &nbsp; / &nbsp; Sketch Book III, p. 179</p>
+      <h2>When does four become three?</h2>
+      <p>Suppose we want to divide by 12. The fourth table axis holds 48. A second wheel has to remember the four. The problem is what to do when we try that 48 and discover it’s too much.</p>
+      <p><b>Documented.</b> On the right-hand page headed “Registering Quotient” in <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110001324">Sketch Book III</a>, Babbage says to take one off the central wheel and every wheel in gear with it during the turn in which the dividend runs up. He describes zeroing the receiving wheel on the following turn.</p>
+      <p><b>Reconstructed.</b> We read those as two distinct events. Our first question for the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000185">June drawing</a> is which wheel can still transmit the correction at that instant.</p>
+    </div>
+    <aside><h3>A test for the mechanism</h3>
+      <p class="sum">50 − 48 = 2</p><p>Four lots fit. Record 4, remainder 2.</p>
+      <p class="sum">47 − 48 = −1</p><p>One lot too many. Take one off the count and give back 12. Record 3, remainder 11.</p>
+      <p class="figure-note">Proposed test. Our <a href="work.html#division">division trial</a> still subtracts repeatedly and counts in software. It cannot yet demonstrate those two movements.</p>
+    </aside>
+  </div>
+  <section id="later" class="sequence">
+    <p class="rubric">1838–1869 &nbsp; / &nbsp; Further changes</p>
+    <h2>A drawing has a date</h2>
+    <div><h3>1838–39</h3><p>A control diagram for multiplication replaces an earlier one, then gives way to another version. <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000637">F/094</a> records both dates. Following its references takes us to the vertical rods and the arrangements of cards.</p></div>
+    <div><h3>1840–41</h3><p><a href="drawings.html#plan-25">Plan 25</a> is the setting for our opening scene. It places the store and mill together on 6 August 1840. We stand the earlier carriage on that plan to show where it belongs. The <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000228">vertical chain of 1841</a> is another proposal for carrying.</p></div>
+    <div><h3>1859–66</h3><p><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000440">P/168</a> shows cams and platforms on the table axis. <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000466">P/194</a> shows selectors. We can study how they operate while continuing to look for evidence of the earlier arrangement.</p></div>
+    <div><h3>1869</h3><p>Two cardboard drawings propose different ways to set zero. <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000411">18 May</a> has whole zero and one plate per cage. <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000412">22 June</a> has half zero and three plates. We read 100 teeth in one and 80 in the other. The 1837 mill cannot settle that choice.</p></div>
+  </section>
+  <section class="colophon" id="choice"><h2>Our choice so far</h2>
+    <p>We’re pursuing the early mill first because we can already test its joint. We have yet to choose a whole engine. For each proposal we want to keep the drawing, our interpretation, the test that could disprove it and any alternative that still fits. We’ll compare the same calculation, the clearances and the timing before deciding which to take further.</p>
+    <p>We use <b>Documented</b> for what we can point to on a source, <b>Reconstructed</b> for our reading of what connects the parts, and <b>Experimental</b> for a trial of our own. A correct answer can leave more than one possibility open.</p>
+    <p>For more on the different plans, see <a href="https://doi.org/10.1109/MAHC.1982.10028">Allan Bromley’s study of the engine of 1838</a>, <a href="https://computerhistory.org/blog/the-analytical-engine-28-plans-and-counting/">Tim Robinson’s account</a> and <a href="https://github.com/Entract/babbage-analytical-engine/blob/main/reports/analytical-engine-sources.md">our evidence register</a>. The plates here are from the public-domain volume of 1889. The <a href="archive.html">catalogue</a> links to the original manuscripts at the museum.</p>
+    <div class="trails"><a href="multiply.html#473x23">Try the mill</a><a href="work.html">Read the log</a><a href="https://guyentract.com/babbage/making#weight">Weighing the Difference Engine</a></div>
+  </section>
+</main>
+</body>
+</html>

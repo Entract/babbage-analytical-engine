@@ -13,15 +13,16 @@
 <meta property="og:url" content="https://guyentract.com/analytical-engine/work">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2b343f">
+<meta name="theme-color" content="#e9e9e2">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/pages.css">
 <link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="alternate" type="application/atom+xml" title="The Analytical Engine: the work" href="feed.xml">
+<link rel="stylesheet" href="css/reading.css">
 </head>
 <body class="read">
 <a class="skip" href="#log">Skip to the log</a>
-<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="multiply.html"><span>The </span>machines</a><a href="work.html" aria-current="page"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="multiply.html"><span>The </span>machines</a><a href="work.html" aria-current="page"><span>The </span>work</a><a href="notes.html">Notes</a><a href="archive.html">Archive</a></nav></header>
 <main class="page">
   <h1>Where the engine stands</h1>
   <div class="progress">
@@ -33,21 +34,31 @@
     </div>
     <figure><a href="multiply.html#473x23"><img src="pictures/share-multiply.png" width="1200" height="630" alt="Try 473 times 23 on the working mill"></a>
       <figcaption>Two turns give 4 730 each. The long pinion changes height and three more give 473 each. <a href="#product">Read the wheels after each turn</a></figcaption>
-      <div class="go"><a href="#log">Read the log</a><a href="notes.html#papers">Missing drawings</a><a href="notes.html#who">Who does what</a></div>
+      <div class="go"><a href="#log">Read the log</a><a href="designs.html">Compare designs</a><a href="archive.html">Search the archive</a><a href="notes.html#who">Who does what</a></div>
     </figure>
   </div>
 
-  <section id="next" data-next="Next we need a way to count the turns on wheels.">
+  <section id="next" data-next="Next we’ll trace the selector.">
     <h2>What comes next</h2>
     <ul class="next">
       <li><h3>Choose a multiple</h3><p>Drawing A/050 shows parts of the selector. We’re looking for the section that shows how one set of wheels engages the centre while the other eight stay clear.</p></li>
-      <li><h3>Keep the count</h3><p>In division a wire rises when we’ve taken away too much. A/051 shows wheels for recording the quotient. How does the wire make the count go back by one?</p></li>
+      <li><h3>Keep the count</h3><p>Page 179 of Sketch Book III tells us when the quotient changes. Trace the wires and compare A/051 to find how they change the count, then watch the reset on the next turn.</p></li>
       <li><h3>Give the orders</h3><p>We need to find the timing in Babbage’s notation, then build the controls that take over from our program. The store for numbers, the card reader and the printer still lie ahead.</p></li>
     </ul>
   </section>
 
   <section id="log" data-day="2026-12-28">
     <h2>28 December 2026</h2>
+
+    <article id="register" data-time="09:07" data-short="The Babbage catalogue now has a searchable index.">
+      <div><h3>Two days and a change of mind</h3>
+        <p>On 4 December 1837 Babbage began with the highest digit. On 6 December he started with the lowest. He crossed out “down” and wrote “up”. <a href="designs.html#orders">Try the two orders</a>.</p>
+        <p>Another entry gives the timing of the correction in division. <a href="designs.html#correction">We now have a test</a> for the connection we still need to build.</p>
+        <p>We indexed 1,467 records in <a href="archive.html">the Babbage papers</a>. We had counted eight gaps in our first survey. Two of those numbers group four photographed sheets we already had. <a href="notes.html#papers">Six references still need attention</a>.</p>
+        <p>On the other engine we asked <a href="https://guyentract.com/babbage/making#weight">how much the parts weigh</a>. Rebuilding the printing table changed the model’s total by only about a kilogram.</p>
+      </div>
+      <figure><a href="designs.html"><img src="pictures/small/plate-08.webp" width="900" loading="lazy" alt="The wheels that move a number from one place to the next"></a><figcaption>Plate VIII. The arrangement we use for the separate number wheels.</figcaption></figure>
+    </article>
 
     <article id="division" data-time="01:32" data-short="The first division works in a separate test.">
       <div><h3>One subtraction too many</h3>

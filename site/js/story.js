@@ -6,7 +6,7 @@ const $ = (q, e = document) => e.querySelector(q), $$ = (q, e = document) => [..
 /* ---- what the log says first, on the first and on the last screen */
 fetch('data/log.json' + MARK).then(r => r.json()).then(days => {
   const list = days.flatMap(d => d.entries.map(e => ({ ...e, day: d.day }))), day = iso => new Date(iso + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), link = (e, text) => Object.assign(document.createElement('a'), { href: `work.html#${e.id}`, textContent: text });
-  const first = list[0], next = days[0].next; $('#latest').append(`${day(first.day)}: ${first.short} `, next ? next + ' ' : '', Object.assign(document.createElement('a'), { href: 'work.html', textContent: 'Follow the work' }));
+  const first = list[0], next = days[0].next; $('#latest').append(`${day(first.day)} · ${first.short} `, next ? next + ' ' : '', Object.assign(document.createElement('a'), { href: 'work.html', textContent: 'Follow the work' }));
   for (const e of list.slice(0, 3)) { const p = document.createElement('p'); p.append(link(e, e.title), document.createElement('br'), e.short); $('#log').append(p); }
 }).catch(() => {});
 
@@ -83,6 +83,6 @@ function frame(dt) {
 }
 
 try {
-  S = await stage($('#floor')); window.stage = S; await S.ready; Object.assign(S.P, now = pose(place())); S.frame = frame; S.touch(); requestAnimationFrame(() => requestAnimationFrame(() => $('#floor').classList.add('up')));
+  S = await stage($('#floor'), {paper:true}); window.stage = S; await S.ready; Object.assign(S.P, now = pose(place())); S.frame = frame; S.touch(); requestAnimationFrame(() => requestAnimationFrame(() => $('#floor').classList.add('up')));
   await S.stands; if (S.calm || place() > .5) { S.place(START * 60); figures(); day = 1; S.day(1); } else { S.place(0); figures(); T = { t: 0, end: START }; }
 } catch (e) { console.error(e); $('#floor').classList.add('still'); $('#addone').hidden = true; say('Its wheels show twenty-nine nines. This browser can’t draw the machine, but the next page works without 3D.'); }

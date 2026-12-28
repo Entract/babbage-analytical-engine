@@ -64,7 +64,7 @@ const DARK_V = HEAD + MOVE + `uniform mat4 projectionMatrix, viewMatrix; uniform
 const DARK_F = HEAD + `uniform float uCut; in float vY; out vec4 o; void main() { if (vY > uCut) discard; o = vec4(1.); }`;
 
 const FLOOR_V = HEAD + `uniform mat4 projectionMatrix, viewMatrix; in vec3 position; out vec3 vW; void main() { vW = position; gl_Position = projectionMatrix * viewMatrix * vec4(position, 1.); }`;
-const FLOOR_F = HEAD + LIGHT + `uniform vec3 cameraPosition, uBack; uniform vec2 uSize; uniform sampler2D uWhite, uRed, uInk, uNoise; uniform vec4 uPlan, uSheet, uSpot[8]; uniform float uFocus, uPlanOn, uSheetOn, uGlow; uniform vec4 uVeil; uniform sampler2D uInk2; uniform vec4 uSheet2, uAt2; uniform vec3 uFoot2; uniform float uReach2, uOn2; in vec3 vW; out vec4 o;
+const FLOOR_F = HEAD + LIGHT + `uniform bool uPaper; uniform vec3 cameraPosition, uBack; uniform vec2 uSize; uniform sampler2D uWhite, uRed, uInk, uNoise; uniform vec4 uPlan, uSheet, uSpot[8]; uniform float uFocus, uPlanOn, uSheetOn, uGlow; uniform vec4 uVeil; uniform sampler2D uInk2; uniform vec4 uSheet2, uAt2; uniform vec3 uFoot2; uniform float uReach2, uOn2; in vec3 vW; out vec4 o;
 float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float line(sampler2D t, vec2 u, float reach, float px, float thin) { float w = max(px, .0004), none = clamp(.5 - (reach * .97 + thin) / w, 0., 1.); return clamp((.5 + ((texture(t, u, -1.).r - .5) * 2. * reach - thin) / w - none) / (1. - none), 0., 1.); }
 bool inside(vec2 u) { return u.x > 0. && u.y > 0. && u.x < 1. && u.y < 1.; }
@@ -82,7 +82,16 @@ void main() {
   /* light: the sky from everywhere, the sun through the windows */
   float r = length(f), r2 = length(f - uFoot2.xy), foot = 1. - .55 * exp(-r * r / .022) - .25 * exp(-r * r / .12) - uFoot2.z * (.50 * exp(-r2 * r2 / .0085) + .22 * exp(-r2 * r2 / .05)), sun = uDay * pane(vW) * shade(vW, .0010) * uSun.y; vec3 l = SKY * .98 * mix(1., foot, .8) * (1. - .35 * smoothstep(1.4, 4.2, far)) + WARM * .56 * sun; l *= 1. + uGlow; col *= l;
   vec3 R = reflect(-V, normalize(vec3((grain - .5) * .10, 1., (cloud - .5) * .08))); vec2 k = gloss(.52 - .10 * cloud, clamp(V.y, .03, 1.)); col += room(R, .55) * (.035 * k.x + k.y) * (1. - .8 * a) * mix(1., foot, .7);
-  col = mix(col, uBack, smoothstep(2.6, 9., far)); vec2 s = gl_FragCoord.xy / uSize; float veil = uVeil.z * (uVeil.w < .5 ? 1. - smoothstep(uVeil.x, uVeil.y, s.x) : 1. - smoothstep(uVeil.x, uVeil.y, s.y)); col = mix(col, uBack, veil); o = vec4(film(col), 1.);
+  col = mix(col, uBack, smoothstep(2.6, 9., far)); vec2 s = gl_FragCoord.xy / uSize; float veil = uVeil.z * (uVeil.w < .5 ? 1. - smoothstep(uVeil.x, uVeil.y, s.x) : 1. - smoothstep(uVeil.x, uVeil.y, s.y)); col = mix(col, uBack, veil);
+  if (uPaper) {
+    // The ink is projected from the same distance fields as the workshop chalk.
+    vec3 sheet = vec3(.91,.91,.877);
+    vec3 stock = sheet * (.961 + .034 * grain + .016 * fine + .015 * cloud);
+    vec3 ink = mix(vec3(.095,.12,.17),vec3(.55,.18,.095),mark.y / max(mark.x + mark.y,.001));
+    vec3 printColour = mix(stock,ink,clamp(a * 1.33,0.,1.));
+    float light = mix(.94,1.01,clamp(sun * 2.,0.,1.)) * mix(1.,foot,.65);
+    o = vec4(mix(printColour * light,sheet,veil),1.);
+  } else o = vec4(film(col), 1.);
 }`;
 
 function noise(n = 256) {                                    // soft spots of many sizes that go on without a seam
@@ -98,7 +107,7 @@ const smooth = s => s * s * (3 - 2 * s), mix = (a, b, s) => a + (b - a) * s;
 
 const MARK = new URL(import.meta.url).search;      // on the website every address ends in a mark of the version (?v=...), and what a script loads gets the same one
 /* main: the machine this page is about. Others can be brought later. at: where a machine stands, if not at its own place (KIND) */
-export async function stage(box, { data = 'data/', back = [.058, .072, .090], main = 'tower', at = {} } = {}) {
+export async function stage(box, { data = 'data/', back = [.058, .072, .090], main = 'tower', paper = false, at = {} } = {}) {
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = Math.min(screen.width, screen.height) < 700;
   const r = new T.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); r.setPixelRatio(Math.min(window.devicePixelRatio || 1, small ? 2 : 1.75)); r.autoClear = true; r.domElement.className = 'floor'; r.domElement.setAttribute('aria-hidden', 'true'); box.prepend(r.domElement);
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(20, 1, .1, 60), empty = new T.DataTexture(new Uint8Array([0]), 1, 1, T.RedFormat); empty.unpackAlignment = 1; empty.needsUpdate = true;
@@ -106,7 +115,7 @@ export async function stage(box, { data = 'data/', back = [.058, .072, .090], ma
   const nowhere = () => new T.Matrix4().set(0, 0, 0, 9, 0, 0, 0, 9, 0, 0, 0, 9, 0, 0, 0, 1), two = f => ({ value: [f(), f()] });
   const U = { uSun: { value: SUN }, uLit: two(nowhere), uDepth: { value: empty }, uDepth2: { value: empty }, uSpan: two(() => new T.Vector2(1, 1)), uSoft: two(() => new T.Vector2(.01, .01)), uDeep: two(() => 1), uDay: { value: calm ? 1 : 0 }, uTaps: { value: small ? 14 : 24 }, uNoise: { value: noise() } };
   const own = (v, f, uniforms, side = T.FrontSide) => new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: v, fragmentShader: f, uniforms, side });
-  const F = { ...U, uBack: { value: new T.Vector3(...back) }, uSize: { value: new T.Vector2(1, 1) }, uWhite: { value: empty }, uRed: { value: empty }, uInk: { value: empty }, uPlan: { value: new T.Vector4(PLAN.x, PLAN.z, PLAN.w, PLAN.h) }, uSheet: { value: new T.Vector4(SHEET.x, SHEET.z, SHEET.w, SHEET.h) }, uSpot: { value: Array.from({ length: 8 }, () => new T.Vector4()) }, uFocus: { value: 0 }, uPlanOn: { value: 1 }, uSheetOn: { value: 0 }, uGlow: { value: 0 }, uVeil: { value: new T.Vector4(0, 1, 0, 0) }, uInk2: { value: empty }, uSheet2: { value: new T.Vector4(0, 0, 1, 1) }, uAt2: { value: new T.Vector4(0, 0, 1, 0) }, uFoot2: { value: new T.Vector3() }, uReach2: { value: 1 }, uOn2: { value: 0 } };
+  const F = { ...U, uPaper: { value: paper }, uBack: { value: new T.Vector3(...back) }, uSize: { value: new T.Vector2(1, 1) }, uWhite: { value: empty }, uRed: { value: empty }, uInk: { value: empty }, uPlan: { value: new T.Vector4(PLAN.x, PLAN.z, PLAN.w, PLAN.h) }, uSheet: { value: new T.Vector4(SHEET.x, SHEET.z, SHEET.w, SHEET.h) }, uSpot: { value: Array.from({ length: 8 }, () => new T.Vector4()) }, uFocus: { value: 0 }, uPlanOn: { value: 1 }, uSheetOn: { value: 0 }, uGlow: { value: 0 }, uVeil: { value: new T.Vector4(0, 1, 0, 0) }, uInk2: { value: empty }, uSheet2: { value: new T.Vector4(0, 0, 1, 1) }, uAt2: { value: new T.Vector4(0, 0, 1, 0) }, uFoot2: { value: new T.Vector3() }, uReach2: { value: 1 }, uOn2: { value: 0 } };
   { const g = new T.BufferGeometry(), q = 40; g.setAttribute('position', new T.BufferAttribute(new Float32Array([-q, FLOOR, -q, -q, FLOOR, q, q, FLOOR, q, q, FLOOR, -q]), 3)); g.setIndex([0, 1, 2, 0, 2, 3]); const m = new T.Mesh(g, own(FLOOR_V, FLOOR_F, F)); m.frustumCulled = false; m.renderOrder = 5; scene.add(m); }
 
   let W = 0, H = 0, need = 2, M = null, row = 0, onframe = null, last = 0; const here = {}, P = { x: 0, y: 0, z: 0, d: 6, az: 0, po: 0, fov: 20, sx: 0, sy: 0, plan: 1, sheet: 0, cut: 9, focus: 0, veil: 0 };

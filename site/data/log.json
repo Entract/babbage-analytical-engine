@@ -1,8 +1,13 @@
 [
  {
   "day": "2026-12-28",
-  "next": "Next we need a way to count the turns on wheels.",
+  "next": "Next we’ll trace the selector.",
   "entries": [
+   {
+    "id": "register",
+    "title": "Two days and a change of mind",
+    "short": "The Babbage catalogue now has a searchable index."
+   },
    {
     "id": "division",
     "title": "One subtraction too many",
