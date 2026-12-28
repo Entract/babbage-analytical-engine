@@ -1,6 +1,14 @@
 # Four numbers and a shift of one place
 
-## Dividing on the mill
+## Two numbers the selector cannot tell apart
+
+In four places, 515 and 516 both start with 05. The fourth multiple of 129 does too. In the [new trial](../machines/selector/README.md) the first four lifters respond and each interrupts its lower neighbour. The fourth train gives off 516. In one case the last wire rises, the count falls to three and restoring one divisor leaves 128. In the other the wheels stop at zero and the count stays four.
+
+[The drawings and notes](../readings/codex/selector/reading.md) constrain what changes and in which turn. [The test record](../readings/codex/selector/results.json) separates 4,995,000 choices in logic from 47 single-place and 16 complete divisions with wheel contact. For 10,879 divided by 23 the new trial selected no axis, then four, seven and three, with no excess subtraction. The earlier trial below used eighteen attempts. This comparison excludes preparation. It gives no rate in seconds.
+
+Selection and registering are discrete. The program reads two wheel positions, moves the model wires in steps and supplies the connection to one train. The wheels still have to form, transfer and subtract the multiple. The physical selector needs a stroke that clears eight pinions and puts just one in gear. A correct digit is insufficient evidence. One broken connection gives three on the quotient and leaves the fourth table counter at three instead of four.
+
+## The earlier repeated-subtraction trial
 
 The same wheels which gave 10,879 for 473 times 23 now divide 10,879 by 23 and give 473 with nothing left over. The mill tries one place at a time until a wire rises above the last wheel. It then puts the divisor back once. To do that it must first set the result on a different row of marks. We used spare wheels to hold the number during this pause and left the count and the orders to the program.
 

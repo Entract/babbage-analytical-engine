@@ -12,12 +12,17 @@ We selected the primary reference, title, catalogue date, identifier and recorde
 | Image on the parent | 4 | Look up F/067 and F/071. |
 | Unused reference or no sheet | 8 | Retain the gap in the numbering. |
 | Volume whose receipt is uncertain | 1 | Enquire about Sketch Book XI. |
-| Other record with no direct photograph | 58 | Look for a related reference or ask the museum about a scan. |
+| No direct image, followed to another record | 4 | See the references below. |
+| No identified picture in this search | 54 | Follow related entries or ask about a scan. |
 
-Among the last 58, 28 belong to K, nine to H, six to U, three to W, two each to A, T and V, and one each to B, D, J, L, X and Y. Six enquiries in the initial five series include the two rights checks. No record here implies that a sheet is lost. For the reasons to prioritise particular sheets, see [the evidence register](../../../reports/analytical-engine-sources.md).
+The initial survey left 58 records without direct photographs to investigate. A/028 is on the second view of A/027. W/002/1 and W/002/2 point back to W/002. W/003 directs the reader to R/003 and R/004. The index keeps their original records and adds `follow` links to distinguish these four cases from a missing view. Among the remaining 54, four directly concern Charles’s Analytical Engine, one concerns Henry’s work, two concern machine tools, 34 concern the first Difference Engine and 13 the second. A gap here is no proof that a sheet is lost. For priorities see [the evidence register](../../../reports/analytical-engine-sources.md).
+
+There are 7,467 image references. For the 7,465 with the expected licence the site lists how far our study copies extend. Of 1,270 records, 447 have a larger image for each view, four have some and 819 remain at preview size throughout. The 927 larger views and 6,538 other previews are counts of available material. They do not measure how much we have understood. `study.json` contains only the one-based view numbers with larger copies. We omit the images and their addresses. A/042 and A/053 are the two additional enquiries about access.
+
+Of 664 records on which two precise day fields could be compared, twelve differ. We keep the original catalogue date and the differing `dateValue`, then compare them with the day on the paper where we can. An addition to an older sheet can have a date of its own. See [the dated notes](guide.json) and [the six investigations](decisions.md).
 
 ## Repeat
 
-Use Python 3.11 or later. Run `python -B index.py PATH_TO_INDEX` to validate the distributed JSON. To re-create it at a new path append `--export PATH_TO_DOCUMENTS` using the museum's complete document export named in the script. It checks the source hash, reads 77,409 records, compares identifiers and counts, and writes a metadata-only file. There are no network calls. The page reads the distributed file offline from the local site server.
+Use Python 3.11 or later. Run `python -B index.py PATH_TO_INDEX` to validate the distributed JSON. To re-create it at a new path append `--export PATH_TO_DOCUMENTS` using the museum's complete document export named in the script. It checks the source hash, reads 77,409 records, compares identifiers and counts, and writes a metadata-only file. The optional document export is needed only for a fresh extraction. From the top of the public copy use `python -B readings/codex/public-archive/repeat.py papers` to validate the distributed index, labels, dated trails and generated guide together. There are no network calls. The page reads the distributed file offline from the local site server.
 
 Titles and dates CC0. Other catalogue text © The Board of Trustees of the Science Museum, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Science Museum Group Collection](https://collection.sciencemuseumgroup.org.uk/). Images have individual terms.

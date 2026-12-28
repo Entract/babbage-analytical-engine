@@ -1,0 +1,953 @@
+{
+  "recorded": {
+    "left": {
+      "trials": [
+        "+0",
+        "+6",
+        "+5",
+        "+6",
+        "-1",
+        "+7",
+        "+3",
+        "+2",
+        "-1",
+        "+0",
+        "+1",
+        "-1",
+        "+6",
+        "-2",
+        "+1",
+        "+2",
+        "+2",
+        "+2",
+        "-1",
+        "+8",
+        "+6",
+        "-2",
+        "+2"
+      ],
+      "quotient": "6559731900958122198582",
+      "residual": -175
+    },
+    "centre": {
+      "trials": [
+        "+0",
+        "+6",
+        "+5",
+        "+6",
+        "-0",
+        "-2",
+        "-6",
+        "-8",
+        "-1",
+        "+0",
+        "+1",
+        "-0",
+        "-4",
+        "-2",
+        "+1",
+        "+2",
+        "+2",
+        "+2",
+        "-0",
+        "-1",
+        "-4",
+        "-2",
+        "+2"
+      ],
+      "quotient": "6559731900958122198582",
+      "residual": -175
+    },
+    "right": {
+      "trials": [
+        "+0",
+        "+6",
+        "+5",
+        "+6",
+        "-0",
+        "-2",
+        "-6",
+        "-8",
+        "-1",
+        "+0",
+        "+1",
+        "-0",
+        "-4",
+        "-2",
+        "+1",
+        "+2",
+        "+2",
+        "+2",
+        "-0",
+        "-1",
+        "-4",
+        "-1",
+        "-8"
+      ],
+      "quotient": "6559731900958122198582",
+      "residual": -175
+    },
+    "December": {
+      "trials": [
+        "+0",
+        "+6",
+        "+5",
+        "+6",
+        "-0",
+        "-2",
+        "-6",
+        "-8",
+        "-1",
+        "+0",
+        "+1",
+        "-0",
+        "-4",
+        "-2",
+        "+1",
+        "+2",
+        "+2",
+        "+2",
+        "-0",
+        "-1",
+        "-4",
+        "-2",
+        "+2"
+      ],
+      "quotient": "6559731900958122198582",
+      "residual": -175
+    }
+  },
+  "pairDifferencesAtWrittenStates": [
+    {
+      "row": 22,
+      "display": "92204",
+      "pair": "08",
+      "predicted": 7
+    }
+  ],
+  "withContact": {
+    "100-x": {
+      "agrees": [],
+      "changedTrialsAgainstDecember": [
+        6,
+        7,
+        8
+      ],
+      "rows": [
+        {
+          "display": "02834",
+          "partial": 2834,
+          "pair": 2,
+          "first": [],
+          "digit": "+0",
+          "residual": 2834,
+          "quotient": "0"
+        },
+        {
+          "display": "28344",
+          "partial": 28344,
+          "pair": 28,
+          "first": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "digit": "+6",
+          "residual": 2418,
+          "quotient": "6"
+        },
+        {
+          "display": "24186",
+          "partial": 24186,
+          "pair": 24,
+          "first": [
+            3,
+            4,
+            5
+          ],
+          "digit": "+5",
+          "residual": 2581,
+          "quotient": "65"
+        },
+        {
+          "display": "25810",
+          "partial": 25810,
+          "pair": 25,
+          "first": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "digit": "+6",
+          "residual": -116,
+          "quotient": "656"
+        },
+        {
+          "display": "98841",
+          "partial": -1159,
+          "pair": 2,
+          "first": [],
+          "digit": "-0",
+          "residual": -1159,
+          "quotient": "6560"
+        },
+        {
+          "display": "88415",
+          "partial": -11585,
+          "pair": 12,
+          "first": [
+            1,
+            2,
+            3
+          ],
+          "digit": "-3",
+          "residual": 1378,
+          "quotient": "65597"
+        },
+        {
+          "display": "13784",
+          "partial": 13784,
+          "pair": 13,
+          "first": [
+            1,
+            2,
+            3
+          ],
+          "digit": "+3",
+          "residual": 821,
+          "quotient": "655973"
+        },
+        {
+          "display": "08214",
+          "partial": 8214,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -428,
+          "quotient": "6559732"
+        },
+        {
+          "display": "95720",
+          "partial": -4280,
+          "pair": 5,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": 41,
+          "quotient": "65597319"
+        },
+        {
+          "display": "00414",
+          "partial": 414,
+          "pair": 0,
+          "first": [],
+          "digit": "+0",
+          "residual": 414,
+          "quotient": "655973190"
+        },
+        {
+          "display": "04140",
+          "partial": 4140,
+          "pair": 4,
+          "first": [
+            1
+          ],
+          "digit": "+1",
+          "residual": -181,
+          "quotient": "6559731901"
+        },
+        {
+          "display": "98190",
+          "partial": -1810,
+          "pair": 2,
+          "first": [],
+          "digit": "-0",
+          "residual": -1810,
+          "quotient": "65597319010"
+        },
+        {
+          "display": "81904",
+          "partial": -18096,
+          "pair": 19,
+          "first": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "digit": "-4",
+          "residual": -812,
+          "quotient": "655973190096"
+        },
+        {
+          "display": "91886",
+          "partial": -8114,
+          "pair": 9,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "-2",
+          "residual": 528,
+          "quotient": "6559731900958"
+        },
+        {
+          "display": "05280",
+          "partial": 5280,
+          "pair": 5,
+          "first": [
+            1
+          ],
+          "digit": "+1",
+          "residual": 959,
+          "quotient": "65597319009581"
+        },
+        {
+          "display": "09592",
+          "partial": 9592,
+          "pair": 9,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": 950,
+          "quotient": "655973190095812"
+        },
+        {
+          "display": "09500",
+          "partial": 9500,
+          "pair": 9,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": 858,
+          "quotient": "6559731900958122"
+        },
+        {
+          "display": "08580",
+          "partial": 8580,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -62,
+          "quotient": "65597319009581222"
+        },
+        {
+          "display": "99387",
+          "partial": -613,
+          "pair": 1,
+          "first": [],
+          "digit": "-0",
+          "residual": -613,
+          "quotient": "655973190095812220"
+        },
+        {
+          "display": "93872",
+          "partial": -6128,
+          "pair": 7,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": -1807,
+          "quotient": "6559731900958122199"
+        },
+        {
+          "display": "81936",
+          "partial": -18064,
+          "pair": 19,
+          "first": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "digit": "-4",
+          "residual": -780,
+          "quotient": "65597319009581221986"
+        },
+        {
+          "display": "92204",
+          "partial": -7796,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "-2",
+          "residual": 846,
+          "quotient": "655973190095812219858"
+        },
+        {
+          "display": "08467",
+          "partial": 8467,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -175,
+          "quotient": "6559731900958122198582"
+        }
+      ]
+    },
+    "99-x": {
+      "agrees": [
+        "right"
+      ],
+      "changedTrialsAgainstDecember": [
+        22,
+        23
+      ],
+      "rows": [
+        {
+          "display": "02834",
+          "partial": 2834,
+          "pair": 2,
+          "first": [],
+          "digit": "+0",
+          "residual": 2834,
+          "quotient": "0"
+        },
+        {
+          "display": "28344",
+          "partial": 28344,
+          "pair": 28,
+          "first": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "digit": "+6",
+          "residual": 2418,
+          "quotient": "6"
+        },
+        {
+          "display": "24186",
+          "partial": 24186,
+          "pair": 24,
+          "first": [
+            3,
+            4,
+            5
+          ],
+          "digit": "+5",
+          "residual": 2581,
+          "quotient": "65"
+        },
+        {
+          "display": "25810",
+          "partial": 25810,
+          "pair": 25,
+          "first": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "digit": "+6",
+          "residual": -116,
+          "quotient": "656"
+        },
+        {
+          "display": "98841",
+          "partial": -1159,
+          "pair": 1,
+          "first": [],
+          "digit": "-0",
+          "residual": -1159,
+          "quotient": "6560"
+        },
+        {
+          "display": "88415",
+          "partial": -11585,
+          "pair": 11,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "-2",
+          "residual": -2943,
+          "quotient": "65598"
+        },
+        {
+          "display": "70574",
+          "partial": -29426,
+          "pair": 29,
+          "first": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "digit": "-6",
+          "residual": -3500,
+          "quotient": "655974"
+        },
+        {
+          "display": "65004",
+          "partial": -34996,
+          "pair": 34,
+          "first": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "digit": "-8",
+          "residual": -428,
+          "quotient": "6559732"
+        },
+        {
+          "display": "95720",
+          "partial": -4280,
+          "pair": 4,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": 41,
+          "quotient": "65597319"
+        },
+        {
+          "display": "00414",
+          "partial": 414,
+          "pair": 0,
+          "first": [],
+          "digit": "+0",
+          "residual": 414,
+          "quotient": "655973190"
+        },
+        {
+          "display": "04140",
+          "partial": 4140,
+          "pair": 4,
+          "first": [
+            1
+          ],
+          "digit": "+1",
+          "residual": -181,
+          "quotient": "6559731901"
+        },
+        {
+          "display": "98190",
+          "partial": -1810,
+          "pair": 1,
+          "first": [],
+          "digit": "-0",
+          "residual": -1810,
+          "quotient": "65597319010"
+        },
+        {
+          "display": "81904",
+          "partial": -18096,
+          "pair": 18,
+          "first": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "digit": "-4",
+          "residual": -812,
+          "quotient": "655973190096"
+        },
+        {
+          "display": "91886",
+          "partial": -8114,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "-2",
+          "residual": 528,
+          "quotient": "6559731900958"
+        },
+        {
+          "display": "05280",
+          "partial": 5280,
+          "pair": 5,
+          "first": [
+            1
+          ],
+          "digit": "+1",
+          "residual": 959,
+          "quotient": "65597319009581"
+        },
+        {
+          "display": "09592",
+          "partial": 9592,
+          "pair": 9,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": 950,
+          "quotient": "655973190095812"
+        },
+        {
+          "display": "09500",
+          "partial": 9500,
+          "pair": 9,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": 858,
+          "quotient": "6559731900958122"
+        },
+        {
+          "display": "08580",
+          "partial": 8580,
+          "pair": 8,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -62,
+          "quotient": "65597319009581222"
+        },
+        {
+          "display": "99387",
+          "partial": -613,
+          "pair": 0,
+          "first": [],
+          "digit": "-0",
+          "residual": -613,
+          "quotient": "655973190095812220"
+        },
+        {
+          "display": "93872",
+          "partial": -6128,
+          "pair": 6,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": -1807,
+          "quotient": "6559731900958122199"
+        },
+        {
+          "display": "81936",
+          "partial": -18064,
+          "pair": 18,
+          "first": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "digit": "-4",
+          "residual": -780,
+          "quotient": "65597319009581221986"
+        },
+        {
+          "display": "92204",
+          "partial": -7796,
+          "pair": 7,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": -3475,
+          "quotient": "655973190095812219859"
+        },
+        {
+          "display": "65257",
+          "partial": -34743,
+          "pair": 34,
+          "first": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "digit": "-8",
+          "residual": -175,
+          "quotient": "6559731900958122198582"
+        }
+      ]
+    }
+  },
+  "shortBranch": {
+    "rows": [
+      {
+        "row": 1,
+        "trial": "+0",
+        "partial": 2834,
+        "residual": 2834,
+        "display": "02834"
+      },
+      {
+        "row": 2,
+        "trial": "+6",
+        "partial": 28344,
+        "residual": 2418,
+        "display": "28344"
+      },
+      {
+        "row": 3,
+        "trial": "+5",
+        "partial": 24186,
+        "residual": 2581,
+        "display": "24186"
+      },
+      {
+        "row": 4,
+        "trial": "+6",
+        "partial": 25810,
+        "residual": -116,
+        "display": "25810"
+      },
+      {
+        "row": 5,
+        "trial": "-0",
+        "partial": -1159,
+        "residual": -1159,
+        "display": "98841"
+      },
+      {
+        "row": 6,
+        "trial": "-2",
+        "partial": -11585,
+        "residual": -2943,
+        "display": "88415"
+      },
+      {
+        "row": 7,
+        "trial": "-6",
+        "partial": -29426,
+        "residual": -3500,
+        "display": "70574"
+      },
+      {
+        "row": 8,
+        "trial": "-7",
+        "partial": -34996,
+        "residual": -4749,
+        "display": "65004"
+      },
+      {
+        "row": 9,
+        "trial": "-9",
+        "partial": -47490,
+        "residual": -8601,
+        "display": "52510"
+      }
+    ],
+    "quotient": "65597321",
+    "residual": -8601
+  },
+  "turns": {
+    "turns": [
+      {
+        "turn": 16,
+        "units": 15,
+        "start": 0,
+        "sets": 1,
+        "preparesPlace": 1,
+        "partial": "02834"
+      },
+      {
+        "turn": 17,
+        "units": 20,
+        "start": 15,
+        "uses": 1,
+        "digit": "+0",
+        "registerPlace": 1,
+        "sets": 2,
+        "preparesPlace": 2,
+        "partial": "28344"
+      },
+      {
+        "turn": 18,
+        "units": 20,
+        "start": 35,
+        "uses": 2,
+        "digit": "+6",
+        "registerPlace": 2,
+        "sets": 1,
+        "preparesPlace": 3,
+        "partial": "24186"
+      },
+      {
+        "turn": 19,
+        "units": 20,
+        "start": 55,
+        "uses": 1,
+        "digit": "+5",
+        "registerPlace": 3,
+        "sets": 2,
+        "preparesPlace": 4,
+        "partial": "25810"
+      },
+      {
+        "turn": 20,
+        "units": 20,
+        "start": 75,
+        "uses": 2,
+        "digit": "+6",
+        "registerPlace": 4,
+        "sets": 1,
+        "preparesPlace": 5,
+        "partial": "98841"
+      },
+      {
+        "turn": 21,
+        "units": 15,
+        "start": 95,
+        "transfer": true
+      },
+      {
+        "turn": 22,
+        "units": 15,
+        "start": 110,
+        "transfer": true
+      },
+      {
+        "turn": 23,
+        "units": 20,
+        "start": 125,
+        "uses": 1,
+        "digit": "-0",
+        "registerPlace": 5,
+        "sets": 2,
+        "preparesPlace": 6,
+        "partial": "88415"
+      },
+      {
+        "turn": 24,
+        "units": 20,
+        "start": 145,
+        "uses": 2,
+        "digit": "-3",
+        "registerPlace": 6,
+        "sets": 1,
+        "preparesPlace": 7,
+        "partial": "13784"
+      },
+      {
+        "turn": 25,
+        "units": 20,
+        "start": 165,
+        "uses": 1,
+        "digit": "+3",
+        "registerPlace": 7,
+        "sets": 2,
+        "preparesPlace": 8,
+        "partial": "08214"
+      },
+      {
+        "turn": 26,
+        "units": 20,
+        "start": 185,
+        "uses": 2,
+        "digit": "+2",
+        "registerPlace": 8,
+        "sets": 1,
+        "preparesPlace": 9,
+        "partial": "95720"
+      },
+      {
+        "turn": 27,
+        "units": 20,
+        "start": 205,
+        "uses": 1,
+        "digit": "-1",
+        "registerPlace": 9,
+        "sets": 2,
+        "preparesPlace": 10,
+        "partial": "00414"
+      },
+      {
+        "turn": 28,
+        "units": 20,
+        "start": 225,
+        "uses": 2,
+        "digit": "+0",
+        "registerPlace": 10,
+        "sets": 1,
+        "preparesPlace": 11,
+        "partial": "04140"
+      },
+      {
+        "turn": 29,
+        "units": 20,
+        "start": 245,
+        "uses": 1,
+        "digit": "+1",
+        "registerPlace": 11,
+        "sets": 2,
+        "preparesPlace": 12,
+        "partial": "98190"
+      },
+      {
+        "turn": 30,
+        "units": 20,
+        "start": 265,
+        "uses": 2,
+        "digit": "-0",
+        "registerPlace": 12,
+        "sets": 1,
+        "preparesPlace": 13,
+        "partial": "81904"
+      },
+      {
+        "turn": 31,
+        "units": 20,
+        "start": 285,
+        "uses": 1,
+        "digit": "-4",
+        "registerPlace": 13,
+        "sets": 2,
+        "preparesPlace": 14,
+        "partial": "91886"
+      },
+      {
+        "turn": 32,
+        "units": 20,
+        "start": 305,
+        "uses": 2,
+        "digit": "-2",
+        "registerPlace": 14,
+        "sets": 1,
+        "preparesPlace": 15,
+        "partial": "05280"
+      },
+      {
+        "turn": 33,
+        "units": 20,
+        "start": 325,
+        "uses": 1,
+        "digit": "+1",
+        "registerPlace": 15,
+        "sets": 2,
+        "preparesPlace": 16,
+        "partial": "09592"
+      }
+    ],
+    "registered": 15,
+    "elapsedUnits": 345,
+    "pending": [
+      16
+    ]
+  }
+}

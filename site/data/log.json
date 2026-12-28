@@ -1,8 +1,28 @@
 [
  {
   "day": "2026-12-28",
-  "next": "Next we’ll trace the selector.",
+  "next": "Next we’ll test what gives the orders.",
   "entries": [
+   {
+    "id": "wires",
+    "title": "One wire gets through",
+    "short": "Four plates rise. Only one wire gets through."
+   },
+   {
+    "id": "read75",
+    "title": "Two extra turns",
+    "short": "Two extra turns help us read a doubtful figure."
+   },
+   {
+    "id": "one-more",
+    "title": "When four becomes three",
+    "short": "Try a new subtraction on a table of multiples."
+   },
+   {
+    "id": "cams",
+    "title": "Three ways round a corner",
+    "short": "Three ways to turn the wires agree on the July answers."
+   },
    {
     "id": "register",
     "title": "Two days and a change of mind",

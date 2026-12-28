@@ -57,14 +57,27 @@
   <div class="chapter" id="correction">
     <div><p class="rubric">3 March 1838 &nbsp; / &nbsp; Sketch Book III, p. 179</p>
       <h2>When does four become three?</h2>
-      <p>Suppose we want to divide by 12. The fourth table axis holds 48. A second wheel has to remember the four. The problem is what to do when we try that 48 and discover it’s too much.</p>
+      <p>Suppose we want to divide by 129. The fourth table axis holds 516. A second wheel has to remember the four. The selector can see only the two leading figures. In four places both 0516 and 0515 begin with 05.</p>
       <p><b>Documented.</b> On the right-hand page headed “Registering Quotient” in <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110001324">Sketch Book III</a>, Babbage says to take one off the central wheel and every wheel in gear with it during the turn in which the dividend runs up. He describes zeroing the receiving wheel on the following turn.</p>
       <p><b>Reconstructed.</b> We read those as two distinct events. Our first question for the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000185">June drawing</a> is which wheel can still transmit the correction at that instant.</p>
     </div>
-    <aside><h3>A test for the mechanism</h3>
-      <p class="sum">50 − 48 = 2</p><p>Four lots fit. Record 4, remainder 2.</p>
-      <p class="sum">47 − 48 = −1</p><p>One lot too many. Take one off the count and give back 12. Record 3, remainder 11.</p>
-      <p class="figure-note">Proposed test. Our <a href="work.html#division">division trial</a> still subtracts repeatedly and counts in software. It cannot yet demonstrate those two movements.</p>
+    <aside><h3>Try the same choice twice</h3>
+      <p class="sum">516 − 516 = 0</p><p>Four lots fit. Record 4, remainder 0.</p>
+      <p class="sum">515 − 516 = −1</p><p>One lot too many. Take one off the count and give back 129. Record 3, remainder 128.</p>
+      <p class="figure-note"><a href="selector.html">Try both on the wheels</a> and miss the reversal on purpose. The restoring stroke uses contacts. The small counter is a proposed sequence of steps.</p>
+    </aside>
+  </div>
+  <div class="chapter" id="negative">
+    <div><p class="rubric">A second route &nbsp; / &nbsp; 1840</p>
+      <h2>Why keep a negative balance?</h2>
+      <p>Correcting an excessive subtraction costs a turn. In the first of <a href="turns.html">two handwritten divisions</a> there are two such turns. In July 1840 Babbage lets a negative balance go through to the next place. The machine can then add a multiple instead of subtracting it.</p>
+      <p><b>Documented.</b> The <a href="evidence.html#later">worked cases</a> show the choices and changes of sign. Later he describes two sets that take turns. In December he tries one set.</p>
+      <p><b>Experimental.</b> We tried three ways of making the cams position the wires. All three choose the right multiples in the 56 places used for the July answers. They leave different amounts of room for the rollers, wires and supports.</p>
+    </div>
+    <aside><h3>One answer, two remainders</h3>
+      <p class="sum">209 = 18 × 11 + 11</p><p>It balances, but there is another whole divisor left.</p>
+      <p class="sum">209 = 19 × 11 + 0</p><p>Change how the first two figures are read after a negative result and the last place comes right.</p>
+      <p><a href="divide.html?case=209#working">Compare the rules</a> or <a href="divide.html#cutaway">see the three mechanisms</a>.</p>
     </aside>
   </div>
   <section id="later" class="sequence">

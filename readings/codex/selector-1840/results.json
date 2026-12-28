@@ -1,0 +1,951 @@
+{
+  "lanes": {
+    "N": {
+      "angle_deg": [
+        5.350955,
+        5.387476
+      ],
+      "errors": {
+        "ten": [
+          0.053352,
+          0.0,
+          0.17065
+        ],
+        "unit": [
+          0.486925,
+          0.0
+        ]
+      },
+      "closest_high_stud": [
+        18.26635,
+        0
+      ],
+      "truth": [
+        {
+          "stops": [
+            -1,
+            -1
+          ],
+          "centres": {
+            "unitN": [
+              71.609817,
+              250.831154
+            ],
+            "tenN": [
+              71.593219,
+              251.641263
+            ]
+          },
+          "lift": {
+            "unitN": 0.0,
+            "tenN": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": true,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            -1,
+            0
+          ],
+          "centres": {
+            "unitN": [
+              89.911,
+              250.302
+            ],
+            "tenN": [
+              71.593219,
+              251.641263
+            ]
+          },
+          "lift": {
+            "unitN": 27.0,
+            "tenN": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            0,
+            -1
+          ],
+          "centres": {
+            "unitN": [
+              71.609817,
+              250.831154
+            ],
+            "tenN": [
+              89.879,
+              251.149
+            ]
+          },
+          "lift": {
+            "unitN": 0.0,
+            "tenN": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            0,
+            0
+          ],
+          "centres": {
+            "unitN": [
+              89.911,
+              250.302
+            ],
+            "tenN": [
+              89.879,
+              251.149
+            ]
+          },
+          "lift": {
+            "unitN": 27.0,
+            "tenN": 26.5,
+            "plate": 25.5,
+            "w": 12.0
+          },
+          "route": [
+            "lowN",
+            "unitN",
+            "tenN",
+            "plate",
+            "w"
+          ],
+          "overlap": true,
+          "without": {
+            "high": 12.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            1,
+            -1
+          ],
+          "centres": {
+            "unitN": [
+              71.609817,
+              250.831154
+            ],
+            "tenN": [
+              108.039188,
+              248.953622
+            ]
+          },
+          "lift": {
+            "unitN": 0.0,
+            "tenN": 27.0,
+            "plate": 26.0,
+            "w": 12.5
+          },
+          "route": [
+            "highN",
+            "tenN",
+            "plate",
+            "w"
+          ],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 12.5
+          }
+        },
+        {
+          "stops": [
+            1,
+            0
+          ],
+          "centres": {
+            "unitN": [
+              89.911,
+              250.302
+            ],
+            "tenN": [
+              108.039188,
+              248.953622
+            ]
+          },
+          "lift": {
+            "unitN": 27.0,
+            "tenN": 27.0,
+            "plate": 26.0,
+            "w": 12.5
+          },
+          "route": [
+            "highN",
+            "tenN",
+            "plate",
+            "w"
+          ],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 12.5
+          }
+        }
+      ],
+      "nine_places": {
+        "silent": {
+          "raised": [],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "through": {
+          "raised": [
+            4
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "direct": {
+          "raised": [
+            4
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "both": {
+          "raised": [
+            4,
+            9
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12.5
+          ]
+        },
+        "all": {
+          "raised": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lift": [
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5
+          ]
+        }
+      },
+      "by_number_raised": [
+        19683,
+        177147,
+        708588,
+        1653372,
+        2480058,
+        2480058,
+        1653372,
+        708588,
+        177147,
+        19683
+      ]
+    },
+    "C": {
+      "angle_deg": [
+        5.433719,
+        4.816472
+      ],
+      "errors": {
+        "ten": [
+          0.125257,
+          0.0,
+          0.307005
+        ],
+        "unit": [
+          2.207435,
+          0.0
+        ]
+      },
+      "closest_high_stud": [
+        19.462243,
+        0
+      ],
+      "truth": [
+        {
+          "stops": [
+            -1,
+            -1
+          ],
+          "centres": {
+            "unitC": [
+              72.724481,
+              273.98267
+            ],
+            "tenC": [
+              72.326711,
+              276.132639
+            ]
+          },
+          "lift": {
+            "unitC": 0.0,
+            "tenC": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": true,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            -1,
+            0
+          ],
+          "centres": {
+            "unitC": [
+              91.036,
+              273.391
+            ],
+            "tenC": [
+              72.326711,
+              276.132639
+            ]
+          },
+          "lift": {
+            "unitC": 27.0,
+            "tenC": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            0,
+            -1
+          ],
+          "centres": {
+            "unitC": [
+              72.724481,
+              273.98267
+            ],
+            "tenC": [
+              91.373,
+              273.819
+            ]
+          },
+          "lift": {
+            "unitC": 0.0,
+            "tenC": 0.0,
+            "plate": 0.0,
+            "w": 0.0
+          },
+          "route": [],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            0,
+            0
+          ],
+          "centres": {
+            "unitC": [
+              91.036,
+              273.391
+            ],
+            "tenC": [
+              91.373,
+              273.819
+            ]
+          },
+          "lift": {
+            "unitC": 27.0,
+            "tenC": 26.5,
+            "plate": 25.5,
+            "w": 12.0
+          },
+          "route": [
+            "lowC",
+            "unitC",
+            "tenC",
+            "plate",
+            "w"
+          ],
+          "overlap": true,
+          "without": {
+            "high": 12.0,
+            "low": 0.0
+          }
+        },
+        {
+          "stops": [
+            1,
+            -1
+          ],
+          "centres": {
+            "unitC": [
+              72.724481,
+              273.98267
+            ],
+            "tenC": [
+              110.114615,
+              269.712184
+            ]
+          },
+          "lift": {
+            "unitC": 0.0,
+            "tenC": 27.0,
+            "plate": 26.0,
+            "w": 12.5
+          },
+          "route": [
+            "highC",
+            "tenC",
+            "plate",
+            "w"
+          ],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 12.5
+          }
+        },
+        {
+          "stops": [
+            1,
+            0
+          ],
+          "centres": {
+            "unitC": [
+              91.036,
+              273.391
+            ],
+            "tenC": [
+              110.114615,
+              269.712184
+            ]
+          },
+          "lift": {
+            "unitC": 27.0,
+            "tenC": 27.0,
+            "plate": 26.0,
+            "w": 12.5
+          },
+          "route": [
+            "highC",
+            "tenC",
+            "plate",
+            "w"
+          ],
+          "overlap": false,
+          "without": {
+            "high": 0.0,
+            "low": 12.5
+          }
+        }
+      ],
+      "nine_places": {
+        "silent": {
+          "raised": [],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "through": {
+          "raised": [
+            4
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "direct": {
+          "raised": [
+            4
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "both": {
+          "raised": [
+            4,
+            9
+          ],
+          "lift": [
+            0.0,
+            0.0,
+            0.0,
+            12.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12.5
+          ]
+        },
+        "all": {
+          "raised": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lift": [
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5,
+            12.5
+          ]
+        }
+      },
+      "by_number_raised": [
+        19683,
+        177147,
+        708588,
+        1653372,
+        2480058,
+        2480058,
+        1653372,
+        708588,
+        177147,
+        19683
+      ]
+    }
+  },
+  "combined": {
+    "held_pairs": 32,
+    "rejected": [
+      [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ]
+    ],
+    "nearest_miss": 5.109458,
+    "smallest_side_gap": 1.719176,
+    "least_face_fraction": 0.723846,
+    "outputs": [
+      14,
+      14,
+      23
+    ]
+  },
+  "alternate_unit": {
+    "held_pairs": 32,
+    "rejected": [
+      [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        "tenN eye overlaps tenC eye sideways by 0.138"
+      ]
+    ],
+    "nearest_miss": 5.10973,
+    "smallest_side_gap": 1.719176,
+    "least_face_fraction": 0.708641,
+    "outputs": [
+      14,
+      14,
+      23
+    ]
+  },
+  "sweep": {
+    "unit": [
+      23.108728,
+      -0.030724,
+      0
+    ],
+    "ten": [
+      20.819299,
+      0.93064,
+      1
+    ]
+  },
+  "contact_controls": {
+    "N_opposite_unit": "highN overlaps unitN sideways by 11.715",
+    "N_overtravel": "lowN would hit unitN guide after 38.000",
+    "C_opposite_unit": "highC overlaps unitC sideways by 11.051",
+    "C_overtravel": "lowC would hit unitC guide after 38.000"
+  },
+  "guide_trials": {
+    "9.5": {
+      "held_pairs": 36,
+      "rejected": [],
+      "nearest_miss": 5.109458,
+      "smallest_side_gap": 1.862054,
+      "least_face_fraction": 0.723846,
+      "outputs": [
+        18,
+        18,
+        27
+      ]
+    },
+    "10": {
+      "held_pairs": 36,
+      "rejected": [],
+      "nearest_miss": 5.109458,
+      "smallest_side_gap": 0.862054,
+      "least_face_fraction": 0.723846,
+      "outputs": [
+        18,
+        18,
+        27
+      ]
+    },
+    "10.4": {
+      "held_pairs": 36,
+      "rejected": [],
+      "nearest_miss": 5.109458,
+      "smallest_side_gap": 0.062054,
+      "least_face_fraction": 0.723846,
+      "outputs": [
+        18,
+        18,
+        27
+      ]
+    },
+    "10.5": {
+      "held_pairs": 32,
+      "rejected": [
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.138"
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.138"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.138"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.138"
+        ]
+      ],
+      "nearest_miss": 5.109458,
+      "smallest_side_gap": 1.719176,
+      "least_face_fraction": 0.723846,
+      "outputs": [
+        14,
+        14,
+        23
+      ]
+    },
+    "10.75": {
+      "held_pairs": 32,
+      "rejected": [
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.638"
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.638"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            -1
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.638"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          "tenN eye overlaps tenC eye sideways by 0.638"
+        ]
+      ],
+      "nearest_miss": 5.109458,
+      "smallest_side_gap": 1.219176,
+      "least_face_fraction": 0.723846,
+      "outputs": [
+        14,
+        14,
+        23
+      ]
+    }
+  },
+  "gear_trials": {
+    "-1,-1": {
+      "carrier": "0",
+      "number": "0",
+      "complement": "0"
+    },
+    "-1,0": {
+      "carrier": "-1/6",
+      "number": "-1/13",
+      "complement": "1/13"
+    },
+    "-1,1": {
+      "carrier": "-1/3",
+      "number": "-2/13",
+      "complement": "2/13"
+    },
+    "0,-1": {
+      "carrier": "1/6",
+      "number": "1/13",
+      "complement": "-1/13"
+    },
+    "0,0": {
+      "carrier": "0",
+      "number": "0",
+      "complement": "0"
+    },
+    "0,1": {
+      "carrier": "-1/6",
+      "number": "-1/13",
+      "complement": "1/13"
+    },
+    "1,-1": {
+      "carrier": "1/3",
+      "number": "2/13",
+      "complement": "-2/13"
+    },
+    "1,0": {
+      "carrier": "1/6",
+      "number": "1/13",
+      "complement": "-1/13"
+    },
+    "1,1": {
+      "carrier": "0",
+      "number": "0",
+      "complement": "0"
+    }
+  }
+}

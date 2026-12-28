@@ -30,7 +30,8 @@
       <p class="lead">Part of the mill, the engine’s arithmetic unit, works in the computer. We can’t yet give the engine a punched card and get a printed answer.</p>
       <p>Try the <a href="machine.html">carriage</a> to add or subtract, or <a href="wheels.html">move a number</a> one place to make it ten times as large. Join the two and you can <a href="multiply.html#473x23">multiply</a>.</p>
       <p>A program tells the shafts when to move. The teeth have to pass the number on. Try moving the wheels out of reach on the multiplication page. The carriage stays at zero.</p>
-      <p>Two more experiments run in the source code only. One <a href="#table">keeps nine multiples</a> on wheels. The other <a href="#division">divides</a> and leaves the remainder on the carriage.</p>
+      <p>We can now ask how the mill chooses a multiple. In the <a href="selector.html">early trial</a> the wheels do the subtraction. In the <a href="divide.html">1840 trial</a> cams and wires make the choice and a program handles the arithmetic. <a href="turns.html">Two handwritten divisions</a> give us readings to check along the way.</p>
+      <p><a href="https://github.com/Entract/babbage-analytical-engine/blob/main/readings/codex/public-archive/decisions.md">How to check our decisions</a>. See what we read, what else could fit and which test tells the difference.</p>
     </div>
     <figure><a href="multiply.html#473x23"><img src="pictures/share-multiply.png" width="1200" height="630" alt="Try 473 times 23 on the working mill"></a>
       <figcaption>Two turns give 4 730 each. The long pinion changes height and three more give 473 each. <a href="#product">Read the wheels after each turn</a></figcaption>
@@ -38,17 +39,56 @@
     </figure>
   </div>
 
-  <section id="next" data-next="Next we’ll trace the selector.">
+  <section id="next" data-next="Next we’ll test what gives the orders.">
     <h2>What comes next</h2>
     <ul class="next">
-      <li><h3>Choose a multiple</h3><p>Drawing A/050 shows parts of the selector. We’re looking for the section that shows how one set of wheels engages the centre while the other eight stay clear.</p></li>
-      <li><h3>Keep the count</h3><p>Page 179 of Sketch Book III tells us when the quotient changes. Trace the wires and compare A/051 to find how they change the count, then watch the reset on the next turn.</p></li>
-      <li><h3>Give the orders</h3><p>We need to find the timing in Babbage’s notation, then build the controls that take over from our program. The store for numbers, the card reader and the printer still lie ahead.</p></li>
+      <li><h3>Give the orders</h3><p>We have the timing of two divisions. Now can <a href="archive.html#ref=F/096/1">the directions for the barrels</a> change course after a bad subtraction, then resume at the right turn?</p></li>
+      <li><h3>Keep the count</h3><p>The receiver has to give back one step before it returns to zero. We have tried the steps in a program. Can a set of gears carry them out in time and leave all nine counters ready?</p></li>
+      <li><h3>Join the parts</h3><p>The new selector tests a choice. We still have to connect the selected drive to a full table, keep the others clear and find places for the shafts. The store, card reader and printer lie further ahead.</p></li>
     </ul>
   </section>
 
   <section id="log" data-day="2026-12-28">
     <h2>28 December 2026</h2>
+
+    <article id="wires" data-time="16:53" data-short="Four plates rise. Only one wire gets through.">
+      <div><h3>One wire gets through</h3>
+        <p>In one of Babbage’s divisions the engine has to choose how many lots of 4,321 to take from 28,344. Our reading of his later mechanism starts four plates moving. Three wires are pushed aside and only the sixth station finishes the stroke. <a href="divide.html">Watch it happen</a>.</p>
+        <p>Now take the pin off the fifth. Even though its own wire has been moved out of the way, that pin had a job to do. Without it, the fourth drive can get through as well. A different failure leaves a single, convincing wrong answer.</p>
+        <p>The selector works by contact. Software sets up the shafts, chooses the side for the sign of the number and does the arithmetic around the experiment. <a href="notes.html#dividing">Which parts do what?</a></p>
+      </div>
+      <figure><a href="divide.html?case=13&amp;place=2#experiment"><img src="pictures/choosing-six.png" width="1200" height="560" alt="Four raised plates and one continuous wire at number six" loading="lazy"></a>
+        <figcaption>Station 6. The nine pairs at the bottom belong to the nine multiples. <a href="divide.html?case=13&amp;place=2&amp;fault=5#experiment">Remove the pin on 5</a>.</figcaption></figure>
+    </article>
+
+    <article id="read75" data-time="16:43" data-short="Two extra turns help us read a doubtful figure.">
+      <div><h3>Two extra turns</h3>
+        <p>The first dividend on <a href="turns.html">Notation 75</a> looked to us as though it might begin 873 or 875. Each would give a plausible answer. Only one gives two extra turns just where Babbage marked them.</p>
+        <p>On the second sheet the dividend goes the other way during alignment. The result ends in a zero. The quotient has to move while the remainder stands still. Move both and the quotient looks perfect, but the remainder is ten times too large.</p>
+        <p>One small pair on the first sheet still looks like 06 where our reading predicts 36. <a href="turns.html#clue">We’ve kept the discrepancy</a>.</p>
+      </div>
+      <figure><a href="turns.html?sheet=1&amp;turn=25#example"><img src="pictures/turn-25.png" width="1100" height="410" alt="After subtracting nine lots the head wheels show 99999093" loading="lazy"></a>
+        <figcaption>Turn 25. On eight wheels 99999093 represents a deficit of 907. The next turn puts one lot back.</figcaption></figure>
+    </article>
+
+    <article id="one-more" data-time="16:28" data-short="Try a new subtraction on a table of multiples.">
+      <div><h3>When four becomes three</h3>
+        <p>We gave our early selector 515 and 516, both to be divided by 129. The two digits it sees are identical. In both cases it chooses four lots. Only one subtraction crosses zero.</p>
+        <p>We tried every number from 0 to 1,289 on the wheels, then repeated the test with smaller movements in a different order. The same 405 needed a correction. That count belongs to this one table. <a href="selector.html#lab">Choose another number and run the test</a>.</p>
+      </div>
+      <figure><a href="selector.html"><img src="pictures/choice-of-four.png" width="1080" height="472" alt="The pair 05 picks the fourth multiple of 129" loading="lazy"></a>
+        <figcaption>The first three stations have been interrupted. Four is the highest that answers.</figcaption></figure>
+    </article>
+
+    <article id="cams" data-time="16:02" data-short="Three ways to turn the wires agree on the July answers.">
+      <div><h3>Three ways round a corner</h3>
+        <p>A cam turns a wire into position. Our first cut gave the roller a bend it couldn’t follow. We can make the roller smaller, allow twice the movement or separate two wires. The last choice makes a gentler slope but needs more room in the frame. <a href="divide.html#cutaway">Turn the cams</a>.</p>
+        <p>All three versions agree on the 56 choices that form three July quotients. We still have an unexplained mark beyond the last digit of the third example. A <a href="divide.html?case=dec#working">December calculation</a> gives another puzzle. Agreement on a final answer alone is too weak a test.</p>
+        <p><a href="evidence.html">Follow the papers</a> from a note on a drawing to the changes in the sketch book, or see why a sheet we were looking for turned up under a neighbouring number.</p>
+      </div>
+      <figure><a href="divide.html#cutaway"><img src="pictures/selector-cams.png" width="1016" height="644" alt="Three cams, their rollers and swinging arms beneath a lifting plate" loading="lazy"></a>
+        <figcaption>One station, with the two upper wires separated. A proposed construction from the plan, elevation and later notes.</figcaption></figure>
+    </article>
 
     <article id="register" data-time="09:07" data-short="The Babbage catalogue now has a searchable index.">
       <div><h3>Two days and a change of mind</h3>

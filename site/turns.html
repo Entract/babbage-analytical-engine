@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two extra turns · The Analytical Engine</title>
+<meta name="description" content="Follow two divisions from Babbage’s Notation 75. A doubtful numeral can change two turns and the time it takes to divide.">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/turns">
+<meta name="theme-color" content="#e9e9e2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/turn-25.png">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/old-standard-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/selector.css">
+<link rel="stylesheet" href="css/turns.css">
+<script type="module" src="js/notation-75.js"></script>
+</head>
+<body>
+<a class="skip" href="#example">Skip to the experiment</a>
+<header><a href="./" class="name">The Analytical Engine</a>
+<nav aria-label="Pages"><a href="drawings.html">Drawings</a><a href="multiply.html">Machines</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="archive.html">Archive</a></nav></header>
+<main>
+  <div class="opening">
+    <div><p class="rubric">Notation 75 &ensp;·&ensp; December 1837</p><h1>Two extra turns</h1></div>
+    <p>A doubtful figure in a handwritten division can change the answer. It can also change the time the engine would spend finding it. Can the extra turns tell us what Babbage wrote?</p>
+  </div>
+  <section id="example" hidden aria-label="Replay of the division">
+    <div class="drawing">
+      <div class="tools">
+        <div class="choice" role="group" aria-label="Worked sheet">
+          <button id="early">9 Dec.</button><button id="late">13 Dec.</button>
+        </div>
+        <span class="rubric" id="when"></span>
+      </div>
+      <div class="operands" id="operands"></div>
+      <svg id="registers" viewBox="0 0 640 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wheelTitle">
+        <title id="wheelTitle">Readings of the figure wheels</title>
+        <defs>
+          <linearGradient id="ivory" x2="0" y2="1">
+            <stop stop-color="#ab9d7f"/><stop offset=".25" stop-color="#f8f2d9"/><stop offset=".75" stop-color="#fff5dc"/><stop offset="1" stop-color="#bdb299"/>
+          </linearGradient>
+          <linearGradient id="brass" x2="0" y2="1">
+            <stop stop-color="#96632e"/><stop offset=".28" stop-color="#ffd589"/><stop offset=".65" stop-color="#f3c064"/><stop offset="1" stop-color="#925c21"/>
+          </linearGradient>
+        </defs>
+        <g id="machine"></g>
+      </svg>
+      <div id="reading" class="legend"></div>
+      <div id="sequence" role="group" aria-label="Go to a particular turn"></div>
+      <div class="index"><span>Subtract</span><span>Correct</span><span>Register</span></div>
+    </div>
+    <div class="reading">
+      <div class="turns">
+        <button id="back">← Back</button>
+        <strong id="turn"></strong>
+        <button class="main" id="forward">Next turn →</button>
+      </div>
+      <div id="caption" aria-live="polite" aria-atomic="true">
+        <h2 id="action"></h2>
+        <p id="equation"></p>
+        <p id="why"></p>
+      </div>
+      <div id="alternate">
+        <p class="rubric">Try the other reading</p>
+        <div class="faults" role="group" aria-label="Number in the heading">
+          <button id="three">87,309.343</button><button id="five">87,509.343</button>
+        </div>
+      </div>
+      <p class="finish" id="finish"></p>
+    </div>
+  </section>
+  <p class="credit"><b>Recorded experiment.</b> The figures above come from a run of our reconstructed wheels. The brass windows are a reading aid. A program makes the connections, interprets the wires and orders the turns. <a href="#method">What is working?</a></p>
+  <noscript><p>Enable JavaScript to move through the individual turns. The evidence and the answers follow below.</p></noscript>
+  <details id="places">
+    <summary>Why does 46 become 46,000 on the wheels?</summary>
+    <div>
+      <p>The decimal points stay on the page. A wheel holds one figure. On sheet 1 the machine is set for three places after the point, so 46.000 occupies the wheels as 46000. The long row splits into a head, where the subtraction happens, and a tail, where the unused figures wait. The two brass windows in the head are the only ones the selector reads.</p>
+      <p>The final head has six places to the right of the point, three from the original setting and three from the quotient. Its 9000 means 0.009000. Sheet 2 works to eight places. We leave off eight trailing zeroes in that display, as the working itself abbreviates the numbers. Its final 60000 means 0.00060000.</p>
+    </div>
+  </details>
+  <section class="paper" id="clue">
+    <div><p class="rubric">Sheet 1 &ensp;·&ensp; 9 December</p><h2>Three or five?</h2></div>
+    <div>
+      <p>On <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000609">the first sheet</a> we hesitated over a figure. Does the dividend begin 873 or 875? We can ask an independent witness on the same page. Just after the first subtraction the head wheels show 41,309. Put back 46,000 and the answer is 87,309.</p>
+      <p>Now follow the rest of the division. On turn 25 nine lots of 46,000 leave the wheels 907 short. Turn 26 puts back one lot. It happens again at turns 34 and 35. With a 5 in the heading there would have been no need for either extra turn.</p>
+      <p>87,309.343 ÷ 46 gives <b>1,898.029</b> with <b>0.009</b> left over. The rival reading gives 1,902.377 with 0.001 left over.</p>
+      <details>
+        <summary>A mark we still cannot reconcile</summary>
+        <p>Beside turn 29 the small pair looks like <b>06</b>. The head reads 0036 9343. Our reading of those wheels gives <b>36</b> and selects eight lots, as the next instruction requires. If the selector actually received 06, it would take one lot. The next shift would give 3,233,430, far too large to deal with in a single digit.</p>
+        <p>The competing readings remain in our record. A slip on the page, an uncertain stroke or a difference in how we understand that column could explain it. <a href="?sheet=1&amp;turn=30#example">See the disputed step</a>.</p>
+      </details>
+    </div>
+  </section>
+  <section class="paper" id="zero">
+    <div><p class="rubric">Sheet 2 &ensp;·&ensp; 13 December</p><h2>The last zero</h2></div>
+    <div>
+      <p>Four days later Babbage took <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000610">a very small dividend</a>. To divide 9.85260000 by 120,000 he brings the dividend up four places during alignment. The earlier sheet takes it down four. Both start the counted steps from ten times the dividend.</p>
+      <p>He obtains <b>0.00008210</b>. The final zero takes two turns of its own. The quotient steps up so that 821 becomes 8210. No multiple is subtracted. One more shift of the remainder would turn 0.0006 into 0.006 without changing a single digit of the quotient.</p>
+      <p>On the first sheet Babbage explains why the position of the remainder matters. The answer may be wanted for the next operation. His note describes arranging a different last turn in the division so the quotient can be registered while the remainder stays still.</p>
+      <p><a href="?sheet=2&amp;turn=29#example">Try the last two turns</a></p>
+    </div>
+  </section>
+  <section class="paper" id="time">
+    <div><p class="rubric">A sheet that kept changing</p><h2>Five units adrift</h2>
+      <table>
+        <caption>Time in Babbage’s units</caption>
+        <thead><tr><th>Reading</th><th>Sheet 1</th><th>Sheet 2</th></tr></thead>
+        <tbody>
+          <tr><th>First formula</th><td>720</td><td>575</td></tr>
+          <tr><th>Second formula</th><td>705</td><td>560</td></tr>
+          <tr><th>9 August 1838</th><td>710</td><td>565</td></tr>
+          <tr><th>Surviving turns</th><td>705</td><td>565</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <p>The numbers down the left side are durations and turn numbers. A subtraction takes 20 units. A turn to register the digit takes 15. When a subtraction goes too far, putting it right costs another 20. Both examples also have turns to prepare the calculation and to put the results away.</p>
+      <p>Babbage kept amending the sheet. Count the turns left standing after cancellations, including the eighth turn written at the bottom, and the two examples agree with <em>different</em> versions of his formula.</p>
+      <p>There is a clue. Sheet 1 leaves out an opening turn of 20 units, as note d explains. Sheet 2 includes that turn but strikes out turn 3, worth 15. Using the second opening on the first example would add exactly the missing five. That fits the August formula. We cannot tell from the totals alone when he intended each change to take effect.</p>
+      <details>
+        <summary>Check the addition</summary>
+        <p>On the first sheet 24 turns of 20 and 15 of 15 give 705. On the second, 20 turns of 20 and 11 of 15 give 565. Seven quotient places on the first sheet take 7 × 35 + 2 × 20 = 285 of its units. Four on the second take 4 × 35 = 140.</p>
+        <p>These are allowances on paper. We have no measured running time for this assembly.</p>
+      </details>
+    </div>
+  </section>
+  <section class="paper" id="method">
+    <div><p class="rubric">How to read the experiment</p><h2>Ink, wheels and instructions</h2></div>
+    <div>
+      <p><b>Documented.</b> The headings, groups of figures, turns and successive time estimates come from Notation 75. In the museum files our examples are the second view of each sheet. Notes on the first cover explain the first turn and the final remainder. View four of sheet 1 gives the time estimates.</p>
+      <p><b>Reconstructed.</b> We make the table of nine multiples by addition. Contacts between the model wheels move digits between positions. The carriage performs the subtraction. Its last wire rises when we have taken too much. We read the result from a further set of wheels, including the zero at the end of the second example.</p>
+      <p><b>Experimental.</b> The head and tail share a long register in our test. The join between trains copies a change of angle. The two-digit comparison and the return of a small counter are discrete steps. A program selects the connections and supplies the sequence. We have yet to make the barrels, counters and gearing perform all of that together.</p>
+      <p><a href="selector.html">Try a new subtraction on the wheels</a> &nbsp;·&nbsp; <a href="divide.html">Compare the 1840 method</a></p>
+      <p><a href="https://github.com/Entract/babbage-analytical-engine/tree/main/readings/codex/selector/notation-75">See the readings, assumptions and repeatable tests</a></p>
+    </div>
+  </section>
+</main>
+<footer><a href="designs.html">The competing designs</a><a href="#example">Return to the wheels ↑</a></footer>
+</body>
+</html>

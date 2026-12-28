@@ -8,18 +8,134 @@ The [complete Science Museum document export](https://coimages.sciencemuseumgrou
 
 **Correction to our first list.** [A/093](https://collection.sciencemuseumgroup.org.uk/documents/aa110000229) groups two plans. [A/094](https://collection.sciencemuseumgroup.org.uk/documents/aa110000232) groups two elevations. All four numbered sheets are in our study set. Conversely, [F/067](https://collection.sciencemuseumgroup.org.uk/documents/aa110000586) and [F/071](https://collection.sciencemuseumgroup.org.uk/documents/aa110000594) have photographs at the group level. Looking only at the individual numbers would give the wrong answer in both directions.
 
-Six references in the first five series need attention. In priority order for the joint and selection question, with dates as catalogued, they are as follows.
+Five references in our initial survey still need attention. We have asked about the first two, including the additional sheet under A/053.
 
 | Reference | What we need to see | How to get it |
 |---|---|---|
-| [A/042](https://collection.sciencemuseumgroup.org.uk/documents/aa110000176), 18 March 1837 | Sketch 13 places the mill, card mechanism, five barrels and other assemblies on one general plan. Compare the joint with A/041, A/045 and A/046. | The museum shows a photograph without an open licence in the export. Ask for the full sheet and readable annotations. Bromley TR 167 reproduces it on scans 58–59. |
-| [A/053](https://collection.sciencemuseumgroup.org.uk/documents/aa110000187), 4 October 1837 | Centres of axes and locking sketches for Sketch 14. | Same rights issue. Ask whether the additional small sheet has been photographed on both sides. |
+| [A/042](https://collection.sciencemuseumgroup.org.uk/documents/aa110000176), 18 March 1837 | Sketch 13 places the mill, card mechanism, five barrels and other assemblies on one general plan. Compare the joint with A/041, A/045 and A/046. | The museum shows a photograph without an open licence in the export. Readable annotations requested. Bromley TR 167 reproduces it on scans 58–59. |
+| [A/053](https://collection.sciencemuseumgroup.org.uk/documents/aa110000187), 4 October 1837 | Centres of axes and locking sketches for Sketch 14. | The same access question applies. Check the additional slip and its reverse if the library supplies them. |
 | [D/015](https://collection.sciencemuseumgroup.org.uk/documents/aa110000363), 4 May 1859 | Selectors and the circular framing of the mill. Compare within the later design before looking for an earlier counterpart. | No image attached. Ask about digitisation or a virtual viewing. |
 | [L/003](https://collection.sciencemuseumgroup.org.uk/documents/aa110000067), 14 August 1837 | Program for polynomial coefficients after division by a quadratic. | No image attached. Ask for both sides, including any card numbers. |
-| [A/028](https://collection.sciencemuseumgroup.org.uk/documents/aa110000162), 16 March 1836 | Differential gear trains, elevation and formulae. | No image attached. Ask whether the formulae are legible in any existing scan. |
 | [A/143](https://collection.sciencemuseumgroup.org.uk/documents/aa110000286), 1846 | A general arrangement of three groups. | No image attached. Ask what other drawings belong with this arrangement. |
 
-These are gaps in one survey. Other series still need work. For example [X/010](https://collection.sciencemuseumgroup.org.uk/documents/aa110001859) concerns the anticipating carriage and has no attached image in the export. The [Science Museum Library](https://www.sciencemuseum.org.uk/researchers/science-museum-library) and [virtual reading room](https://www.scienceinnovationpark.org.uk/visit/plan-research-visit) can advise on access and research photography. No request has been sent. Study access, permission to show a reproduction and the right to redistribute it in a repository are separate questions.
+These are gaps in one survey. Other series still need work. For example [X/010](https://collection.sciencemuseumgroup.org.uk/documents/aa110001859) concerns the anticipating carriage and has no attached image in the export. The [Science Museum Library](https://www.sciencemuseum.org.uk/researchers/science-museum-library) and [virtual reading room](https://www.scienceinnovationpark.org.uk/visit/plan-research-visit) can advise on access and research photography. Only the first two references have been requested. Study access, permission to show a reproduction and the right to redistribute it in a repository are separate questions.
+
+## Where the photographs went
+
+The [enquiry list](../site/evidence.html#enquire) covered 61 records. On 28 December we compared their BAB identifiers on the museum’s document pages against the export and checked for an image attached to the record itself. Two showed photographs, A/042 and A/053. We have kept those out of the study cache. The entry for [XI](https://collection.sciencemuseumgroup.org.uk/documents/aa110001332) questions whether that notebook arrived. The other 58 entries had no image on their own record. Four can be followed elsewhere.
+
+* [Drawing 28](https://collection.sciencemuseumgroup.org.uk/documents/aa110000162) is **view 2 under [drawing 27](https://collection.sciencemuseumgroup.org.uk/documents/aa110000161)** in export order. Look for 28 at upper left, “Superposition of Motion” and 16 March 1836 beside the gear train. The paper agrees with R/009 row 28. The museum’s image file includes `bab_a_28`. The online carousel can put it first. This corrects our earlier request list.
+* **W/002/1 and W/002/2** are under [W/002](https://collection.sciencemuseumgroup.org.uk/documents/aa110000099). File names associate views 5, 4 and 2 with the first and 3 and 1 with the second. Read the lists on views 4 and 1. This is one set of five photographs.
+* [W/003](https://collection.sciencemuseumgroup.org.uk/documents/aa110001845) directs us to [R/003](https://collection.sciencemuseumgroup.org.uk/documents/aa110000085) and [R/004](https://collection.sciencemuseumgroup.org.uk/documents/aa110001821). Both are in the study set.
+
+**54 entries still lack a located image.** Four concern Charles’s Analytical Engine directly (A/143, D/015, L/003 and X/010). One concerns [Henry’s mill](https://collection.sciencemuseumgroup.org.uk/documents/aa110000035) and two concern the [universal machine tool](https://collection.sciencemuseumgroup.org.uk/documents/aa110000030). Another 34 are in K and U for Difference Engine No. 1. The last 13 are in B, H, J and V for Difference Engine No. 2. These are counts of records across the papers. Some cover pairs, others form parts of a larger drawing.
+
+**Timing.** The museum attributes the absence of the [nine H sheets](https://collection.sciencemuseumgroup.org.uk/documents/aa110000016) to their physical condition and size. Together they describe one timing diagram from June 1849. The [draft series J](https://collection.sciencemuseumgroup.org.uk/documents/aa110000018) has a wrapper photographed at the top level. It does not supply J/026. Compare [times of action](https://collection.sciencemuseumgroup.org.uk/documents/aa110001550) and [general trains](https://collection.sciencemuseumgroup.org.uk/documents/aa110001552) on either side of that number. Keep both drafts separate from H and from the two [V](https://collection.sciencemuseumgroup.org.uk/documents/aa110000032) notations.
+
+**Outside BAB.** A title search across the full museum export also located the following leads. They are outside the 1,467 records and have no photographs in that export. Check dates, makers and whether any are related before citing them as evidence of a particular design.
+
+| Reference | What to check |
+|---|---|
+| [MSR/0015](https://collection.sciencemuseumgroup.org.uk/documents/aa110073668) | Single sheet of trains for Analytical Engine printing, 1040 × 1670 mm. |
+| [MSR/0011](https://collection.sciencemuseumgroup.org.uk/documents/aa110073664) | Trains for Difference Engine No. 2. Its relationship to the nine sheets of H is unknown. |
+| [MSL/0097](https://collection.sciencemuseumgroup.org.uk/documents/aa110066763) | Three photographs of drawings of the 1830 engine, including a plan and two elevations. |
+| [MSP/0019](https://collection.sciencemuseumgroup.org.uk/documents/aa110066694) | Seventeen construction drawings for a replica of Difference Engine No. 1. Distinguish replica decisions from the original workshop sheets. |
+| [MSL/0348](https://collection.sciencemuseumgroup.org.uk/documents/aa110067592) | Compare Benjamin Herschel Babbage’s printed description with U/014 before assuming a common edition. |
+
+## Comparing the sources
+
+The [reading guide](../site/evidence.html#trial) describes our coverage. The April and May 1840 drawings led to an [initial reading](../readings/codex/selector-1840/spring.md) and a [first contact test](../readings/codex/selector-1840/experiment.md). Compare [the July cases](../readings/codex/selector-1840/review.md), the [later proposals](../readings/codex/selector-1840/limits.md) and the [earlier workings](../readings/codex/selector/notation-75/README.md). The regular study set contains 927 views and the preview set a further 6,538. A/042 and A/053 remain outside both sets.
+
+## When catalogue dates disagree
+
+The [date comparison](../site/evidence.html#dates) shows the original date note alongside the structured date in the [9 April 2025 export](https://coimages.sciencemuseumgroup.org.uk/datasets/index.html). Of the 1,467 records, 664 gave a single explicit day in both fields in the formats checked. Twelve pairs differ. We inspected the photographs for all twelve. The other 803 entries fall outside the comparison. A range, an uncertain date or a year alone needs a different check. Agreement between two fields does not prove that the date applies to every panel.
+
+For [drawing 12](https://collection.sciencemuseumgroup.org.uk/documents/aa110000146), the photograph and the live catalogue agree with the structured field. For several other papers the date on the photograph agrees with the written note. Keep both export fields. Treat each reading as an observation of a dated inscription, subject to revision.
+
+| Record | Written note | Structured field | Reading and location |
+|---|---|---|---|
+| [A/005](https://collection.sciencemuseumgroup.org.uk/documents/aa110000139) | 1834 December 29 | 1834-12-09 | 29 December 1834, view 1. The design date appears above the centre and again on the left. The sheet also refers to other dates for earlier and later work. |
+| [A/012](https://collection.sciencemuseumgroup.org.uk/documents/aa110000146) | 1835 May 15 | 1835-05-16 | 16 May 1835, view 1. The top right and lower left agree. See also R/001 view 16 and the last line of F/012 view 4. The museum’s live page gives 16 May. |
+| [A/025](https://collection.sciencemuseumgroup.org.uk/documents/aa110000159) | 1835 November 24 | 1834-11-24 | 24 November 1835, view 1. Look at the upper right and the label inside the circle. R/001 view 16 places figure 1 in November 1835. |
+| [A/158](https://collection.sciencemuseumgroup.org.uk/documents/aa110000301) | 1847 May 14 | 1847-04-14 | 14 May 1847, view 1. The date sits in the framed title near the top. The drawing is for the Difference Engine and is marked superseded at the upper left. |
+| [D/005](https://collection.sciencemuseumgroup.org.uk/documents/aa110000353) | 1857 December 14 | 1857-10-14 | 14 December 1857, view 1. The pencil date beneath the upper right heading appears to read Dec. This is a tentative reading. Check against a sharper image. |
+| [F/022](https://collection.sciencemuseumgroup.org.uk/documents/aa110000506) | 1836 January 13 | 1836-01-12 | 13 January 1836, view 2. The heading on the cover gives 13 January. View 3 shows the ruled notation. |
+| [F/116/1](https://collection.sciencemuseumgroup.org.uk/documents/aa110000694) | 1839 July 9 | 1839-07-02 | 9 July 1839, view 2. The date is below the reference to cases 1 and 2. At the top right the writer identifies this as the first of five sheets. |
+| [F/147](https://collection.sciencemuseumgroup.org.uk/documents/aa110000755) | 1839 September 28 | 1839-09-08 | 28 September 1839, view 3. Look under the title for division. The note about 148 at the top left is separate. |
+| [F/226](https://collection.sciencemuseumgroup.org.uk/documents/aa110000910) | 1842 March 31 | 1842-03-21 | 31 March 1842, view 3. The date appears beneath the altered title. Views 1 and 4 show the same three notes. The first file name suggests F/022, but the photographed text concerns multiplication and operation cards. Keep both exposures here. |
+| [L/018](https://collection.sciencemuseumgroup.org.uk/documents/aa110001666) | 1841 August 9 | 1842-08-09 | 9 August 1841, view 3. The date appears above the formulae. The 1838 entry at the upper right refers to a different notation from which this was copied. |
+| [T/001/3](https://collection.sciencemuseumgroup.org.uk/documents/aa110000121) | 1857 September 11 | 1857-11-11 | 11 September 1857, view 1. The very faint date at the top left appears to read Sep. Treat this as tentative. The sheet is numbered 14 at the opposite corner. |
+| [T/001/6](https://collection.sciencemuseumgroup.org.uk/documents/aa110000124) | 1857 September 20 | 1857-11-20 | 20 September 1857, view 1. The top right includes the weekday, Sunday, and the abbreviation Sep. The number 6 is immediately below. |
+
+**Second look at the pencil dates, 28 December.** Compare D/005, T/001/3 and T/001/6 in the [date list](../site/evidence.html#dates). The live catalogue gives 14 October for D/005. We still read Dec below the title. The [December draft D/008](https://collection.sciencemuseumgroup.org.uk/documents/aa110000356) is context only. For the six-part tool notebook all 14 views are now available for study. Compare the descending letter in “Sep” on part 3 against the inscription on part 6. The live catalogue gives November on both. Part 6 independently says Sunday. The twentieth of September 1857 was Sunday and the twentieth of November was Friday. Keep both export fields and leave the faint readings on D/005 and part 3 provisional.
+
+The two exposures of F/226 have different dimensions and credits. They show matching handwriting, ruling and line breaks. The filename alone is insufficient reason to reassign the first photograph to F/022. The counts in the register refer to catalogue images, including repeated exposures.
+
+## Finding one drawing in several indexes, 28 December 2026
+
+Open [Indexes and history](../site/evidence.html#guides) in the public reading guide. The study set now contains all 98 photographs in the [catalogues and indexes](https://collection.sciencemuseumgroup.org.uk/documents/aa110000026) and all 52 in the [history sheets](https://collection.sciencemuseumgroup.org.uk/documents/aa110000022). The 22 history records cover 1834–1851 and 1858–1861. A year missing from the list does not establish that work stopped. The references below are selected readings. Photograph numbers are one-based positions in the museum export, independent of any numbers written on the sheet.
+
+### Dates belong to parts of a sheet
+
+On [A/051](https://collection.sciencemuseumgroup.org.uk/documents/aa110000185), view 1, the **lower left** shows Part 1 of the adding wheels and pinions, 31 August 1837. At the **top** the register for the quotient is dated 19 June 1838. The museum title and date pick out that second subject. Two independent ways of finding the earlier one survive.
+
+- [R/001](https://collection.sciencemuseumgroup.org.uk/documents/aa110000083), view 15, lists drawing 51 Part 1 between the selecting apparatus and the carriage. It refers to the two wheels in a cage. The subject index [R/003](https://collection.sciencemuseumgroup.org.uk/documents/aa110000085), view 2, puts Part 1 under addition. Beside the separate heading for registering on the right is a faint 51. Its date of insertion is uncertain.
+- [N/004](https://collection.sciencemuseumgroup.org.uk/documents/aa110001793), view 1, places 51 under groupings in August 1837. [N/005](https://collection.sciencemuseumgroup.org.uk/documents/aa110001794), view 2, places 51 under registering in June 1838. The same number can point to different work even on the same photograph. Cite the panel, date and subject along with the shelfmark.
+
+### Evidence for sheets we cannot yet see in full
+
+| Drawing | Where to look | What this gives us |
+|---|---|---|
+| A/042 | R/001 view 15, left page after 41. Compare [R/005](https://collection.sciencemuseumgroup.org.uk/documents/aa110001822), view 3, right page. | Both put general arrangement 13 under December 1836. The [museum record](https://collection.sciencemuseumgroup.org.uk/documents/aa110000176) dates a note about the great bevel wheel to 18 March 1837. Retain both dates. The order of revisions needs the actual sheet. |
+| A/053 | R/001 view 15, right page, and [R/002](https://collection.sciencemuseumgroup.org.uk/documents/aa110000084), view 6, last entry on the left. | Both identify the centres for arrangement 14 on 4 October 1837. Neither supplies the actual positions or answers the question about the [extra small sheet](https://collection.sciencemuseumgroup.org.uk/documents/aa110000187). |
+| A/028 | R/001 view 15 and R/002 view 6, below 27. Compare R/009 view 2, row 28. | The name used in the indexes concerns superposition of motion. The date 16 March 1836 agrees with [A/028](https://collection.sciencemuseumgroup.org.uk/documents/aa110000162). The match is visible on A/027 view 2. Cite the numbered sheet and the record holding the photograph. |
+
+### Following the cross-references
+
+[R/008](https://collection.sciencemuseumgroup.org.uk/documents/aa110001825) has its title and date of 1 March 1838 in view 3, its actual table in view 2. Compare the table with the [duplicate R/009](https://collection.sciencemuseumgroup.org.uk/documents/aa110001826), view 2. The duplicate orders its subjects differently and adds a fourth sketchbook column. Its row numbers are a useful way to cite a particular line. Additions in another hand or medium need their own evidence for dating.
+
+- **Row 24, registering.** The drawing column is blank. The entry points to volume III, pages 44 and 179. Read the June 1838 panel of A/051 separately. Do not silently fill the blank with 51.
+- **Row 25, selecting.** The index gives drawings 24 and 50, volume I page 87, volume III pages 19 and 54, and notation 11. [A/024](https://collection.sciencemuseumgroup.org.uk/documents/aa110000158) leads to [F/011](https://collection.sciencemuseumgroup.org.uk/documents/aa110000495) and its continuation [F/012](https://collection.sciencemuseumgroup.org.uk/documents/aa110000496), both 15 June 1835. The [second drawing](https://collection.sciencemuseumgroup.org.uk/documents/aa110000184) is dated 26 August 1837. For volume I, read [S/1/13](https://collection.sciencemuseumgroup.org.uk/documents/aa110069630), view 78. The tests below identify this book.
+- **Row 10, vertical chain.** The notation column gives 33. [F/033](https://collection.sciencemuseumgroup.org.uk/documents/aa110000517) combines two sets. View 5 is headed for carriage on 25 January 1836. Views 1 and 5 have 33 in the museum file names, views 2–4 have 33x. [R/013](https://collection.sciencemuseumgroup.org.uk/documents/aa110001830), views 5 and 7, distinguishes 33 and 33× and counts paper in equivalents of ordinary sheets. These are counts of paper. They give no scale for the machinery.
+
+### Finding Volume I
+
+[Follow the page references](../site/evidence.html#notebook). The [museum’s series description](https://collection.sciencemuseumgroup.org.uk/documents/aa110000086) explains why [the Tool Book](https://collection.sciencemuseumgroup.org.uk/documents/aa110001322) kept number I despite its dates of 1840–42. [Bruce Collier, chapter five, pp. 291–293](https://robroy.dyndns.info/collier/ch5.html) identifies the first regular notebook with the volume marked XIII. The searchable text supplied the lead. The page matches below are our independent checks of [XIII](https://collection.sciencemuseumgroup.org.uk/documents/aa110069630). Keep both the historical reference and the modern shelfmark.
+
+The cover, view 29, shows XIII and a reference to page 294 when turned through half a turn. In [Book II](https://collection.sciencemuseumgroup.org.uk/documents/aa110001323), view 60, a faint correction signed H. P. Babbage near the bottom of the flyleaf specifies II. These cover marks are a warning about numbering. They do not by themselves identify Book I.
+
+| Manuscript reference | Photograph in export order | What we can see |
+|---|---|---|
+| R/009 row 15, I p. 30 | S/1/13 view 5, s19_0017 | On the left a history of contrivances for division, headed for feelers and snails. |
+| Row 25, I p. 87 | S/1/13 view 78, s19_0045 | Right page, faint abbreviated heading for the selecting apparatus. On either side of the opening are May dates. Compare [N/002](https://collection.sciencemuseumgroup.org.uk/documents/aa110000072) view 1, which puts drawing 24 on 15 June 1835. The July entry in that column appears to refer to the opening for 20 and 21 July, view 45, pp. 132–133. The last figures in the reference are faint. |
+| Row 28, I pp. 118–125 | S/1/13 views 2, 23, 38, 87 and 88, s19_0062 and s19_0064–0067 | View 2 carries 118. View 57 is an extra exposure between 118 and 119. On p. 121 Babbage explicitly describes superposition of motion. Page 124 is marked July 1835. Compare drawing 28, A/027 view 2, March 1836. |
+| Row 28, II pp. 25–26 | S/1/02 views 6 and 18, files 00000013 and 00000014 | Right then left, with sketches of gears and the working underneath. No single offset relates pages to views. |
+| Row 11, counting | S/1/13 views 58 and 3, s19_0003 and 0004 | Counting wheel on the left in view 58. In view 3, “Counting Apparatus” dated 13 August 1836, with numbers 5 and 4 across the top. The book was used from both ends. Retain the photograph order and check individual page marks. |
+| Row 11, II pp. 244 and 261 | S/1/02 views 75 and 100, files 00000127 and 00000135 | Page 244 names [notation 56](https://collection.sciencemuseumgroup.org.uk/documents/aa110000552). Its cover and table are views 3 and 4. Page 261 looks back to 244 and says the plan was rejected, citing the complication of putting numbers onto the wheels and the need for carriage when counting them off. Read the continuation in view 119. |
+
+The row 25, 15 and 28 matches identify the book with high confidence. They do not date every pencil addition. Nor do they prove that every proposal on those pages was adopted. The rejection recorded in Book II gives a concrete reason to preserve alternatives.
+
+### A second trail through the selector papers
+
+In [the corrected proof](https://collection.sciencemuseumgroup.org.uk/documents/aa110001827), view 9, printed p. 297, the selector entry groups numbers 152, 153, 155 with a mark, 156–159, 161–163 and 271, including variants. We have reading copies of the cited groups, their photographed subentries and the earlier counter notation 56. Marks on a proof and file-name suffixes such as x and xx require verification against the actual manuscripts. Number 271 takes us to July 1843, well beyond the drawings of 1840.
+
+* [82](https://collection.sciencemuseumgroup.org.uk/documents/aa110000217) and [83](https://collection.sciencemuseumgroup.org.uk/documents/aa110000218) form the plan and elevation of 22 April 1840. [84](https://collection.sciencemuseumgroup.org.uk/documents/aa110000219), dated 1 May, explicitly identifies the units wheels.
+* [F/161/2](https://collection.sciencemuseumgroup.org.uk/documents/aa110000781) view 2, Note 1, describes an axis for the tens left out of the drawing. Compare [F/161](https://collection.sciencemuseumgroup.org.uk/documents/aa110000779) view 15. The same note opens an additional manuscript sequence of 21 photographs on the parent entry, separate from the eight photographs of four numbered sheets. The text establishes a connection. Its precise build remains an open question.
+* View 3 begins a discussion headed for the selecting apparatus. View 7, file 0011, shows pages 20–21. On the left a re-examination dated **22 July 1840** considers a case with 8 on a tens wheel. A wire for the ninth multiple could lift with the units wire even though the tens wheels had not moved. Babbage explicitly objects to this. The lighter text below considers separate wires. Follow it into view 20, file 0012. Keep the objection and proposal distinct from the original May sheets. This records a problem on paper. We have run no mechanical test of it.
+
+### Notebook locations checked in ink
+
+These are views of [Sketch Book III](https://collection.sciencemuseumgroup.org.uk/documents/aa110001324). The sheet at the top of the museum list opens on page 18. The first file in alphabetical order is another photograph.
+
+| R/009 row | Page | File suffix | Export view | What identifies the place |
+|---|---|---|---:|---|
+| 25 | 19 | s3_0015 | 1 | Upper right. A proposal with nine pairs of wheels and plates with notches, dated 25 February. |
+| 22 | 37 | s3_0026 | 3 | Right. A small elevation and a note on setting the spiral axis dated 12 May. |
+| 24 | 44–45 | s3_0030 | 99 | The proposal of 3 July 1837 starts on the lower left. Follow it over the fold. At the top right the text explicitly refers to drawing 51 after discussing moving the rack back one division. The cross-reference itself has no separate date. |
+| 25 | 54 | s3_0035 | 166 | Left. The lifters and references to drawings 50 and 68. |
+| 18 | 82 | s3_0049 | 19 | Left. 18 August 1837, a single mill and an arrangement of circles. |
+| 24 | 179 | s3_0098 | 159 | Right. Registering after run-up. |
+| 6 | 228–229 | s3_0123 | 198 | A prism for cards on the left. The right page begins with 382 units per minute and discusses turning cards. |
 
 ## What changed in two days
 
@@ -42,6 +158,12 @@ The control diagrams have a history of their own. [F/094](https://collection.sci
 **Experimental.** Drive the same selection in both cases. Observe the wheels still engaged at run-up, the one-step correction on that turn, then the reset on the next turn. Check the restored fourth position, the quotient contribution and the dividend independently. The remainders should be 2 and 11. Our current repeated-subtraction trial counts in software. It cannot pass a test of these physical connections yet.
 
 Page 243 of the same volume (photograph s3_0130.jpg) refers to pages 59 and 178 and to notation 74, sheet 2. Pages 244–245 consider a cam on the units wheel. Follow the wires on these pages before assigning a shaft to them. Page 243 of [volume IV](https://collection.sciencemuseumgroup.org.uk/documents/aa110069622) is a different reference. A drawing number in a notebook needs a match by title, date and mechanism before using a modern catalogue number. The table cams in [P/168](https://collection.sciencemuseumgroup.org.uk/documents/aa110000440) and selectors in [P/194](https://collection.sciencemuseumgroup.org.uk/documents/aa110000466) belong to 1859 and 1866 respectively.
+
+### Which multiple should be lifted?
+
+[Notebook leaves, timing sheets and drawings in date order](../readings/codex/selector/reading.md). Page 54 of Sketch Book III leads through pp. 57–59 to two distinct uses of a lifter. Multiplication looks for one zero after a common movement. In division several lifters can act, then the wires leave only the highest qualifying multiple. Look for the June 1838 additions below the July 1837 entry and follow the continuation from p. 243 through p. 246. Drawing 68 and the May 1840 timing sheets belong to different stages.
+
+For 515 and 516 divided by 129, a test of the first two places in four sees 05 in both dividends and in the fourth multiple. The full subtraction must distinguish them. The 1838 formula on the fourth view of F/075/1 charges twenty extra time units for each run-up caused by a trial too large. A test of 47 against the fourth multiple of 12 has to force that choice. With both places visible the selector can already see that 48 is too large.
 
 ## Coverage of the literature
 

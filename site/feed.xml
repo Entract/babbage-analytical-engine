@@ -4,8 +4,43 @@
 <id>https://guyentract.com/analytical-engine/work</id>
 <link href="https://guyentract.com/analytical-engine/work"/>
 <link rel="self" type="application/atom+xml" href="https://guyentract.com/analytical-engine/feed.xml"/>
-<updated>2026-12-28T07:07:00Z</updated>
+<updated>2026-12-28T14:53:00Z</updated>
 <author><name>Guy Entract</name></author>
+<entry>
+<title>One wire gets through</title>
+<id>https://guyentract.com/analytical-engine/work#wires</id>
+<link href="https://guyentract.com/analytical-engine/work#wires"/>
+<updated>2026-12-28T14:53:00Z</updated>
+<content type="html">&lt;p&gt;In one of Babbage’s divisions the engine has to choose how many lots of 4,321 to take from 28,344. Our reading of his later mechanism starts four plates moving. Three wires are pushed aside and only the sixth station finishes the stroke. &lt;a href="https://guyentract.com/analytical-engine/divide"&gt;Watch it happen&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Now take the pin off the fifth. Even though its own wire has been moved out of the way, that pin had a job to do. Without it, the fourth drive can get through as well. A different failure leaves a single, convincing wrong answer.&lt;/p&gt;
+&lt;p&gt;The selector works by contact. Software sets up the shafts, chooses the side for the sign of the number and does the arithmetic around the experiment. &lt;a href="https://guyentract.com/analytical-engine/notes#dividing"&gt;Which parts do what?&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Two extra turns</title>
+<id>https://guyentract.com/analytical-engine/work#read75</id>
+<link href="https://guyentract.com/analytical-engine/work#read75"/>
+<updated>2026-12-28T14:43:00Z</updated>
+<content type="html">&lt;p&gt;The first dividend on &lt;a href="https://guyentract.com/analytical-engine/turns"&gt;Notation 75&lt;/a&gt; looked to us as though it might begin 873 or 875. Each would give a plausible answer. Only one gives two extra turns just where Babbage marked them.&lt;/p&gt;
+&lt;p&gt;On the second sheet the dividend goes the other way during alignment. The result ends in a zero. The quotient has to move while the remainder stands still. Move both and the quotient looks perfect, but the remainder is ten times too large.&lt;/p&gt;
+&lt;p&gt;One small pair on the first sheet still looks like 06 where our reading predicts 36. &lt;a href="https://guyentract.com/analytical-engine/turns#clue"&gt;We’ve kept the discrepancy&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>When four becomes three</title>
+<id>https://guyentract.com/analytical-engine/work#one-more</id>
+<link href="https://guyentract.com/analytical-engine/work#one-more"/>
+<updated>2026-12-28T14:28:00Z</updated>
+<content type="html">&lt;p&gt;We gave our early selector 515 and 516, both to be divided by 129. The two digits it sees are identical. In both cases it chooses four lots. Only one subtraction crosses zero.&lt;/p&gt;
+&lt;p&gt;We tried every number from 0 to 1,289 on the wheels, then repeated the test with smaller movements in a different order. The same 405 needed a correction. That count belongs to this one table. &lt;a href="https://guyentract.com/analytical-engine/selector#lab"&gt;Choose another number and run the test&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Three ways round a corner</title>
+<id>https://guyentract.com/analytical-engine/work#cams</id>
+<link href="https://guyentract.com/analytical-engine/work#cams"/>
+<updated>2026-12-28T14:02:00Z</updated>
+<content type="html">&lt;p&gt;A cam turns a wire into position. Our first cut gave the roller a bend it couldn’t follow. We can make the roller smaller, allow twice the movement or separate two wires. The last choice makes a gentler slope but needs more room in the frame. &lt;a href="https://guyentract.com/analytical-engine/divide#cutaway"&gt;Turn the cams&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;All three versions agree on the 56 choices that form three July quotients. We still have an unexplained mark beyond the last digit of the third example. A &lt;a href="https://guyentract.com/analytical-engine/divide?case=dec#working"&gt;December calculation&lt;/a&gt; gives another puzzle. Agreement on a final answer alone is too weak a test.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/evidence"&gt;Follow the papers&lt;/a&gt; from a note on a drawing to the changes in the sketch book, or see why a sheet we were looking for turned up under a neighbouring number.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Two days and a change of mind</title>
 <id>https://guyentract.com/analytical-engine/work#register</id>

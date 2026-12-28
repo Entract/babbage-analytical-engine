@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One wire gets through · The Analytical Engine</title>
+<meta name="description" content="Try a reconstruction of Babbage’s selector. Watch the wires compete, pull out a pin and follow two ways of dividing from his papers of 1840.">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/divide">
+<meta name="theme-color" content="#e9e9e2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/choosing-six.png">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/old-standard-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/old-standard-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/divide.css">
+<script type="module" src="js/divide.js"></script>
+</head>
+<body>
+<a class="skip" href="#experiment">Skip to the experiment</a>
+<header><a href="./" class="name">The Analytical Engine</a>
+<nav aria-label="Pages"><a href="drawings.html">Drawings</a><a href="multiply.html">Machines</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="archive.html">Archive</a></nav></header>
+<main>
+  <div class="opening">
+    <div><p class="rubric">A trial in division &ensp;·&ensp; 1840</p>
+    <h1>One wire gets through</h1></div>
+    <p id="lead">How does a machine choose six lots of 4321? Four wires begin to rise. The trick is in the first part of the lift.</p>
+  </div>
+  <noscript><p>Four of the nine multiples answer the call. Each moves the wire of its lower neighbour out of line before it can take the load. Only the sixth wire goes through. The notes below explain our reconstruction. Enable JavaScript for the moving parts.</p></noscript>
+  <p id="status" role="status">Setting the nine multiples…</p>
+  <div id="experiment" hidden>
+    <div class="experiment">
+      <figure class="section">
+        <div class="fig-head">
+          <h2 id="plateTitle">The nine multiples</h2>
+          <a href="#cutaway">See the cams <span aria-hidden="true">↓</span></a>
+        </div>
+        <svg id="bank" role="img" aria-labelledby="picture" viewBox="0 0 990 405">
+          <title id="picture">The nine wires at rest</title>
+        </svg>
+        <figcaption class="key">
+          <span><i></i>First to rise <b id="active"></b></span>
+          <span><i></i>Taking the load <b id="through"></b></span>
+        </figcaption>
+        <div class="run">
+          <button type="button" class="main" id="play"><span aria-hidden="true">▶</span> Play lift</button>
+          <div class="timeline">
+            <label for="height" class="offpaper">Height of the lift, in drawing units</label>
+            <input id="height" type="range" min="0" max="30" step=".1" value="30">
+            <div class="beats" aria-label="Jump to a moment in the lift">
+              <button data-z="0">Rest</button><button data-z="6">Rise</button>
+              <button data-z="14">Break</button><button data-z="30">Engage</button>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <section class="page" aria-label="Choose a calculation">
+        <div class="control">
+          <label for="example" class="offpaper">Working example</label>
+          <select id="example">
+            <option value="13">13 July 1840 · 4321</option>
+            <option value="14">14 July 1840 · 563</option>
+            <option value="18">18 July 1840 · 987</option>
+            <option value="dec">16 December · 4321</option>
+            <option value="209">Our test · 209 ÷ 11</option>
+            <option value="500">Our test · 500 ÷ 80</option>
+            <option value="mine" hidden>Your division</option>
+          </select>
+        </div>
+        <div class="navigation">
+          <button id="prev" aria-label="Previous quotient place">←</button>
+          <span id="place"></span>
+          <button id="next" aria-label="Next quotient place">→</button>
+        </div>
+        <div class="live" id="liveText" aria-live="polite" aria-atomic="true">
+          <div class="digits" id="digits"></div>
+          <h2 id="phase"></h2>
+          <p id="explain"></p>
+          <p class="equation" id="math"></p>
+        </div>
+        <div class="control">
+          <span id="faultTitle" class="rubric">Try a broken connection</span>
+          <div class="fault" id="fault" role="group" aria-labelledby="faultTitle"></div>
+        </div>
+      </section>
+    </div>
+    <p class="caption"><em>Fig. 1.</em> A section opened out for clarity. Each dial shows the first two figures of a multiple. The fine lines trace the action on the next lower wire. The cam and wire contacts are calculated. The program turns the shafts, gives the lift and does the arithmetic.</p>
+    <nav class="tabs" aria-label="On this page">
+      <a href="#paths">Why these wires?</a><a href="#working">Follow the figures</a><a href="#own">Try your numbers</a><a href="#cutaway">Look inside</a><a href="#sources">Read the evidence</a>
+    </nav>
+
+    <details id="paths">
+      <summary>Why do some wires rise while others stay still?</summary>
+      <div class="two inside">
+        <div>
+          <p>Each station stands for a multiple of the divisor. Its dial shows just the first two figures. At the second place on 13 July, 6 × 4321 gives 25926. Its dial reads 25.</p>
+          <p id="groups"></p><p id="outcome"></p>
+          <p class="caption">These are the paths at full lift, with any fault you have chosen. Choose a station in the table to look inside it.</p>
+        </div>
+        <div class="paths">
+          <table>
+            <thead><tr><th>Station</th><th>Pair</th><th>Lift</th><th>Moved aside by</th><th>Drive</th></tr></thead>
+            <tbody id="routes"></tbody>
+          </table>
+          <p class="caption">The short finger needs both halves of a wire to meet. The tall one can lift an upper wire directly. The movement that interrupts a neighbour is taken from the plate below the break.</p>
+        </div>
+      </div>
+    </details>
+    <section class="two" id="working" aria-labelledby="reading">
+      <div>
+        <p class="rubric">The working</p>
+        <h2 id="reading">A place at a time</h2>
+        <p id="question"></p>
+        <div class="control">
+          <label for="rule">After crossing zero</label>
+          <select id="rule">
+            <option value="july">Compare against 100</option>
+            <option value="nines">Turn up to nines</option>
+          </select>
+        </div>
+        <p id="method"></p>
+        <div class="equation-box">
+          <p id="result"></p>
+          <p id="verdict"></p>
+        </div>
+        <p id="mismatch"></p>
+        <button id="alternative" class="under"></button>
+      </div>
+      <div>
+        <div class="fig-head"><span class="rubric">Complete working</span><button class="under" id="current">Find this place</button></div>
+        <div class="ledger" tabindex="0" role="region" aria-label="Signed quotient choices by place">
+          <table>
+            <thead><tr><th scope="col">Place</th><th scope="col">Display</th><th scope="col">Pair</th><th scope="col">Trial</th><th scope="col" id="paperHead">On paper</th></tr></thead>
+            <tbody id="lines"></tbody>
+          </table>
+        </div>
+        <p class="caption" id="running"></p>
+        <p class="caption" id="instruction">Choose a place to see its lift. A minus sign means we add the multiple back. The calculation here keeps all connections intact.</p>
+        <div class="open-line">
+          <span id="paper"></span><button class="under" id="inspect">See this lift ↑</button>
+        </div>
+      </div>
+    </section>
+    <details id="turns">
+      <summary>Why a turn can pass without a new digit</summary>
+      <div class="two inside">
+        <div>
+          <p>In the September instructions for the first working, two sets of selectors take turns. One holds its comparison while the other can return to its starting position. A single set contains both a Number and a Complement side.</p>
+          <p>On turns 21 and 22 the engine transfers figures and steps up. Set 1 must keep the comparison ready through both. The fifteen places from this window take 345 timing units. Their speed in seconds is unknown.</p>
+          <p><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000797">Notation 167, sheet 1</a></p>
+        </div>
+        <div class="turn-dial">
+          <p class="rubric" id="turnNumber"></p>
+          <p id="turnText"></p>
+          <label class="offpaper" for="turn">Turn in the September window</label>
+          <input type="range" min="16" max="33" value="21" step="1" id="turn">
+          <div class="navigation"><button id="prior" aria-label="Previous turn">←</button><span id="holding"></span><button id="later" aria-label="Next turn">→</button></div>
+          <button class="under" id="showTurn"></button>
+        </div>
+      </div>
+    </details>
+    <section id="own" class="entry">
+      <div><h2>Try your numbers</h2><p>Use whole numbers. Give the divisor at least two figures.</p></div>
+      <form id="custom">
+        <label>Dividend<input name="dividend" inputmode="numeric" value="209" required maxlength="110"></label>
+        <span aria-hidden="true">÷</span>
+        <label>Divisor<input name="divisor" inputmode="numeric" value="11" required maxlength="55"></label>
+        <button class="main" type="submit">Divide</button>
+        <p id="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="underneath" id="cutaway" aria-labelledby="look">
+      <div class="partintro">
+        <div><p class="rubric">The moving parts</p><h2 id="look">Under the plate</h2></div>
+        <p>Turn the cams, then lift. Look closely at the wire ends or choose <em>Break</em> to see what the neighbouring station does.</p>
+      </div>
+      <div class="two reverse">
+        <div>
+          <div class="fig-head">
+            <div class="switch" aria-label="Part to see" role="group">
+              <button data-view="stack" aria-pressed="true">Assembly</button>
+              <button data-view="W">Tens</button>
+              <button data-view="D">Direct</button>
+              <button data-view="U">Units</button>
+              <button data-view="break">Break</button>
+            </div>
+            <button type="button" class="under" id="home">Reset view</button>
+          </div>
+          <div id="model">
+            <div id="fallback"></div>
+            <div id="stage" hidden></div>
+            <div class="labels" aria-hidden="true"></div>
+            <div class="zoom" hidden><button aria-label="Zoom out" id="minus">−</button><button aria-label="Zoom in" id="plus">+</button></div>
+          </div>
+          <div class="fig-head model-key">
+            <span id="direction">Plan view</span>
+            <div class="switch"><button type="button" class="under" id="closeup" hidden>Wire ends</button>
+              <button type="button" class="under" id="plan" hidden>Plan view</button></div>
+          </div>
+          <div class="run">
+            <button class="main" id="wind">Turn &amp; lift</button>
+            <div class="timeline">
+              <label class="offpaper" for="cycle">Rotate to the table position and lift</label>
+              <input id="cycle" type="range" min="0" max="100" step=".1" value="100">
+              <div class="beats"><button data-pos="0">Table zero</button><button data-pos="50">Lock</button><button data-pos="100">Lifted</button></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="control"><label for="which">Station to examine</label><select id="which"></select></div>
+          <div class="control"><label for="layout">Construction</label><select id="layout">
+            <option value="split">Separate wires · 9°</option>
+            <option value="compact">One wire · 9°</option>
+            <option value="twice">One wire · 18°</option>
+          </select></div>
+          <p id="breakText" hidden></p><p id="finding"></p><p id="shape"></p>
+          <dl id="gauges"></dl>
+          <button class="under" id="back">Return to the nine wires ↑</button>
+        </div>
+      </div>
+      <p class="caption"><em>Fig. 2.</em> The lifted side only. Pin tips and rocker swings follow our reading of the April plans. Cam profiles, roller positions, bent arms and spacing between levels are trial designs. The right-angle crank on the break is our way of clearing the adjacent stem. The cuts omit the second set, common drives, return springs and the other side. The two cuts meet at the plate. The test stops at a sliding hub. Lengths are coordinates on the drawings.</p>
+    </section>
+  </div>
+
+  <article id="sources">
+    <p class="rubric">Reading the papers</p>
+    <h2>What did Babbage draw?</h2>
+    <div class="columns">
+      <div><h3>Documented</h3>
+        <p>On 22 April 1840 Babbage drew parts of a selector for any of the nine multiples. Both <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000217">the plan</a> and <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000218">the elevation</a> carry a warning that the tens cams must change.</p>
+        <p>On page 58 of <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110001324">Sketch Book III</a>, an earlier lifter uses the beginning of its stroke to interrupt the next lower wire. Pages 317–322 and <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000779">Notation 161</a> explore the later choices.</p>
+        <p>We compare two readings. The table dated 12 December in Notation 161, view 12, fits a comparison against 100. In <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000821">the working of 16 December</a>, a single set turns up to nines. We test that idea with the same parts. The later page leaves a puzzle at place 22.</p>
+      </div>
+      <div><h3>Reconstructed</h3>
+        <p>A low pin pushes through two aligned wires. A taller pin can reach the upper wire directly. When several stations respond together, each can move the wire of its neighbour aside. We take that movement from below the break. This way even a station that loses its own connection can interrupt the next one.</p>
+        <p>In <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000788">the working of 18 July</a>, at 2990, a longer action could raise seven candidates. A shorter one raises only the seventh. Both choose 7. We use the shorter action here.</p>
+      </div>
+      <div><h3>Experimental</h3>
+        <p>Our first cam outline doubled back between figures. We could use a smaller roller, give it twice the angle per figure or separate two wires. The separate wires make a gentler cam but need more room. We moved two shafts outwards to clear the arms.</p>
+        <p>These are tests of a possible construction. In particular we supplied the final tooth coupling to measure how much useful lift remained. The drawings have yet to settle what the load should be.</p>
+      </div>
+    </div>
+    <p><a href="divide.html?case=209#working">Try 209 ÷ 11</a> to see why the comparison matters. <a href="divide.html?case=dec#working">See the puzzle on 16 December</a> or <a href="divide.html?case=18&amp;place=3#experiment">try the shorter action at 2990</a>.</p>
+    <p><a href="selector.html">Try the earlier selector</a>, then <a href="turns.html">see two corrections in Babbage’s own working</a>. The <a href="evidence.html#alterations">reading guide</a> follows the 1840 changes through the notebook.</p>
+    <p>Guy Entract directs the project. This trial was made with OpenAI Codex. <a href="https://github.com/Entract/babbage-analytical-engine">Open source and research notes</a>.</p>
+  </article>
+</main>
+<footer><a href="designs.html">The competing designs</a><a href="#experiment">Back to the experiment ↑</a></footer>
+</body>
+</html>

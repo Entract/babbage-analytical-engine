@@ -1,0 +1,370 @@
+{
+  "contactSettings": {
+    "oneFigureN": 39249,
+    "oneFigureC": 33642,
+    "extendedN": 39249,
+    "extendedC": 33642
+  },
+  "domains": [
+    {
+      "scale": 10,
+      "policy": "100-x",
+      "counts": {
+        "divisors": 90,
+        "bands": 9810,
+        "signedInputs": 98100,
+        "gatesCovered": 97650,
+        "overflowInputs": 100,
+        "unsafeDivisors": 6,
+        "unsafeFromPaddedStart": 6
+      },
+      "examples": [
+        {
+          "divisor": 11,
+          "dividend": "0209",
+          "last": {
+            "display": "989",
+            "partial": -11,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 11,
+            "quotient": "18"
+          }
+        },
+        {
+          "divisor": 12,
+          "dividend": "0108",
+          "last": {
+            "display": "988",
+            "partial": -12,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 12,
+            "quotient": "8"
+          }
+        },
+        {
+          "divisor": 13,
+          "dividend": "0117",
+          "last": {
+            "display": "987",
+            "partial": -13,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 13,
+            "quotient": "8"
+          }
+        }
+      ],
+      "unsafeButUnreachable": []
+    },
+    {
+      "scale": 10,
+      "policy": "99-x",
+      "counts": {
+        "divisors": 90,
+        "bands": 9810,
+        "signedInputs": 98100,
+        "gatesCovered": 98100,
+        "unsafeDivisors": 0,
+        "unsafeFromPaddedStart": 0
+      },
+      "examples": [],
+      "unsafeButUnreachable": []
+    },
+    {
+      "scale": 100,
+      "policy": "100-x",
+      "counts": {
+        "divisors": 900,
+        "bands": 99720,
+        "signedInputs": 9891000,
+        "gatesCovered": 9841500,
+        "overflowInputs": 11564,
+        "unsafeDivisors": 85,
+        "unsafeFromPaddedStart": 78
+      },
+      "examples": [
+        {
+          "divisor": 102,
+          "dividend": "06018",
+          "last": {
+            "display": "9898",
+            "partial": -102,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 102,
+            "quotient": "58"
+          }
+        },
+        {
+          "divisor": 103,
+          "dividend": "04017",
+          "last": {
+            "display": "9897",
+            "partial": -103,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 103,
+            "quotient": "38"
+          }
+        },
+        {
+          "divisor": 104,
+          "dividend": "03016",
+          "last": {
+            "display": "9896",
+            "partial": -104,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 104,
+            "quotient": "28"
+          }
+        }
+      ],
+      "unsafeButUnreachable": [
+        101,
+        181,
+        184,
+        185,
+        186,
+        187,
+        188
+      ]
+    },
+    {
+      "scale": 100,
+      "policy": "99-x",
+      "counts": {
+        "divisors": 900,
+        "bands": 99720,
+        "signedInputs": 9891000,
+        "gatesCovered": 9891000,
+        "unsafeDivisors": 0,
+        "unsafeFromPaddedStart": 0
+      },
+      "examples": [],
+      "unsafeButUnreachable": []
+    },
+    {
+      "scale": 1000,
+      "policy": "100-x",
+      "counts": {
+        "divisors": 9000,
+        "bands": 998820,
+        "signedInputs": 989910000,
+        "gatesCovered": 984915000,
+        "overflowInputs": 1177076,
+        "unsafeDivisors": 884,
+        "unsafeFromPaddedStart": 803
+      },
+      "examples": [
+        {
+          "divisor": 1012,
+          "dividend": "090068",
+          "last": {
+            "display": "98988",
+            "partial": -1012,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 1012,
+            "quotient": "88"
+          }
+        },
+        {
+          "divisor": 1013,
+          "dividend": "080027",
+          "last": {
+            "display": "98987",
+            "partial": -1013,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 1013,
+            "quotient": "78"
+          }
+        },
+        {
+          "divisor": 1014,
+          "dividend": "080106",
+          "last": {
+            "display": "98986",
+            "partial": -1014,
+            "pair": 2,
+            "first": null,
+            "digit": "-2",
+            "residual": 1014,
+            "quotient": "78"
+          }
+        }
+      ],
+      "unsafeButUnreachable": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1801,
+        1802,
+        1803,
+        1804,
+        1805,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1812,
+        1813,
+        1814,
+        1815,
+        1816,
+        1834,
+        1835,
+        1836,
+        1837,
+        1838,
+        1839,
+        1840,
+        1841,
+        1842,
+        1843,
+        1844,
+        1845,
+        1846,
+        1847,
+        1848,
+        1849,
+        1850,
+        1851,
+        1852,
+        1853,
+        1854,
+        1855,
+        1856,
+        1857,
+        1858,
+        1859,
+        1860,
+        1861,
+        1862,
+        1863,
+        1864,
+        1865,
+        1866,
+        1867,
+        1868,
+        1869,
+        1870,
+        1871,
+        1872,
+        1873,
+        1874,
+        1876,
+        1877,
+        1878,
+        1879,
+        1880,
+        1881,
+        1882,
+        1883,
+        1884,
+        1885,
+        1886,
+        1887,
+        1888
+      ]
+    },
+    {
+      "scale": 1000,
+      "policy": "99-x",
+      "counts": {
+        "divisors": 9000,
+        "bands": 998820,
+        "signedInputs": 989910000,
+        "gatesCovered": 989910000,
+        "unsafeDivisors": 0,
+        "unsafeFromPaddedStart": 0
+      },
+      "examples": [],
+      "unsafeButUnreachable": []
+    }
+  ],
+  "boundary": {
+    "100-x": {
+      "rows": [
+        {
+          "display": "020",
+          "partial": 20,
+          "pair": 2,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -2,
+          "quotient": "2"
+        },
+        {
+          "display": "989",
+          "partial": -11,
+          "pair": 2,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "-2",
+          "residual": 11,
+          "quotient": "18"
+        }
+      ],
+      "complete": false,
+      "violation": 2
+    },
+    "99-x": {
+      "rows": [
+        {
+          "display": "020",
+          "partial": 20,
+          "pair": 2,
+          "first": [
+            1,
+            2
+          ],
+          "digit": "+2",
+          "residual": -2,
+          "quotient": "2"
+        },
+        {
+          "display": "989",
+          "partial": -11,
+          "pair": 1,
+          "first": [
+            1
+          ],
+          "digit": "-1",
+          "residual": 0,
+          "quotient": "19"
+        }
+      ],
+      "complete": true,
+      "quotient": "19",
+      "remainder": 0,
+      "corrected": false
+    }
+  }
+}

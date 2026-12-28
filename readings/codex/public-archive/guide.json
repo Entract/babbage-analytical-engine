@@ -1,0 +1,211 @@
+{
+  "routes": [
+    {
+      "slug": "surprise",
+      "title": "Drawing 28 under number 27",
+      "note": "The photograph is filed one number earlier. Look for 28 at the upper left and “Superposition of Motion” beside the gear train. Both the heading and the upper right carry 16 March 1836. Compare the list and the subject index.",
+      "sources": [
+        ["A/027", 2, "Drawing 28"],
+        ["A/028", 0, "Record"],
+        ["R/002", 6, "Drawing list"],
+        ["R/009", 2, "Row 28"]
+      ]
+    },
+    {
+      "slug": "notebook",
+      "title": "Where is Volume I?",
+      "note": "Three entries in the subject list lead to different subjects in the notebook marked XIII. Check the history of division, then the heading for selection, then the superposition of motions. Together these help identify the volume used by the compiler.",
+      "sources": [
+        ["R/009", 2, "Rows 15, 25 and 28"],
+        ["S/1/13", 29, "Cover, marked XIII"],
+        ["S/1/13", 5, "Page 30"],
+        ["S/1/13", 78, "Page 87"],
+        ["S/1/13", 2, "Page 118"],
+        ["S/1/02", 60, "A later correction"]
+      ]
+    },
+    {
+      "slug": "changes",
+      "title": "Two dates on drawing 51",
+      "note": "Look at August in the Groupings column of the 1837 sheet, then June under Selectors and Registering on the 1838 sheet. Both say 51. The drawing itself explains why. Its lower left panel is dated 31 August 1837. The upper one is dated 19 June 1838.",
+      "sources": [
+        ["N/004", 1, "1837"],
+        ["N/005", 2, "1838"],
+        ["A/051", 1, "Both panels"]
+      ],
+      "compare": true
+    },
+    {
+      "slug": "early",
+      "title": "The two extra turns",
+      "note": "Start at turn 22 on the first sheet. Follow the head and the tail separately. At turns 26 and 35 the ordinary pair of turns gives way to three. On the second sheet look for the final zero and the note dispensing with turn 3.",
+      "sources": [
+        ["F/075/1", 1, "Notes b and d"],
+        ["F/075/1", 2, "Seven places"],
+        ["F/075/1", 4, "Revised timing"],
+        ["F/075/2", 2, "Four places"],
+        ["F/075/2", 3, "Step up R"],
+        ["F/074/2", 4, "Changes to the racks in multiplication"]
+      ]
+    },
+    {
+      "slug": "alterations",
+      "title": "Babbage corrects his own drawings",
+      "note": "The April drawings refer us to page 300 of Sketch Book III. Page 302 shows how a second set can act on the same wire. The objection about a tens wheel at 8 begins on page 317. Two alternatives follow on pages 318 and 319. Follow the proposed changes forward to the example of 80, then to the further idea dated January 1841.",
+      "sources": [
+        ["A/082", 1, "The plan"],
+        ["A/083", 1, "The elevation"],
+        ["S/1/03", 101, "Pages 300–301"],
+        ["S/1/03", 192, "Pages 302–303"],
+        ["S/1/03", 140, "Pages 304–305"],
+        ["S/1/03", 222, "Pages 306–307"],
+        ["S/1/03", 122, "Pages 308–309"],
+        ["S/1/03", 43, "Pages 310–311"],
+        ["S/1/03", 278, "Pages 312–313"],
+        ["S/1/03", 233, "Pages 314–315"],
+        ["S/1/03", 227, "Pages 316–317"],
+        ["S/1/03", 51, "Pages 318–319"],
+        ["S/1/03", 201, "Pages 320–321"],
+        ["S/1/03", 145, "Pages 322–323"],
+        ["S/1/03", 85, "Pages 324–325"]
+      ]
+    },
+    {
+      "slug": "later",
+      "title": "One division tried several ways",
+      "note": "Follow 04321 through the cases of July 1840. The note beside the first worked example leads to the turns on the September sheet. Its columns 41–44 show two sets, each with a number and a complement side. The December case tries a single set and tells us what to do if the remainder is negative.",
+      "sources": [
+        ["F/162", 2, "Three ways through"],
+        ["F/163/1", 2, "How to read the arrows"],
+        ["F/163/1", 3, "13 July"],
+        ["F/163/2", 2, "14 July, divisor 0563"],
+        ["F/163/3", 2, "18 July, divisor 0987"],
+        ["F/167/1", 1, "Turn numbers"],
+        ["F/167/1", 4, "Two sets"],
+        ["F/167/1", 2, "Barrel instructions"],
+        ["F/178", 2, "A single set"],
+        ["F/178", 1, "The final correction"]
+      ]
+    },
+    {
+      "slug": "awaited",
+      "title": "Two drawings we are waiting for",
+      "note": "Find drawing 42 below the long entry for 41 on the left. The index says December 1836. The museum links 18 March 1837 to a note about the great bevel wheel. On the right, drawing 53 gives the centres for arrangement 14 on 4 October 1837. The actual drawings should tell us more about the dates, alterations and locks.",
+      "sources": [
+        ["R/001", 15, "Index, both entries"],
+        ["R/005", 3, "Second list"],
+        ["A/042", 0, "Sketch 13"],
+        ["A/053", 0, "Centres for Sketch 14"]
+      ]
+    },
+    {
+      "slug": "apparatus",
+      "title": "The selecting apparatus",
+      "note": "In the second list of designs, row 25 connects drawings 24 and 50 with notation 11. The catalogue for drawing 24 also points to sheet 12. Open page 87 in the notebook catalogued as XIII. The faint heading at the top identifies the selecting apparatus. Compare the history of division on page 30 of that notebook.",
+      "sources": [
+        ["R/008", 2, "First list"],
+        ["R/009", 2, "Row 25"],
+        ["S/1/13", 78, "I, page 87"],
+        ["A/024", 1, "1835"],
+        ["A/050", 1, "1837"],
+        ["F/011", 1, "Notation"],
+        ["F/012", 5, "Continuation"],
+        ["S/1/03", 1, "Page 19"],
+        ["S/1/03", 166, "Page 54"]
+      ]
+    },
+    {
+      "slug": "counting",
+      "title": "The registering apparatus",
+      "note": "Row 24 of the duplicate has a blank in the drawing column. It points to pages 44 and 179 of Sketch Book III. Turn to page 44 and follow the writing across the fold. At the top of page 45 it points directly to drawing 51. The date when that reference was added remains open.",
+      "sources": [
+        ["R/009", 2, "Row 24"],
+        ["S/1/03", 99, "Pages 44–45"],
+        ["S/1/03", 159, "Page 179"],
+        ["N/005", 2, "June entry"],
+        ["R/003", 2, "Subject index"]
+      ]
+    },
+    {
+      "slug": "references",
+      "title": "Other pages in Sketch Book III",
+      "note": "Row 6 of the duplicate sends us to page 229 for cards. Look for the prism on the facing page and the note about units per minute on the right. Row 18 sends us to page 82 for the general plan. Row 22 gives page 37 for the spiral axes.",
+      "sources": [
+        ["R/009", 2, "Subject list"],
+        ["S/1/03", 198, "Pages 228–229"],
+        ["S/1/03", 19, "Pages 82–83"],
+        ["S/1/03", 3, "Pages 36–37"]
+      ]
+    },
+    {
+      "slug": "numbers",
+      "title": "One number, two notations",
+      "note": "Row 10 in the duplicate gives 33 for the vertical chain. The museum groups 33 and 33× under a single number. The carriage table is in view 5. Views 2, 3 and 4 belong to the separate notation marked 33× in the file names. The list of sheet sizes gives each its own line.",
+      "sources": [
+        ["R/009", 2, "Row 10"],
+        ["F/033", 5, "Carriage"],
+        ["F/033", 4, "33×"],
+        ["R/013", 7, "Separate lines"]
+      ]
+    },
+    {
+      "slug": "sizes",
+      "title": "How much paper?",
+      "note": "Read the heading on the cover before using the table. The compiler counts notation sheets in ordinary and large sizes. Nos. 11 and 12 each count as one ordinary sheet. Some other numbers have halves or a separate × mark. These entries cannot supply dimensions of machine parts.",
+      "sources": [
+        ["R/013", 5, "Cover"],
+        ["R/013", 7, "Nos. 1–52"]
+      ]
+    }
+  ],
+  "dates": {
+    "A/005": [
+      "1834-12-09",
+      "29 December 1834, view 1. The design date appears above the centre and again on the left. The sheet also refers to other dates for earlier and later work."
+    ],
+    "A/012": [
+      "1835-05-16",
+      "16 May 1835, view 1. The top right and lower left agree. See also R/001 view 16 and the last line of F/012 view 4. The museum’s live page gives 16 May."
+    ],
+    "A/025": [
+      "1834-11-24",
+      "24 November 1835, view 1. Look at the upper right and the label inside the circle. R/001 view 16 places figure 1 in November 1835."
+    ],
+    "A/158": [
+      "1847-04-14",
+      "14 May 1847, view 1. The date sits in the framed title near the top. The drawing is for the Difference Engine and is marked superseded at the upper left."
+    ],
+    "D/005": [
+      "1857-10-14",
+      "14 December 1857, view 1. The pencil date beneath the upper right heading appears to read Dec. This is a tentative reading. Check against a sharper image."
+    ],
+    "F/022": [
+      "1836-01-12",
+      "13 January 1836, view 2. The heading on the cover gives 13 January. View 3 shows the ruled notation."
+    ],
+    "F/116/1": [
+      "1839-07-02",
+      "9 July 1839, view 2. The date is below the reference to cases 1 and 2. At the top right the writer identifies this as the first of five sheets."
+    ],
+    "F/147": [
+      "1839-09-08",
+      "28 September 1839, view 3. Look under the title for division. The note about 148 at the top left is separate."
+    ],
+    "F/226": [
+      "1842-03-21",
+      "31 March 1842, view 3. The date appears beneath the altered title. Views 1 and 4 show the same three notes. The first file name suggests F/022, but the photographed text concerns multiplication and operation cards. Keep both exposures here."
+    ],
+    "L/018": [
+      "1842-08-09",
+      "9 August 1841, view 3. The date appears above the formulae. The 1838 entry at the upper right refers to a different notation from which this was copied."
+    ],
+    "T/001/3": [
+      "1857-11-11",
+      "11 September 1857, view 1. The very faint date at the top left appears to read Sep. Treat this as tentative. The sheet is numbered 14 at the opposite corner."
+    ],
+    "T/001/6": [
+      "1857-11-20",
+      "20 September 1857, view 1. The top right includes the weekday, Sunday, and the abbreviation Sep. The number 6 is immediately below."
+    ]
+  }
+}

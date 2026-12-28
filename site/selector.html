@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One too many · The Analytical Engine</title>
+<meta name="description" content="A pair of trials in division. See why Babbage’s selector can choose one too many and how the wheels could put it right.">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/selector">
+<meta name="theme-color" content="#e9e9e2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/choice-of-four.png">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/old-standard-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/selector.css">
+<script type="module" src="js/selector.js"></script>
+<script type="module" src="js/selector-lab.js"></script>
+</head>
+<body>
+<a class="skip" href="#example">Skip to the experiment</a>
+<header><a href="./" class="name">The Analytical Engine</a>
+<nav aria-label="Pages"><a href="drawings.html">Drawings</a><a href="multiply.html">Machines</a><a href="work.html">Work</a><a href="notes.html">Notes</a><a href="archive.html">Archive</a></nav></header>
+<main>
+  <div class="opening">
+    <div><p class="rubric">A trial in division &ensp;·&ensp; 1837–38</p><h1>One too many</h1></div>
+    <p>How many lots of 129 fit into 515? The engine tries four. Change 515 to 516 and watch why it makes the same choice.</p>
+  </div>
+  <noscript><p>Four lots make 516. When the dividend is 515, the subtraction passes zero. Adding 129 back leaves 128. Three lots fit. Enable JavaScript to step through both trials.</p></noscript>
+  <section id="example" aria-label="Two trials in division" hidden>
+    <div class="drawing">
+      <div class="tools">
+        <div class="choice" role="group" aria-label="Dividend"><button id="a" aria-pressed="true">515</button><button id="b" aria-pressed="false">516</button> <span>÷ 129</span></div>
+        <span class="rubric">The nine multiples</span>
+      </div>
+      <svg id="bank" role="img" aria-labelledby="picture" viewBox="0 0 720 317"><title id="picture">The lifters</title><g id="parts"></g></svg>
+      <div class="legend"><span>Pairs above · full numbers below</span><strong id="lift"></strong></div>
+      <dl class="strip">
+        <div><dt>Wheels</dt><dd id="wheels"></dd></div>
+        <div><dt>Counter 4</dt><dd id="station"></dd></div>
+        <div><dt>Receiver</dt><dd id="receive"></dd></div>
+        <div><dt>Quotient</dt><dd id="digit"></dd></div>
+      </dl>
+      <div class="signal">
+        <svg viewBox="0 0 42 46" width="42" height="46" aria-hidden="true">
+          <path d="M1 22H41 M1 26H41" stroke="#90a5b3"/>
+          <path id="pin" d="M17 36V14H14V10H28V14H25V36Z" fill="#ffda8b" stroke="#253644"/>
+          <path d="M12 19h18v8H12Z" stroke="#cedae2" fill="#253644"/>
+        </svg>
+        <span>Last wire on subtraction</span><strong id="height"></strong>
+      </div>
+    </div>
+    <div class="reading">
+      <div class="steps" role="group" aria-label="Jump to a step">
+        <button>Compare</button><button>Lift</button><button>Subtract</button><button>Correct</button><button>Reset</button>
+      </div>
+      <div aria-live="polite" aria-atomic="true" id="caption">
+        <p class="rubric" id="moment"></p>
+        <h2 id="stage"></h2>
+        <p id="why"></p><p id="equation"></p>
+      </div>
+      <div class="turns"><button id="back">← Back</button><button class="main" id="advance">Next step →</button></div>
+      <p class="rubric" id="faultLabel">Try a broken connection</p>
+      <div class="faults" role="group" aria-labelledby="faultLabel">
+        <button data-fault="sound" aria-pressed="true">Intact</button>
+        <button data-fault="broken" aria-pressed="false">Keep wire 3</button>
+        <button data-fault="late" aria-pressed="false">Miss the reversal</button>
+        <button data-fault="uncoupled" aria-pressed="false">Free counter 4</button>
+      </div>
+    </div>
+  </section>
+  <p class="credit"><b>Fig. 1.</b> A diagram of two recorded trials. The table wheels, the subtraction and the last wire use contact. The lifters and counters move in logical steps. We supply the links between trains of wheels. The diagram keeps the choice visible as you follow the count. The last wire shows its peak in our carriage, in inches. The turn labels refer to the count. We show the add-back beside the reversal. Its exact timing is open. <a href="#lab" id="tryIt" hidden>Run a fresh trial ↓</a></p>
+  <section class="paper lab" id="lab" hidden aria-labelledby="runTitle">
+    <div>
+      <p class="rubric">A fresh trial</p><h2 id="runTitle">Turn the wheels yourself</h2>
+      <p>Give the engine any whole number from 0 to 1289. Above that the quotient needs a second digit. Each run uses intact connections.</p>
+      <form id="trial">
+        <label for="amount">Dividend</label>
+        <div class="controls">
+          <input id="amount" type="text" inputmode="numeric" name="amount" value="600" maxlength="5" autocomplete="off" required>
+          <span>÷ 129</span>
+          <button type="submit" class="main" id="run">Run</button>
+        </div>
+      </form>
+      <div class="try"><span>Try</span><button data-try="515">515</button><button data-try="516">516</button>
+        <button data-try="999">999</button><button data-try="1289">1289</button>
+      </div>
+      <p id="progress" role="status">The first run also makes the nine multiples.</p>
+    </div>
+    <div class="result" id="desk">
+      <div id="ready">
+        <h3>What drives this trial?</h3>
+        <p>On your device the wheel model makes the table by addition. The selector reads the first two places. The chosen train turns the carriage. The last wire on that carriage tells us if the subtraction passed zero.</p>
+        <p>The computer supplies the settings, the links between machines and the counting sequence. It checks the answer independently at the end. You can compare the readings with the recorded trials above.</p>
+      </div>
+      <div id="report" hidden>
+        <p class="rubric" id="record"></p>
+        <h3 id="answer"></h3>
+        <dl id="observations"></dl>
+        <p id="account"></p>
+        <p id="audit"></p>
+      </div>
+    </div>
+  </section>
+  <details id="tails" hidden>
+    <summary>Why did 405 of the 1,290 trials need correcting?</summary>
+    <div class="excess">
+      <div>
+        <p>Four lots make 516. The selector sees only 05. So it begins to try four as early as 500, sixteen numbers too soon. The two hidden figures, 16, tell us how many trials will go too far.</p>
+        <p>We ran every dividend from 0 to 1289 through the wheel model. Each correction fell in one of these nine intervals. The widths add to 405. Choose a row to try its first number.</p>
+        <p>These are counts for this divisor and this test. A different divisor changes all nine intervals. A calculation with many places may visit only a few of these numbers.</p>
+        <p><a href="https://github.com/Entract/babbage-analytical-engine/blob/main/readings/codex/selector/correction.md">How to predict the count for other divisors</a></p>
+      </div>
+      <table>
+        <thead><tr><th>Lots</th><th>Multiple</th><th>Too soon</th><th>Count</th></tr></thead>
+        <tbody id="ranges"></tbody>
+        <tfoot><tr><td colspan="3">Total corrections</td><td>405</td></tr></tfoot>
+      </table>
+    </div>
+  </details>
+  <section class="paper" id="proof">
+    <div><p class="rubric">Three ways to go wrong</p><h2>Why interrupt a wire?</h2></div>
+    <div>
+      <p>On page 58 of <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110001324">Sketch Book III</a>, Babbage describes a difficulty. When four multiples could fit, the smaller three can respond as well. If each lifter interrupts the wire of its lower neighbour early enough, only the highest can finish rising. Leave wire 3 in line, and both 3 and 4 can rise.</p>
+      <p>Page 179 gives the correction a deadline. The count must change during the turn in which the dividend goes through zero. The receiving wheel goes back to zero on the following turn. The two counter faults use 515. Miss the reversal altogether and the answer is wrong. Disconnect just the fourth counter on the way back and the answer is right, but the next operation starts with a damaged table.</p>
+      <p><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000609">A timing sheet</a> goes further. In the revised formula of 9 August 1838, each excessive trial costs twenty extra units of time. We have yet to show that a model with the actual gears can keep to it. <a href="turns.html">See which two turns correct a division on Babbage’s own sheet</a>.</p>
+    </div>
+  </section>
+  <section class="paper">
+    <div><p class="rubric">From one place to many</p><h2>Why is one step enough?</h2></div>
+    <div>
+      <p>Hiding the last two figures puts 500 and 599 in the same group. Two numbers in that group can differ by at most 99. A divisor of 129 is larger than that. If the trial goes too far, bringing back one divisor is enough.</p>
+      <p>We checked the selection rule on 4,995,000 choices. Of those, 398,835 went too far. With wheels in contact the original tests covered 47 single places and 16 complete divisions. In one, 515,516 divided by 129 gave 3,996 with 32 left over.</p>
+      <p>The <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000184">lifters of 1837</a>, the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000203">arrangement of 1838</a> and the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000779">1840 sequence</a> belong to different stages. The two drawings and the notebook give us parts of this proposal. We chose the dividends, the alignment and the reversible counter connection for this test.</p>
+      <p>In another method, the next trial can start with a negative balance. <a href="divide.html">Follow a division from 1840</a> to see why Babbage might allow that to happen.</p>
+      <p><a href="https://github.com/Entract/babbage-analytical-engine/blob/main/readings/codex/selector/reading.md">Follow the manuscript references</a> &nbsp;·&nbsp; <a href="https://github.com/Entract/babbage-analytical-engine/tree/main/machines/selector">Repeat the tests</a></p>
+    </div>
+  </section>
+</main>
+<footer><a href="designs.html">The competing designs</a><a href="#example">Try the other number ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{
+  "collection": "Science Museum Group, Charles Babbage papers. Photographic order in the 9 April 2025 export, counting from one.",
+  "sha256": {
+    "F-075-1_1": "6b2a04018599bd04b3f4b8f735788580d4f082a97104831809104a5388987938",
+    "F-075-1_2": "52ad05d31c509ea4a0fb732e225ac984eca85dc26cd7d2f436f32c386db52f89",
+    "F-075-1_3": "858a5524bd60d21132df083c9f083ac6d6fb17a231029afccf37750f124b9e19",
+    "F-075-1_4": "d55271a7533849f17d58ceab3afb496b69d6c295a343cd595d4db2c17f06adf7",
+    "F-075-2_1": "9e6376399329a06cdb9bbe6f412555e4577d90b561fb3e9bd539bf8cb767bef1",
+    "F-075-2_2": "8eacc50db81d8194908cf6ae6c6ac770d1f6f60c8a17b76b9ce8bc1fe37e7a17",
+    "F-075-2_3": "d29d8bf801eae5ecaa64239b5c7f91ba51b2e8db97e13c06b9f270b0f49e84d4"
+  },
+  "normalisation": "Figures joined across line breaks. After the last nonzero tail reading on sheet 1, cleared or carried-through zeros are expanded. The second head is limited to the opening seven figures before &c. The dial is read one turn before subtraction. Counter advances are read on subtraction. Setup and close record the surviving turn labels by duration.",
+  "columns": [
+    "subtract",
+    "head",
+    "tail",
+    "dial",
+    "multiple",
+    "after",
+    "extra",
+    "repair",
+    "register",
+    "quotient",
+    "counter"
+  ],
+  "formulas": [
+    {
+      "twenty": 15,
+      "fifteen": 5
+    },
+    {
+      "twenty": 15,
+      "fifteen": 4
+    },
+    {
+      "twenty": 16,
+      "fifteen": 3,
+      "date": "1838-08-09"
+    }
+  ],
+  "sheets": [
+    {
+      "ref": "BAB/F/075/1",
+      "record": "aa110000609",
+      "date": "1837-12-09",
+      "title": 1,
+      "working": 2,
+      "calculation": [3, 4],
+      "problem": {
+        "R": "87309.343",
+        "P": "46.000",
+        "head": 8,
+        "tail": 8,
+        "omit": 0,
+        "places": 8
+      },
+      "counter": 93,
+      "signed": -7,
+      "step": -4,
+      "setup": {
+        "twenty": [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+        "fifteen": [3, 17, 18, 19, 20, 21, 22]
+      },
+      "close": {
+        "twenty": [39],
+        "fifteen": [41]
+      },
+      "labels": [
+        "Turn 1 omitted. See note d.",
+        "Turn 8 at the foot. A second 15 struck out.",
+        "39 changed from 15 to 20 units. 40 struck out."
+      ],
+      "rows": [
+        [23, "00087309", "34300000", "08", 1, "00041309", null, null, 24, "00000001", 94],
+        [25, "00413093", "43000000", "41", 9, "99999093", 26, "00045093", 27, "00000018", 95],
+        [28, "00450934", "30000000", "45", 9, "00036934", null, null, 29, "00000189", 96],
+        [30, "00369343", "00000000", "06", 8, "00001343", null, null, 31, "00001898", 97],
+        [32, "00013430", "00000000", "01", 0, "00013430", null, null, 33, "00018980", 98],
+        [34, "00134300", "00000000", "13", 3, "99996300", 35, "00042300", 36, "00189802", 99],
+        [37, "00423000", "00000000", "42", 9, "00009000", null, null, 38, "01898029", 0]
+      ],
+      "uncertain": [
+        {
+          "turn": 29,
+          "field": "dial",
+          "visible": "06",
+          "alternate": "36",
+          "reason": "The small group resembles 06. It is preceded by 0036 9343 in the working. The instruction on the next line gives P times 8."
+        }
+      ],
+      "alternate": {
+        "R": "87509.343"
+      },
+      "cycles": {
+        "twenty": [23, 25, 26, 28, 30, 32, 34, 35, 37],
+        "fifteen": [24, 27, 29, 31, 33, 36, 38]
+      }
+    },
+    {
+      "ref": "BAB/F/075/2",
+      "record": "aa110000610",
+      "date": "1837-12-13",
+      "title": 3,
+      "working": 2,
+      "calculation": [1],
+      "problem": {
+        "R": "9.85260000",
+        "P": "120000.00000000",
+        "head": 7,
+        "tail": 8,
+        "omit": 8,
+        "places": 10
+      },
+      "counter": 96,
+      "signed": -4,
+      "step": 4,
+      "setup": {
+        "twenty": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+        "fifteen": [17, 18, 19, 20, 21, 22]
+      },
+      "close": {
+        "twenty": [31],
+        "fifteen": [33]
+      },
+      "labels": [
+        "Turn 3 struck out, with a note below.",
+        "Turn 8 at the foot. A second 15 struck out.",
+        "31 changed to 20 units. 32 struck out."
+      ],
+      "rows": [
+        [23, "0985260", null, "09", 8, "0025260", null, null, 24, "0000000008", 97],
+        [25, "0252600", null, "02", 2, "0012600", null, null, 26, "0000000082", 98],
+        [27, "0126000", null, "01", 1, "0006000", null, null, 28, "0000000821", 99],
+        [29, "0060000", null, "00", 0, "0060000", null, null, 30, "0000008210", 0]
+      ],
+      "uncertain": [],
+      "alternate": {
+        "P": "12000.00000000"
+      },
+      "cycles": {
+        "twenty": [23, 25, 27, 29],
+        "fifteen": [24, 26, 28, 30]
+      }
+    }
+  ]
+}

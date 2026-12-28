@@ -1,0 +1,2145 @@
+{
+  "logic": {
+    "fourDigitSequences": 10000,
+    "choices": 4995000,
+    "over": 398835,
+    "withoutHighOverride": {
+      "dividend": 1000,
+      "divisor": 109,
+      "selected": 0,
+      "expected": 9
+    }
+  },
+  "sequences": [
+    {
+      "a": 10879,
+      "b": 23,
+      "q": "473",
+      "r": "0",
+      "strokes": [
+        [
+          3,
+          0,
+          false,
+          0,
+          10879
+        ],
+        [
+          2,
+          4,
+          false,
+          4,
+          1679
+        ],
+        [
+          1,
+          7,
+          false,
+          7,
+          69
+        ],
+        [
+          0,
+          3,
+          false,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 100,
+      "b": 33,
+      "q": "3",
+      "r": "1",
+      "strokes": [
+        [
+          1,
+          0,
+          false,
+          0,
+          100
+        ],
+        [
+          0,
+          3,
+          false,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "a": 0,
+      "b": 13,
+      "q": "0",
+      "r": "0",
+      "strokes": [
+        [
+          0,
+          0,
+          false,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 9999,
+      "b": 100,
+      "q": "99",
+      "r": "99",
+      "strokes": [
+        [
+          1,
+          9,
+          false,
+          9,
+          999
+        ],
+        [
+          0,
+          9,
+          false,
+          9,
+          99
+        ]
+      ]
+    },
+    {
+      "a": 90090,
+      "b": 10,
+      "q": "9009",
+      "r": "0",
+      "strokes": [
+        [
+          3,
+          9,
+          false,
+          9,
+          90
+        ],
+        [
+          2,
+          0,
+          false,
+          0,
+          90
+        ],
+        [
+          1,
+          0,
+          false,
+          0,
+          90
+        ],
+        [
+          0,
+          9,
+          false,
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 1234,
+      "b": 129,
+      "q": "9",
+      "r": "73",
+      "strokes": [
+        [
+          1,
+          1,
+          true,
+          0,
+          1234
+        ],
+        [
+          0,
+          9,
+          false,
+          9,
+          73
+        ]
+      ]
+    },
+    {
+      "a": 515516,
+      "b": 129,
+      "q": "3996",
+      "r": "32",
+      "strokes": [
+        [
+          3,
+          4,
+          true,
+          3,
+          128516
+        ],
+        [
+          2,
+          9,
+          false,
+          9,
+          12416
+        ],
+        [
+          1,
+          9,
+          false,
+          9,
+          806
+        ],
+        [
+          0,
+          6,
+          false,
+          6,
+          32
+        ]
+      ]
+    },
+    {
+      "a": 90909,
+      "b": 999,
+      "q": "91",
+      "r": "0",
+      "strokes": [
+        [
+          2,
+          1,
+          true,
+          0,
+          90909
+        ],
+        [
+          1,
+          9,
+          false,
+          9,
+          999
+        ],
+        [
+          0,
+          1,
+          false,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 997,
+      "b": 1,
+      "q": "997",
+      "r": "0",
+      "strokes": [
+        [
+          2,
+          9,
+          false,
+          9,
+          97
+        ],
+        [
+          1,
+          9,
+          false,
+          9,
+          7
+        ],
+        [
+          0,
+          7,
+          false,
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 9,
+      "b": 99,
+      "q": "0",
+      "r": "9",
+      "strokes": [
+        [
+          0,
+          0,
+          false,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "a": 982071,
+      "b": 987,
+      "q": "995",
+      "r": "6",
+      "strokes": [
+        [
+          3,
+          1,
+          true,
+          0,
+          982071
+        ],
+        [
+          2,
+          9,
+          false,
+          9,
+          93771
+        ],
+        [
+          1,
+          9,
+          false,
+          9,
+          4941
+        ],
+        [
+          0,
+          5,
+          false,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "a": 999999,
+      "b": 111,
+      "q": "9009",
+      "r": "0",
+      "strokes": [
+        [
+          3,
+          9,
+          false,
+          9,
+          999
+        ],
+        [
+          2,
+          0,
+          false,
+          0,
+          999
+        ],
+        [
+          1,
+          0,
+          false,
+          0,
+          999
+        ],
+        [
+          0,
+          9,
+          false,
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "a": 101001,
+      "b": 99,
+      "q": "1020",
+      "r": "21",
+      "strokes": [
+        [
+          4,
+          0,
+          false,
+          0,
+          101001
+        ],
+        [
+          3,
+          1,
+          false,
+          1,
+          2001
+        ],
+        [
+          2,
+          0,
+          false,
+          0,
+          2001
+        ],
+        [
+          1,
+          2,
+          false,
+          2,
+          21
+        ],
+        [
+          0,
+          0,
+          false,
+          0,
+          21
+        ]
+      ]
+    },
+    {
+      "a": 1199,
+      "b": 12,
+      "q": "99",
+      "r": "11",
+      "strokes": [
+        [
+          2,
+          1,
+          true,
+          0,
+          1199
+        ],
+        [
+          1,
+          9,
+          false,
+          9,
+          119
+        ],
+        [
+          0,
+          9,
+          false,
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "a": 700700,
+      "b": 777,
+      "q": "901",
+      "r": "623",
+      "strokes": [
+        [
+          3,
+          1,
+          true,
+          0,
+          700700
+        ],
+        [
+          2,
+          9,
+          false,
+          9,
+          1400
+        ],
+        [
+          1,
+          0,
+          false,
+          0,
+          1400
+        ],
+        [
+          0,
+          1,
+          false,
+          1,
+          623
+        ]
+      ]
+    },
+    {
+      "a": 901053,
+      "b": 113,
+      "q": "7973",
+      "r": "104",
+      "strokes": [
+        [
+          3,
+          8,
+          true,
+          7,
+          110053
+        ],
+        [
+          2,
+          9,
+          false,
+          9,
+          8353
+        ],
+        [
+          1,
+          7,
+          false,
+          7,
+          443
+        ],
+        [
+          0,
+          4,
+          true,
+          3,
+          104
+        ]
+      ]
+    }
+  ],
+  "forced": [
+    {
+      "a": "47",
+      "b": "12",
+      "place": 0,
+      "choice": {
+        "dividendPair": "04",
+        "stations": [
+          {
+            "station": 1,
+            "text": "01",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 7,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 2,
+            "text": "02",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 8,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 3,
+            "text": "03",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 9,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 4,
+            "text": "04",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "ready": true
+          },
+          {
+            "station": 5,
+            "text": "06",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 2,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 6,
+            "text": "07",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 3,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 7,
+            "text": "08",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 4,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 8,
+            "text": "09",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 5,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 9,
+            "text": "10",
+            "high": {
+              "wheel": 1,
+              "fixed": false,
+              "passed": false
+            },
+            "low": {
+              "wheel": 6,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": false
+          }
+        ],
+        "first": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lifted": [
+          4
+        ]
+      },
+      "forced": true,
+      "station": 4,
+      "top": 0.5639999999999993,
+      "after": "999",
+      "runUp": true,
+      "returned": 0.5639999999999995,
+      "count": {
+        "quotient": 3,
+        "trace": [
+          {
+            "phase": "before",
+            "stationWheel": 4,
+            "receiver": 0,
+            "quotient": 0
+          },
+          {
+            "phase": "give",
+            "stationWheel": 0,
+            "receiver": 4,
+            "quotient": 0
+          },
+          {
+            "phase": "reverse",
+            "stationWheel": 1,
+            "receiver": 3,
+            "quotient": 0
+          },
+          {
+            "phase": "reset",
+            "stationWheel": 4,
+            "receiver": 0,
+            "quotient": 3
+          }
+        ],
+        "table": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "remainder": "011"
+    },
+    {
+      "a": "50",
+      "b": "12",
+      "place": 0,
+      "choice": {
+        "dividendPair": "05",
+        "stations": [
+          {
+            "station": 1,
+            "text": "01",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 6,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 2,
+            "text": "02",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 7,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 3,
+            "text": "03",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 8,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 4,
+            "text": "04",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 9,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": true
+          },
+          {
+            "station": 5,
+            "text": "06",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 1,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 6,
+            "text": "07",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 2,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 7,
+            "text": "08",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 3,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 8,
+            "text": "09",
+            "high": {
+              "wheel": 0,
+              "fixed": true,
+              "passed": false
+            },
+            "low": {
+              "wheel": 4,
+              "fixed": false,
+              "passed": false
+            },
+            "ready": false
+          },
+          {
+            "station": 9,
+            "text": "10",
+            "high": {
+              "wheel": 1,
+              "fixed": false,
+              "passed": false
+            },
+            "low": {
+              "wheel": 5,
+              "fixed": false,
+              "passed": true
+            },
+            "ready": false
+          }
+        ],
+        "first": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lifted": [
+          4
+        ]
+      },
+      "forced": true,
+      "station": 4,
+      "top": 0,
+      "after": "002",
+      "runUp": false,
+      "returned": 0,
+      "count": {
+        "quotient": 4,
+        "trace": [
+          {
+            "phase": "before",
+            "stationWheel": 4,
+            "receiver": 0,
+            "quotient": 0
+          },
+          {
+            "phase": "give",
+            "stationWheel": 0,
+            "receiver": 4,
+            "quotient": 0
+          },
+          {
+            "phase": "reset",
+            "stationWheel": 4,
+            "receiver": 0,
+            "quotient": 4
+          }
+        ],
+        "table": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "remainder": "002"
+    }
+  ],
+  "case515": {
+    "a": "515",
+    "b": "129",
+    "place": 0,
+    "choice": {
+      "dividendPair": "05",
+      "stations": [
+        {
+          "station": 1,
+          "text": "01",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 6,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 2,
+          "text": "02",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 7,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 3,
+          "text": "03",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 8,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 4,
+          "text": "05",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "ready": true
+        },
+        {
+          "station": 5,
+          "text": "06",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 6,
+          "text": "07",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 2,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 7,
+          "text": "09",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 4,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 8,
+          "text": "10",
+          "high": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "low": {
+            "wheel": 5,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": false
+        },
+        {
+          "station": 9,
+          "text": "11",
+          "high": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "low": {
+            "wheel": 6,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": false
+        }
+      ],
+      "first": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lifted": [
+        4
+      ]
+    },
+    "forced": false,
+    "station": 4,
+    "top": 0.5639999999999991,
+    "after": "9999",
+    "runUp": true,
+    "returned": 0.5639999999999995,
+    "count": {
+      "quotient": 3,
+      "trace": [
+        {
+          "phase": "before",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 0
+        },
+        {
+          "phase": "give",
+          "stationWheel": 0,
+          "receiver": 4,
+          "quotient": 0
+        },
+        {
+          "phase": "reverse",
+          "stationWheel": 1,
+          "receiver": 3,
+          "quotient": 0
+        },
+        {
+          "phase": "reset",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 3
+        }
+      ],
+      "table": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "remainder": "0128"
+  },
+  "case516": {
+    "a": "516",
+    "b": "129",
+    "place": 0,
+    "choice": {
+      "dividendPair": "05",
+      "stations": [
+        {
+          "station": 1,
+          "text": "01",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 6,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 2,
+          "text": "02",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 7,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 3,
+          "text": "03",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 8,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": true
+        },
+        {
+          "station": 4,
+          "text": "05",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "ready": true
+        },
+        {
+          "station": 5,
+          "text": "06",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 6,
+          "text": "07",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 2,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 7,
+          "text": "09",
+          "high": {
+            "wheel": 0,
+            "fixed": true,
+            "passed": false
+          },
+          "low": {
+            "wheel": 4,
+            "fixed": false,
+            "passed": false
+          },
+          "ready": false
+        },
+        {
+          "station": 8,
+          "text": "10",
+          "high": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "low": {
+            "wheel": 5,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": false
+        },
+        {
+          "station": 9,
+          "text": "11",
+          "high": {
+            "wheel": 1,
+            "fixed": false,
+            "passed": false
+          },
+          "low": {
+            "wheel": 6,
+            "fixed": false,
+            "passed": true
+          },
+          "ready": false
+        }
+      ],
+      "first": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lifted": [
+        4
+      ]
+    },
+    "forced": false,
+    "station": 4,
+    "top": 0,
+    "after": "0000",
+    "runUp": false,
+    "returned": 0,
+    "count": {
+      "quotient": 4,
+      "trace": [
+        {
+          "phase": "before",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 0
+        },
+        {
+          "phase": "give",
+          "stationWheel": 0,
+          "receiver": 4,
+          "quotient": 0
+        },
+        {
+          "phase": "reset",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 4
+        }
+      ],
+      "table": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "remainder": "0000"
+  },
+  "faults": {
+    "uncoupled": {
+      "quotient": 3,
+      "trace": [
+        {
+          "phase": "before",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 0
+        },
+        {
+          "phase": "give",
+          "stationWheel": 0,
+          "receiver": 4,
+          "quotient": 0
+        },
+        {
+          "phase": "reverse",
+          "stationWheel": 0,
+          "receiver": 3,
+          "quotient": 0
+        },
+        {
+          "phase": "reset",
+          "stationWheel": 3,
+          "receiver": 0,
+          "quotient": 3
+        }
+      ],
+      "table": [
+        1,
+        2,
+        3,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "noCorrection": {
+      "quotient": 4,
+      "trace": [
+        {
+          "phase": "before",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 0
+        },
+        {
+          "phase": "give",
+          "stationWheel": 0,
+          "receiver": 4,
+          "quotient": 0
+        },
+        {
+          "phase": "reset",
+          "stationWheel": 4,
+          "receiver": 0,
+          "quotient": 4
+        }
+      ],
+      "table": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "brokenWire": [
+      3,
+      4
+    ],
+    "dropped": {
+      "result": "0000946",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 2,
+          "selected": 2,
+          "sum": "0000946"
+        },
+        {
+          "place": 1,
+          "diff": 0,
+          "selected": 0,
+          "sum": "0000946"
+        },
+        {
+          "place": 2,
+          "diff": 0,
+          "selected": 0,
+          "sum": "0000946"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "columns": [
+      "dividend",
+      "divisor",
+      "station",
+      "runUp",
+      "quotient",
+      "remainder"
+    ],
+    "trials": [
+      [
+        0,
+        12,
+        0,
+        false,
+        0,
+        0
+      ],
+      [
+        11,
+        12,
+        1,
+        true,
+        0,
+        11
+      ],
+      [
+        12,
+        12,
+        1,
+        false,
+        1,
+        0
+      ],
+      [
+        47,
+        12,
+        4,
+        true,
+        3,
+        11
+      ],
+      [
+        48,
+        12,
+        4,
+        false,
+        4,
+        0
+      ],
+      [
+        50,
+        12,
+        4,
+        false,
+        4,
+        2
+      ],
+      [
+        119,
+        12,
+        9,
+        false,
+        9,
+        11
+      ],
+      [
+        0,
+        129,
+        0,
+        false,
+        0,
+        0
+      ],
+      [
+        99,
+        129,
+        0,
+        false,
+        0,
+        99
+      ],
+      [
+        100,
+        129,
+        1,
+        true,
+        0,
+        100
+      ],
+      [
+        128,
+        129,
+        1,
+        true,
+        0,
+        128
+      ],
+      [
+        129,
+        129,
+        1,
+        false,
+        1,
+        0
+      ],
+      [
+        130,
+        129,
+        1,
+        false,
+        1,
+        1
+      ],
+      [
+        515,
+        129,
+        4,
+        true,
+        3,
+        128
+      ],
+      [
+        516,
+        129,
+        4,
+        false,
+        4,
+        0
+      ],
+      [
+        517,
+        129,
+        4,
+        false,
+        4,
+        1
+      ],
+      [
+        600,
+        129,
+        5,
+        true,
+        4,
+        84
+      ],
+      [
+        1100,
+        129,
+        9,
+        true,
+        8,
+        68
+      ],
+      [
+        1289,
+        129,
+        9,
+        false,
+        9,
+        128
+      ],
+      [
+        257,
+        129,
+        2,
+        true,
+        1,
+        128
+      ],
+      [
+        258,
+        129,
+        2,
+        false,
+        2,
+        0
+      ],
+      [
+        259,
+        129,
+        2,
+        false,
+        2,
+        1
+      ],
+      [
+        386,
+        129,
+        3,
+        true,
+        2,
+        128
+      ],
+      [
+        387,
+        129,
+        3,
+        false,
+        3,
+        0
+      ],
+      [
+        388,
+        129,
+        3,
+        false,
+        3,
+        1
+      ],
+      [
+        644,
+        129,
+        5,
+        true,
+        4,
+        128
+      ],
+      [
+        645,
+        129,
+        5,
+        false,
+        5,
+        0
+      ],
+      [
+        646,
+        129,
+        5,
+        false,
+        5,
+        1
+      ],
+      [
+        773,
+        129,
+        6,
+        true,
+        5,
+        128
+      ],
+      [
+        774,
+        129,
+        6,
+        false,
+        6,
+        0
+      ],
+      [
+        775,
+        129,
+        6,
+        false,
+        6,
+        1
+      ],
+      [
+        902,
+        129,
+        7,
+        true,
+        6,
+        128
+      ],
+      [
+        903,
+        129,
+        7,
+        false,
+        7,
+        0
+      ],
+      [
+        904,
+        129,
+        7,
+        false,
+        7,
+        1
+      ],
+      [
+        1031,
+        129,
+        8,
+        true,
+        7,
+        128
+      ],
+      [
+        1032,
+        129,
+        8,
+        false,
+        8,
+        0
+      ],
+      [
+        1033,
+        129,
+        8,
+        false,
+        8,
+        1
+      ],
+      [
+        1160,
+        129,
+        9,
+        true,
+        8,
+        128
+      ],
+      [
+        1161,
+        129,
+        9,
+        false,
+        9,
+        0
+      ],
+      [
+        1162,
+        129,
+        9,
+        false,
+        9,
+        1
+      ],
+      [
+        999,
+        109,
+        9,
+        false,
+        9,
+        18
+      ],
+      [
+        1000,
+        109,
+        9,
+        false,
+        9,
+        19
+      ],
+      [
+        1089,
+        109,
+        9,
+        false,
+        9,
+        108
+      ],
+      [
+        8990,
+        999,
+        9,
+        true,
+        8,
+        998
+      ],
+      [
+        8991,
+        999,
+        9,
+        false,
+        9,
+        0
+      ],
+      [
+        8992,
+        999,
+        9,
+        false,
+        9,
+        1
+      ],
+      [
+        9989,
+        999,
+        9,
+        false,
+        9,
+        998
+      ]
+    ],
+    "restored": 15
+  },
+  "products": [
+    {
+      "by": 0,
+      "result": "0000000",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 0,
+          "selected": 0,
+          "sum": "0000000",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        }
+      ]
+    },
+    {
+      "by": 23,
+      "result": "0010879",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 3,
+          "selected": 3,
+          "sum": "0001419",
+          "wheels": [
+            8,
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lifted": [
+            3
+          ]
+        },
+        {
+          "place": 1,
+          "diff": 9,
+          "selected": 2,
+          "sum": "0010879",
+          "wheels": [
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lifted": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "by": 222,
+      "result": "0105006",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 2,
+          "selected": 2,
+          "sum": "0000946",
+          "wheels": [
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lifted": [
+            2
+          ]
+        },
+        {
+          "place": 1,
+          "diff": 0,
+          "selected": 2,
+          "sum": "0010406",
+          "wheels": [
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lifted": [
+            2
+          ]
+        },
+        {
+          "place": 2,
+          "diff": 0,
+          "selected": 2,
+          "sum": "0105006",
+          "wheels": [
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lifted": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "by": 903,
+      "result": "0427119",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 3,
+          "selected": 3,
+          "sum": "0001419",
+          "wheels": [
+            8,
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lifted": [
+            3
+          ]
+        },
+        {
+          "place": 1,
+          "diff": 7,
+          "selected": 0,
+          "sum": "0001419",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        },
+        {
+          "place": 2,
+          "diff": 9,
+          "selected": 9,
+          "sum": "0427119",
+          "wheels": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "lifted": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "by": 3003,
+      "result": "1420419",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 3,
+          "selected": 3,
+          "sum": "0001419",
+          "wheels": [
+            8,
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lifted": [
+            3
+          ]
+        },
+        {
+          "place": 1,
+          "diff": 7,
+          "selected": 0,
+          "sum": "0001419",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        },
+        {
+          "place": 2,
+          "diff": 0,
+          "selected": 0,
+          "sum": "0001419",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        },
+        {
+          "place": 3,
+          "diff": 3,
+          "selected": 3,
+          "sum": "1420419",
+          "wheels": [
+            8,
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "lifted": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "by": 9090,
+      "result": "4299570",
+      "passes": [
+        {
+          "place": 0,
+          "diff": 0,
+          "selected": 0,
+          "sum": "0000000",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        },
+        {
+          "place": 1,
+          "diff": 9,
+          "selected": 9,
+          "sum": "0042570",
+          "wheels": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "lifted": [
+            9
+          ]
+        },
+        {
+          "place": 2,
+          "diff": 1,
+          "selected": 0,
+          "sum": "0042570",
+          "wheels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "lifted": []
+        },
+        {
+          "place": 3,
+          "diff": 9,
+          "selected": 9,
+          "sum": "4299570",
+          "wheels": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            0
+          ],
+          "lifted": [
+            9
+          ]
+        }
+      ]
+    }
+  ]
+}

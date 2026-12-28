@@ -41,13 +41,21 @@
 
   <section id="shows" class="notes"><h2>What this shows, and what it doesn’t</h2>
     <p>Our reading of the 1836 carriage lets it bring its wheels to nought, add and take away. The number wheels of 1837 hand a number to each other, also one place up or down. Together they can <a href="multiply.html#473x23">multiply</a> by adding repeatedly and changing place.</p>
-    <p>The program reads the multiplier to decide how many times to turn and when to change place. It moves the shafts and locks. From there one part pushes the next. We read the answer from the angles of the wheels and check it separately. The <a href="work.html#table">table</a> and <a href="work.html#division">division</a> are separate experiments with more help from the program.</p>
+    <p>The program reads the multiplier to decide how many times to turn and when to change place. It moves the shafts and locks. From there one part pushes the next. We read the answer from the angles of the wheels and check it separately. The <a href="work.html#table">table</a> and the <a href="work.html#division">first division</a> began as separate experiments. We now have two more ways to try division.</p>
     <p><a href="designs.html">Compare the historical alternatives</a> and see which ones we’re testing. We use <b>Documented</b> for the evidence, <b>Reconstructed</b> for the connections we infer and <b>Experimental</b> for trials of our own.</p>
     <p>Correct answers alone can’t tell us whether the mill would run in metal. We simplify the action of springs and weights and leave out friction, wear and the force needed to drive the machine. Most of the engine is still a plan.</p>
   </section>
 
+  <section id="dividing" class="notes"><h2>Which part does the calculating?</h2>
+    <p>Take one <a href="turns.html#clue">doubtful figure</a>. Does it say 06 or 36? Both readings are in our records. We put each through the model to find the first turn where it matters. The <a href="https://github.com/Entract/babbage-analytical-engine/blob/main/readings/codex/public-archive/decisions.md">guide to our decisions</a> links each trial to its sources, the rival reading and the tests you can run yourself.</p>
+    <p>In the <a href="selector.html#lab">early trial</a> the wheels build a table by addition. A discrete model of the wires selects a multiple from its two leading digits. The gears subtract and a wire at the top of the carriage signals that we have taken too much. A proposed reversible counter supplies the digit. <a href="turns.html">Two cases written by Babbage</a> let us check the intermediate readings and the extra turns against his working.</p>
+    <p>In the <a href="divide.html">1840 trial</a> we model more of the choice itself. A roller follows a cam and moves a wire. Several plates can start together. They interrupt one another until a single drive is left, or none if the digit is zero. We can upset that choice by removing one pin. Software still sets the shafts, reads the sign, advances a place and performs the signed arithmetic around the selector.</p>
+    <p>Three constructions agree on all 56 choices used to form the three July quotients. A further mark beyond the last digit on the third sheet is still unexplained. <a href="designs.html#negative">A different rule</a> can leave a whole divisor in the remainder. We have kept both versions so the disagreement can be tested.</p>
+    <p><a href="https://github.com/Entract/babbage-analytical-engine/tree/main/readings/codex/selector-1840">Measurements and tests</a> · <a href="https://github.com/Entract/babbage-analytical-engine/tree/main/readings/codex/selector/notation-75">Reading the earlier sheets</a></p>
+  </section>
+
   <section id="papers" class="notes"><h2>Which papers do we have?</h2>
-    <p>We use the <a href="drawings.html">published plates</a> alongside the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000003">Science Museum’s collection</a>. Our <a href="archive.html">searchable index</a> covers all 1,467 records in the Babbage papers in the museum’s April 2025 export. We have 519 study photographs of 363 records, including the first five series below. We keep 26 larger, partly overlapping Difference Engine scans separate. Having a photograph and being able to read a faint dimension are two different things.</p>
+    <p>We use the <a href="drawings.html">published plates</a> alongside the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000003">Science Museum’s collection</a>. Our <a href="archive.html">searchable index</a> covers all 1,467 records in the Babbage papers in the museum’s April 2025 export. We have 927 study photographs of 451 records, including the first five series below. We keep 26 larger, partly overlapping Difference Engine scans separate. Having a photograph and being able to read a faint dimension are two different things.</p>
     <table class="numbers"><thead><tr><th scope="col">Photos</th><th scope="col">Series</th></tr></thead><tbody>
       <tr><td>234</td><td>A · Drawings</td></tr>
       <tr><td>8</td><td>C · Tracings</td></tr>
@@ -55,9 +63,9 @@
       <tr><td>15</td><td>G · Cardboard drawings</td></tr>
       <tr><td>86</td><td>L · Programs</td></tr>
     </tbody></table>
-    <p>The other 132 photographs include all 49 in the later drawings (P), 15 of draft sketches (X), three plates (M), 49 views of mechanical notation (F) and 16 of notebooks (S).</p>
-    <p>Our first count of eight gaps was wrong. A/093 and A/094 are groups. We have all four sheets. The export lists photographs of A/042 and A/053 without an open licence. It gives no photograph for A/028, A/143, D/015 or L/003. We’d particularly like to see the detail on <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000176">Sketch 13</a>, the general arrangement of March 1837.</p>
-    <p>That leaves six enquiries from the first survey. Other series have gaps too, including <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110001859">a later sheet on the carry</a>. Our priority is to identify the timing and connections that belong to each design. The catalogue lists 2,202 photographs in F and 4,110 in S. Most still await close reading.</p>
+    <p>We also have 183 study views of the mechanical notation, 114 of notebooks, 98 of catalogues and indexes, 52 of the history sheets and 93 more from other series. For another 6,538 views we have small previews. A preview is useful for locating a particular page. Only a closer examination can tell us what is written there.</p>
+    <p>We once listed eight gaps in these first five series. Two numbers, A/093 and A/094, are groups. We have all four sheets. <a href="evidence.html#surprise">Drawing 28 turned up under 27</a>. A/042 and A/053 have photographs listed without an open licence in the export. We have asked about access to both and the small additional sheet with A/053. No photograph is attached to A/143, D/015 or L/003.</p>
+    <p>That leaves five references in the first survey. Across all series, 54 records still have no image we have located. We count the two access enquiries and the doubtful notebook separately. <a href="evidence.html#enquire">How we counted</a> · <a href="evidence.html#dates">Twelve dates that disagree</a> · <a href="evidence.html#notebook">Finding Volume I</a></p>
     <p>A drawing can tell us where two shafts stood. Another can show a lever that might connect them, but Babbage changed the design as he worked. We have to establish that they belong together. Where we try a connection of our own, a successful calculation shows one way it could work. It can’t establish that Babbage chose it.</p>
   </section>
 
@@ -139,6 +147,7 @@
     <p>The Analytical Engine raises a further question. Can AI help us discover something new about how Babbage intended it to work? We’re <a href="designs.html">testing different readings of his designs</a> and publishing the evidence so others can challenge our conclusions.</p>
     <p><strong>Claude Opus 5.6</strong>, at effort max, traced the carriage, built its model, tested both mechanisms and made the original site.</p>
     <p><strong>Astra 6.3</strong> in Codex, at effort xhigh, traced the carriage without seeing Claude’s lines. It also traced Plates 1 to 10, built the number wheels and their frame, wrote the contact simulations and joined the two mechanisms. It made the multiplication page and tested the table and division.</p>
+    <p>OpenAI Codex prepared the subsequent reading guide and division experiments. The calculations and the alternative interpretations are available with the <a href="https://github.com/Entract/babbage-analytical-engine">source</a>.</p>
   </section>
 
   <section id="sources"><h2>Sources</h2>

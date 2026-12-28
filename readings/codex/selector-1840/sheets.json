@@ -1,0 +1,93 @@
+{
+  "divisor": "04321",
+  "dividend": "028344601544040046020072647",
+  "topQuotient": "06559731900958122198582",
+  "residual": "99825",
+  "july9": {
+    "source": "BAB/F/162",
+    "view": 2,
+    "record": "aa110000784",
+    "date": "1840-07-09",
+    "sha256": "2a77cfb84ccd29d8b035a0ef54d906ec9f92a25ba7e26547044d00d5927b0c9b",
+    "note": "Three columns, reading the signs at the left of each step. The first zero before 6 is for alignment with the later sheets. It is not in the working column here.",
+    "left": "+6 +5 +6 -1 +7 +3 +2 -1 +0 +1 -1 +6 -2 +1 +2 +2 +2 -1 +8 +6 -2 +2",
+    "centre": "+6 +5 +6 -0 -2 -6 -8 -1 +0 +1 -0 -4 -2 +1 +2 +2 +2 -0 -1 -4 -2 +2",
+    "right": "+6 +5 +6 -0 -2 -6 -8 -1 +0 +1 -0 -4 -2 +1 +2 +2 +2 -0 -1 -4 -1 -8"
+  },
+  "sep26": {
+    "source": "BAB/F/167/1",
+    "record": "aa110000797",
+    "date": "1840-09-26",
+    "views": [
+      1,
+      4,
+      2
+    ],
+    "note": "Turn 16 starts the selector part of the test. The next 15 signed places register on the turns shown. Both selector columns in a set stand together. A dash indicates a blank or another operation here. Read the verticals printed as alternatives separately from these turn numbers.",
+    "format": "Turn, units, set receiving a new motion, set returning to table zero, signed registration. The association of signs and register columns is a reading across the two sheets.",
+    "turns": [
+      "16 15 1 - -",
+      "17 20 2 1 +0",
+      "18 20 1 2 +6",
+      "19 20 2 1 +5",
+      "20 20 1 2 +6",
+      "21 15 - - -",
+      "22 15 - - -",
+      "23 20 2 1 -0",
+      "24 20 1 2 -3",
+      "25 20 2 1 +3",
+      "26 20 1 2 +2",
+      "27 20 2 1 -1",
+      "28 20 1 2 +0",
+      "29 20 2 1 +1",
+      "30 20 1 2 -0",
+      "31 20 2 1 -4",
+      "32 20 1 2 -2",
+      "33 20 2 1 +1"
+    ]
+  },
+  "dec14": {
+    "source": "BAB/F/177",
+    "record": "aa110000820",
+    "date": "1840-12-14",
+    "view": 1,
+    "sha256": "bdb7ab35222efc884a52b21eea09048634b68e4d7f8784a97be84f4bb1c573e1",
+    "note": "Only the short left calculation is included. The following lines try other routes.",
+    "left": "+0 +6 +5 +6 -0 -2 -6 -7 -9",
+    "visibleEnd": "91399"
+  },
+  "dec16": {
+    "source": "BAB/F/178",
+    "record": "aa110000821",
+    "date": "1840-12-16",
+    "view": 1,
+    "sha256": "df5e2e2075bdf5ab65585214d62eb9e00495fe0b450fdf64abf2d53f1c0e1ace",
+    "note": "Title and date on view 2. Read at the right of the calculation in view 1. Leading repeated nines omitted outside the five working positions. The last two pairs are both read as 08.",
+    "format": "Dividend group, number subtracted from selectors, signed choice",
+    "rows": [
+      "02834 02 +0",
+      "28344 28 +6",
+      "24186 24 +5",
+      "25810 25 +6",
+      "98841 01 -0",
+      "88415 11 -2",
+      "70574 29 -6",
+      "65004 34 -8",
+      "95720 04 -1",
+      "00414 00 +0",
+      "04140 04 +1",
+      "98190 01 -0",
+      "81904 18 -4",
+      "91886 08 -2",
+      "05280 05 +1",
+      "09592 09 +2",
+      "09500 09 +2",
+      "08580 08 +2",
+      "99387 00 -0",
+      "93872 06 -1",
+      "81936 18 -4",
+      "92204 08 -2",
+      "08467 08 +2"
+    ]
+  }
+}

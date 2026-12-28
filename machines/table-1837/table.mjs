@@ -1,14 +1,15 @@
 // A trial of the table schedule on the earlier mill's wheel trains.
+import {multiplicationSelector,only} from '../selector/selector.mjs';
 import {layout} from '../mill-1837/layout.mjs';
 import {train,accumulator,decimal,finish,read} from './bench.mjs';
 
-export function makeTable(source,original,value,{levels=5,count=9,noCarry=false,step=.15}={}){
+export function makeTable(source,original,value,{levels=5,count=9,noCarry=false,step=.15,dz=.02}={}){
   if(!Number.isInteger(levels)||levels<2||levels>10||!Number.isInteger(count)||count<1||count>9)
     throw RangeError('Use 2 to 10 levels and 1 to 9 axes');
   const {m,t}=layout(source,original);
   const x=decimal(value,levels-1);
-  const Q=train(m,levels,[x],step),F=accumulator(t,levels);
-  const axes=Array.from({length:count},()=>train(m,levels,[],step));
+  const Q=train(m,levels,[x],step,dz),F=accumulator(t,levels);
+  const axes=Array.from({length:count},()=>train(m,levels,[],step,dz));
   const history=[];
   let row=1;
   const snapshot=()=>axes.map(a=>read(a,row));
@@ -26,33 +27,34 @@ export function makeTable(source,original,value,{levels=5,count=9,noCarry=false,
   function destroy(){
     for(const axis of axes)for(const r of [1,2])finish(axis.clear(r));
   }
-  // An external order selects a train by successive differences without
-  // borrow. Its delivery is a separate stroke before the common shift.
-  function multiply(by){
+  // A common stroke. The selected train drives the receiver. The others
+  // change rows too, but do not communicate with the carriage.
+  function deliver(station,carriage,op){
+    if(!Number.isInteger(station)||station<1||station>count)throw RangeError('No such axis');
+    const a=axes[station-1];
+    const top=carriage.stroke(a,a.move(row,3-row,{through:op==='-'?'G':'J'}),op);
+    for(const b of axes)if(b!==a)finish(b.move(row,3-row,{through:'J'}));
+    row=3-row;
+    return top;
+  }
+  function multiply(by,{fault={},trace=false}={}){
     const digits=[...decimal(by,levels-x.length)].reverse().map(Number);
     if(digits.some(d=>d>count))throw RangeError('Multiple absent on this bench');
     const product=accumulator(t,levels),passes=[];
     let previous=0;
-    const labels=axes.map((_,k)=>k+1);
+    const select=multiplicationSelector(count,fault);
     for(const [place,digit] of digits.entries()){
       const diff=(10+digit-previous)%10;
       previous=digit;
-      for(let j=0;j<count;j++)labels[j]=(labels[j]+10-diff)%10;
-      const k=labels.indexOf(0);
-      if(k>=0){
-        const a=axes[k];
-        product.stroke(a,a.move(row,3-row,{through:'J'}),'+');
-        // Keep the other axes in the same row for the next shift.
-        for(const b of axes)if(b!==a)finish(b.move(row,3-row,{through:'J'}));
-        row=3-row;
-      }
-      passes.push({place,diff,selected:k+1,sum:product.read()});
+      const motion=select(diff), selected=only(motion.lifted);
+      if(selected)deliver(selected,product,'+');
+      passes.push({place,diff,selected,sum:product.read(),...(trace?motion:{})});
       if(place+1<digits.length)advance(1);
     }
     const result=product.read();
     for(let i=1;i<digits.length;i++)advance(-1);
     return {result,passes};
   }
-  return {history,snapshot,multiply,destroy,
+  return {history,snapshot,multiply,deliver,shiftDown:()=>advance(-1),destroy,
     source:()=>[read(Q,1),read(Q,2),F.read()],unused:()=>axes.map(a=>read(a,3-row))};
 }

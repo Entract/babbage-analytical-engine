@@ -12,6 +12,7 @@
 <link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/papers.css">
+<link rel="stylesheet" href="css/evidence.css">
 <script type="module" src="js/archive.js"></script>
 </head>
 <body class="folio">
@@ -22,7 +23,7 @@
   <div class="front">
     <div><p class="rubric">A guide to the collection &nbsp; / &nbsp; 1821–1905</p>
       <h1>The Babbage papers</h1>
-      <p>Find a drawing, a page of notation or a sketch book. Follow its number to the Science Museum to see what survives.</p>
+      <p>Find a drawing, a page of notation or a sketch book. Follow its number to the Science Museum, or <a href="evidence.html">see how we found drawing 28</a>.</p>
     </div>
     <a class="engraving" href="drawings.html#plate-11"><img src="pictures/small/plate-11.webp" width="900" height="537" alt="The anticipating carriage seen from above"><span>Plate XI &nbsp; · &nbsp; Explore the tracing</span></a>
   </div>
@@ -31,14 +32,19 @@
       <label>Find a record<input type="search" id="find" placeholder="A/041, quotient, 1837…" spellcheck="false" autocomplete="off"></label>
       <label>Series<select id="series"><option value="">All 26 series</option></select></label>
       <label>Photographs<select id="state"><option value="">All records</option></select></label>
+      <label>Research copies<select id="size"><option value="">All sizes</option><option value="study">Study size available</option><option value="complete">All at study size</option><option value="mixed">Mixed sizes</option><option value="preview">Previews only</option><option value="none">No copy attached</option></select></label>
     </div>
     <div class="trails" aria-label="Selections">
-      <button id="first" data-trail="first">First six requests</button>
+      <button id="first" data-trail="first">Five to find</button>
       <button data-trail="multiplication">Multiplication</button>
-      <button data-trail="division">Division</button>
+      <button data-trail="division">Early division</button>
+      <button data-trail="later">1840 selector</button>
+      <button data-trail="dates">Conflicting dates</button>
       <button data-trail="notation">Notation</button>
       <button data-trail="books">Sketch books</button>
-      <button data-trail="gaps">No photograph</button>
+      <button data-trail="elsewhere">Filed elsewhere</button>
+      <button data-trail="gaps">Still missing</button>
+      <a href="evidence.html#guides">Reading guide →</a>
     </div>
     <div class="found"><strong id="total" role="status">Opening the catalogue…</strong><button id="clear" type="button">Clear filters</button></div>
     <p id="context" hidden></p>
@@ -48,8 +54,8 @@
   </section>
   <section class="colophon" id="reading"><h2>Reading the index</h2>
     <p>There are 1,467 records, including groups and unused numbers. The 7,467 photographs may show whole sheets, details, backs or several pages at once. They cover both Difference Engines, the Analytical Engine and other work.</p>
-    <p>We originally counted eight gaps in five series. A/093 and A/094 are groups with four photographed sheets between them. Two other records have photographs with no open licence listed. Four have no image attached. <a href="notes.html#papers">See what we’re looking for</a>.</p>
-    <p>Across the collection, 58 records still need a search for a photograph after allowing for groups, unused numbers, one volume whose whereabouts are uncertain and four sheets photographed under another number. An empty record alone tells us very little about what the museum holds.</p>
+    <p>We have 927 study copies and 6,538 additional previews. The remaining two photographs are listed without an open licence in this export. The research filter describes the copies available for this project. A study copy can still have an unreadable dimension. View numbers are counted from one in export order.</p>
+    <p>Four of the 58 records we originally put aside for further enquiries have leads under other numbers. That leaves 54 without a located image. A missing photograph is different from a lost drawing. <a href="evidence.html#enquire">Follow the four leads</a> or <a href="notes.html#papers">see which sheets we need</a>.</p>
     <p>Compiled from the <a href="https://coimages.sciencemuseumgroup.org.uk/datasets/index.html">Science Museum Group export of 9 April 2025</a>. Titles and dates are CC0. Other catalogue text © The Board of Trustees of the Science Museum, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Follow the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000003">museum records</a> for current access and individual image terms. This index includes metadata only. The illustration above comes from the public-domain plates published in 1889.</p>
     <div class="trails"><a href="data/catalogue.json" download>Download the index</a><a href="https://github.com/Entract/babbage-analytical-engine/tree/main/readings/codex/public-archive">How it was made</a><a href="#content">Back to the top</a></div>
   </section>

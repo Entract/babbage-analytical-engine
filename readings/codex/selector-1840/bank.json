@@ -1,0 +1,1181 @@
+{
+  "profiles": {
+    "NB": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 1.25,
+      "maxPressure": 53.773455,
+      "maxPositionError": 0.000738,
+      "rmin": 62.585612,
+      "rmax": 72.977253,
+      "largeRoller": "offset rim reverses at the roller envelope"
+    },
+    "CB": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 1.25,
+      "maxPressure": 61.333264,
+      "maxPositionError": 0.000766,
+      "rmin": 61.974287,
+      "rmax": 74.224225,
+      "largeRoller": "offset rim reverses at the roller envelope"
+    },
+    "NW": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 33.884521,
+      "maxPositionError": 0.000271,
+      "rmin": 72.330344,
+      "rmax": 77.225451
+    },
+    "CW": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 36.664154,
+      "maxPositionError": 0.00025,
+      "rmin": 72.953319,
+      "rmax": 76.709238
+    },
+    "ND": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 36.470869,
+      "maxPositionError": 0.000255,
+      "rmin": 72.1485,
+      "rmax": 76.079045
+    },
+    "CD": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 35.028421,
+      "maxPositionError": 0.000275,
+      "rmin": 71.681748,
+      "rmax": 76.685123
+    },
+    "NU": {
+      "tools": 10,
+      "sampled": 6400,
+      "radius": 2.0,
+      "maxPressure": 34.03485,
+      "maxPositionError": 0.000271,
+      "rmin": 72.330344,
+      "rmax": 77.219835
+    },
+    "CU": {
+      "tools": 10,
+      "sampled": 6400,
+      "radius": 2.0,
+      "maxPressure": 31.227453,
+      "maxPositionError": 0.000259,
+      "rmin": 72.330344,
+      "rmax": 76.680271
+    }
+  },
+  "twice": {
+    "NB": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 32.670915,
+      "maxPositionError": 0.000477,
+      "rmin": 61.835612,
+      "rmax": 72.227253
+    },
+    "CB": {
+      "tools": 1,
+      "sampled": 640,
+      "radius": 2.0,
+      "maxPressure": 43.103291,
+      "maxPositionError": 0.000498,
+      "rmin": 61.224287,
+      "rmax": 73.474225
+    },
+    "NU": {
+      "tools": 10,
+      "sampled": 6400,
+      "radius": 2.0,
+      "maxPressure": 20.05881,
+      "maxPositionError": 0.000214,
+      "rmin": 72.330344,
+      "rmax": 77.219835
+    },
+    "CU": {
+      "tools": 10,
+      "sampled": 6400,
+      "radius": 2.0,
+      "maxPressure": 18.259821,
+      "maxPositionError": 0.00022,
+      "rmin": 72.330344,
+      "rmax": 76.680271
+    }
+  },
+  "construction": {
+    "large": {
+      "gap": -0.180701,
+      "a": "NB",
+      "b": "CB",
+      "at": [
+        0.93064,
+        1
+      ]
+    },
+    "compact": {
+      "gap": 0.819299,
+      "a": "NB",
+      "b": "CB",
+      "at": [
+        0.93064,
+        1
+      ]
+    },
+    "separate": {
+      "gap": 1.292406,
+      "a": "NW",
+      "b": "ND",
+      "at": [
+        0,
+        1
+      ]
+    },
+    "originalPosts": {
+      "gap": -11.197361,
+      "a": "ND",
+      "b": "postN",
+      "at": [
+        2,
+        0.0
+      ]
+    },
+    "limbs": {
+      "NW": {
+        "web": 3.683261,
+        "near": "n",
+        "at": -1.0,
+        "segment": 2,
+        "rackAngle": 1.0,
+        "rack": 3.983213,
+        "closest": "upper",
+        "attachment": 0.342625
+      },
+      "NU": {
+        "web": 3.388909,
+        "near": "n",
+        "at": -1.0,
+        "segment": 2,
+        "rackAngle": 1.0,
+        "rack": 4.001425,
+        "closest": "upper",
+        "attachment": 0.48234
+      },
+      "ND": {
+        "web": 6.976518,
+        "near": "upper",
+        "at": 1.0,
+        "segment": 2,
+        "rackAngle": 25.5,
+        "rack": 4.496305,
+        "closest": "upper",
+        "attachment": 0.242847
+      },
+      "CW": {
+        "web": 8.072112,
+        "near": "CD",
+        "at": 0.0,
+        "segment": 4,
+        "rackAngle": -5.5,
+        "rack": 10.150771,
+        "closest": "NW",
+        "attachment": 0.563522
+      },
+      "CU": {
+        "web": 4.591587,
+        "near": "n",
+        "at": -1.0,
+        "segment": 2,
+        "rackAngle": -11.0,
+        "rack": 7.379995,
+        "closest": "end",
+        "attachment": 0.075863
+      },
+      "CD": {
+        "web": 3.557288,
+        "near": "q",
+        "at": 1.0,
+        "segment": 1,
+        "rackAngle": 37.0,
+        "rack": 3.104786,
+        "closest": "end1",
+        "attachment": 0.487534
+      }
+    },
+    "shaftChange": [
+      [
+        0,
+        -13.742575
+      ],
+      [
+        16,
+        -18.310561
+      ],
+      [
+        24,
+        -15.221503
+      ],
+      [
+        32,
+        -7.223368
+      ],
+      [
+        39,
+        -0.22365
+      ],
+      [
+        40,
+        0.776327
+      ],
+      [
+        44,
+        3.557288
+      ]
+    ],
+    "interruption": {
+      "withdrawalStarts": 1.894208,
+      "clear": 7.567651,
+      "clearPlusOne": 8.003258,
+      "fullyOut": 11.3,
+      "lowerMayLead": 5.432349,
+      "motion": 7.207006,
+      "gap": 7.04964,
+      "pressure": 21.540976,
+      "slotRelief": 0.217267,
+      "w": [
+        12.0,
+        12.5
+      ],
+      "toothOverlap": [
+        7.5,
+        8.0
+      ]
+    }
+  },
+  "axialCombinationsByDrives": [
+    1,
+    2026,
+    8464,
+    7640,
+    1520,
+    32
+  ],
+  "layouts": {
+    "compact": {
+      "tables": 252,
+      "counts": {
+        "individual": 16910,
+        "N": 14004,
+        "C": 13848
+      },
+      "drives": [
+        2268,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        3408
+      ],
+      "simultaneous": [
+        2268,
+        6995,
+        10433,
+        4607,
+        1755,
+        826,
+        432,
+        196,
+        145,
+        195
+      ]
+    },
+    "double": {
+      "tables": 252,
+      "counts": {
+        "individual": 16910,
+        "N": 14004,
+        "C": 13848
+      },
+      "drives": [
+        2268,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        3408
+      ],
+      "simultaneous": [
+        2268,
+        6995,
+        10433,
+        4607,
+        1755,
+        826,
+        432,
+        196,
+        145,
+        195
+      ]
+    },
+    "separate": {
+      "tables": 252,
+      "counts": {
+        "individual": 16910,
+        "N": 14004,
+        "C": 13848
+      },
+      "drives": [
+        2268,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        3408
+      ],
+      "simultaneous": [
+        2268,
+        6995,
+        10433,
+        4607,
+        1755,
+        826,
+        432,
+        196,
+        145,
+        195
+      ]
+    },
+    "separateC": {
+      "tables": 252,
+      "counts": {
+        "individual": 17800,
+        "N": 14004,
+        "C": 14004
+      },
+      "drives": [
+        2520,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        2772,
+        3312
+      ],
+      "simultaneous": [
+        2520,
+        7338,
+        10146,
+        4544,
+        1744,
+        794,
+        442,
+        186,
+        136,
+        158
+      ]
+    }
+  },
+  "deliberateFaults": {
+    "before": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "after": [
+      6
+    ],
+    "height": [
+      0.0,
+      0.0,
+      26.0,
+      26.0,
+      25.5,
+      25.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "routes": [
+      [],
+      [],
+      [
+        "highN",
+        "bypassN",
+        "plate"
+      ],
+      [
+        "highN",
+        "bypassN",
+        "plate"
+      ],
+      [
+        "lowN",
+        "unitN",
+        "tenN",
+        "plate"
+      ],
+      [
+        "lowN",
+        "unitN",
+        "tenN",
+        "plate"
+      ],
+      [],
+      [],
+      []
+    ],
+    "noPin5": [
+      4,
+      6
+    ],
+    "noFoot5": [
+      4,
+      6
+    ],
+    "noFoot6": [
+      5
+    ],
+    "double": "simultaneous drives [4, 6]",
+    "load": "lift is up",
+    "timing": "side load during withdrawal",
+    "phase": "dog ends meet before entry",
+    "shallow": "inadequate flank bearing",
+    "stop": "coupling bottoms in its slots",
+    "wrongAngle": "ND lock has room for only 0.000",
+    "largeCollars": "tenN eye overlaps tenC eye sideways by 0.138",
+    "smallCollars": [
+      [
+        5,
+        6
+      ],
+      6
+    ]
+  },
+  "july": {
+    "compact": [
+      {
+        "source": "BAB/F/163/1",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "6559731900958122198582",
+        "residual": -175,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/2",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "3713669799071747602293",
+        "residual": -59,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/3",
+        "choices": 10,
+        "simultaneous": 0,
+        "signed": "928986827",
+        "residual": -41,
+        "differences": [
+          [
+            11,
+            "trial",
+            "-1",
+            "-0"
+          ]
+        ]
+      }
+    ],
+    "double": [
+      {
+        "source": "BAB/F/163/1",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "6559731900958122198582",
+        "residual": -175,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/2",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "3713669799071747602293",
+        "residual": -59,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/3",
+        "choices": 10,
+        "simultaneous": 0,
+        "signed": "928986827",
+        "residual": -41,
+        "differences": [
+          [
+            11,
+            "trial",
+            "-1",
+            "-0"
+          ]
+        ]
+      }
+    ],
+    "separate": [
+      {
+        "source": "BAB/F/163/1",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "6559731900958122198582",
+        "residual": -175,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/2",
+        "choices": 23,
+        "simultaneous": 14,
+        "signed": "3713669799071747602293",
+        "residual": -59,
+        "differences": []
+      },
+      {
+        "source": "BAB/F/163/3",
+        "choices": 10,
+        "simultaneous": 0,
+        "signed": "928986827",
+        "residual": -41,
+        "differences": [
+          [
+            11,
+            "trial",
+            "-1",
+            "-0"
+          ]
+        ]
+      }
+    ]
+  },
+  "december": [
+    {
+      "divisor": "04321",
+      "dividend": "028344601544040046020072647",
+      "july": {
+        "trials": [
+          "+0",
+          "+6",
+          "+5",
+          "+6",
+          "-0",
+          "-3",
+          "+3",
+          "+2",
+          "-1",
+          "+0",
+          "+1",
+          "-0",
+          "-4",
+          "-2",
+          "+1",
+          "+2",
+          "+2",
+          "+2",
+          "-0",
+          "-1",
+          "-4",
+          "-2",
+          "+2"
+        ],
+        "quotient": "6559731900958122198581",
+        "residual": 4146,
+        "correct": true
+      },
+      "separateC": {
+        "trials": [
+          "+0",
+          "+6",
+          "+5",
+          "+6",
+          "-0",
+          "-2",
+          "-6",
+          "-8",
+          "-1",
+          "+0",
+          "+1",
+          "-0",
+          "-4",
+          "-2",
+          "+1",
+          "+2",
+          "+2",
+          "+2",
+          "-0",
+          "-1",
+          "-4",
+          "-1",
+          "-8"
+        ],
+        "quotient": "6559731900958122198581",
+        "residual": 4146,
+        "correct": true
+      },
+      "toNines": {
+        "trials": [
+          "+0",
+          "+6",
+          "+5",
+          "+6",
+          "-0",
+          "-2",
+          "-6",
+          "-8",
+          "-1",
+          "+0",
+          "+1",
+          "-0",
+          "-4",
+          "-2",
+          "+1",
+          "+2",
+          "+2",
+          "+2",
+          "-0",
+          "-1",
+          "-4",
+          "-1",
+          "-8"
+        ],
+        "quotient": "6559731900958122198581",
+        "residual": 4146,
+        "correct": true
+      }
+    },
+    {
+      "divisor": "011",
+      "dividend": "0209",
+      "july": {
+        "trials": [
+          "+2",
+          "-2"
+        ],
+        "quotient": "18",
+        "residual": 11,
+        "correct": false
+      },
+      "separateC": {
+        "trials": [
+          "+2",
+          "-1"
+        ],
+        "quotient": "19",
+        "residual": 0,
+        "correct": true
+      },
+      "toNines": {
+        "trials": [
+          "+2",
+          "-1"
+        ],
+        "quotient": "19",
+        "residual": 0,
+        "correct": true
+      }
+    }
+  ],
+  "september": {
+    "elapsed": 345,
+    "registered": 15,
+    "turns": [
+      {
+        "turn": 16,
+        "units": 15,
+        "start": 0,
+        "sets": 1,
+        "prepare": [
+          0,
+          -2
+        ],
+        "holding": {
+          "1": [
+            0,
+            -2
+          ]
+        }
+      },
+      {
+        "turn": 17,
+        "units": 20,
+        "start": 15,
+        "uses": 1,
+        "place": 1,
+        "first": [],
+        "trial": "+0",
+        "motion": [
+          0,
+          -2
+        ],
+        "quotient": "0",
+        "residual": 2834,
+        "sets": 2,
+        "prepare": [
+          -2,
+          -8
+        ],
+        "holding": {
+          "2": [
+            -2,
+            -8
+          ]
+        }
+      },
+      {
+        "turn": 18,
+        "units": 20,
+        "start": 35,
+        "uses": 2,
+        "place": 2,
+        "first": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "trial": "+6",
+        "motion": [
+          -2,
+          -8
+        ],
+        "quotient": "6",
+        "residual": 2418,
+        "sets": 1,
+        "prepare": [
+          -2,
+          6
+        ],
+        "holding": {
+          "1": [
+            -2,
+            6
+          ]
+        }
+      },
+      {
+        "turn": 19,
+        "units": 20,
+        "start": 55,
+        "uses": 1,
+        "place": 3,
+        "first": [
+          3,
+          4,
+          5
+        ],
+        "trial": "+5",
+        "motion": [
+          -2,
+          6
+        ],
+        "quotient": "65",
+        "residual": 2581,
+        "sets": 2,
+        "prepare": [
+          -2,
+          5
+        ],
+        "holding": {
+          "2": [
+            -2,
+            5
+          ]
+        }
+      },
+      {
+        "turn": 20,
+        "units": 20,
+        "start": 75,
+        "uses": 2,
+        "place": 4,
+        "first": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "trial": "+6",
+        "motion": [
+          -2,
+          5
+        ],
+        "quotient": "656",
+        "residual": -116,
+        "sets": 1,
+        "prepare": [
+          1,
+          2
+        ],
+        "holding": {
+          "1": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 21,
+        "units": 15,
+        "start": 95,
+        "holding": {
+          "1": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 22,
+        "units": 15,
+        "start": 110,
+        "holding": {
+          "1": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 23,
+        "units": 20,
+        "start": 125,
+        "uses": 1,
+        "place": 5,
+        "first": [],
+        "trial": "-0",
+        "motion": [
+          1,
+          2
+        ],
+        "quotient": "6560",
+        "residual": -1159,
+        "sets": 2,
+        "prepare": [
+          2,
+          2
+        ],
+        "holding": {
+          "2": [
+            2,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 24,
+        "units": 20,
+        "start": 145,
+        "uses": 2,
+        "place": 6,
+        "first": [
+          1,
+          2,
+          3
+        ],
+        "trial": "-3",
+        "motion": [
+          2,
+          2
+        ],
+        "quotient": "65597",
+        "residual": 1378,
+        "sets": 1,
+        "prepare": [
+          -1,
+          -3
+        ],
+        "holding": {
+          "1": [
+            -1,
+            -3
+          ]
+        }
+      },
+      {
+        "turn": 25,
+        "units": 20,
+        "start": 165,
+        "uses": 1,
+        "place": 7,
+        "first": [
+          1,
+          2,
+          3
+        ],
+        "trial": "+3",
+        "motion": [
+          -1,
+          -3
+        ],
+        "quotient": "655973",
+        "residual": 821,
+        "sets": 2,
+        "prepare": [
+          0,
+          2
+        ],
+        "holding": {
+          "2": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 26,
+        "units": 20,
+        "start": 185,
+        "uses": 2,
+        "place": 8,
+        "first": [
+          1,
+          2
+        ],
+        "trial": "+2",
+        "motion": [
+          0,
+          2
+        ],
+        "quotient": "6559732",
+        "residual": -428,
+        "sets": 1,
+        "prepare": [
+          1,
+          5
+        ],
+        "holding": {
+          "1": [
+            1,
+            5
+          ]
+        }
+      },
+      {
+        "turn": 27,
+        "units": 20,
+        "start": 205,
+        "uses": 1,
+        "place": 9,
+        "first": [
+          1
+        ],
+        "trial": "-1",
+        "motion": [
+          1,
+          5
+        ],
+        "quotient": "65597319",
+        "residual": 41,
+        "sets": 2,
+        "prepare": [
+          0,
+          0
+        ],
+        "holding": {
+          "2": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "turn": 28,
+        "units": 20,
+        "start": 225,
+        "uses": 2,
+        "place": 10,
+        "first": [],
+        "trial": "+0",
+        "motion": [
+          0,
+          0
+        ],
+        "quotient": "655973190",
+        "residual": 414,
+        "sets": 1,
+        "prepare": [
+          0,
+          -4
+        ],
+        "holding": {
+          "1": [
+            0,
+            -4
+          ]
+        }
+      },
+      {
+        "turn": 29,
+        "units": 20,
+        "start": 245,
+        "uses": 1,
+        "place": 11,
+        "first": [
+          1
+        ],
+        "trial": "+1",
+        "motion": [
+          0,
+          -4
+        ],
+        "quotient": "6559731901",
+        "residual": -181,
+        "sets": 2,
+        "prepare": [
+          1,
+          2
+        ],
+        "holding": {
+          "2": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "turn": 30,
+        "units": 20,
+        "start": 265,
+        "uses": 2,
+        "place": 12,
+        "first": [],
+        "trial": "-0",
+        "motion": [
+          1,
+          2
+        ],
+        "quotient": "65597319010",
+        "residual": -1810,
+        "sets": 1,
+        "prepare": [
+          2,
+          9
+        ],
+        "holding": {
+          "1": [
+            2,
+            9
+          ]
+        }
+      },
+      {
+        "turn": 31,
+        "units": 20,
+        "start": 285,
+        "uses": 1,
+        "place": 13,
+        "first": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "trial": "-4",
+        "motion": [
+          2,
+          9
+        ],
+        "quotient": "655973190096",
+        "residual": -812,
+        "sets": 2,
+        "prepare": [
+          1,
+          -1
+        ],
+        "holding": {
+          "2": [
+            1,
+            -1
+          ]
+        }
+      },
+      {
+        "turn": 32,
+        "units": 20,
+        "start": 305,
+        "uses": 2,
+        "place": 14,
+        "first": [
+          1,
+          2
+        ],
+        "trial": "-2",
+        "motion": [
+          1,
+          -1
+        ],
+        "quotient": "6559731900958",
+        "residual": 528,
+        "sets": 1,
+        "prepare": [
+          0,
+          -5
+        ],
+        "holding": {
+          "1": [
+            0,
+            -5
+          ]
+        }
+      },
+      {
+        "turn": 33,
+        "units": 20,
+        "start": 325,
+        "uses": 1,
+        "place": 15,
+        "first": [
+          1
+        ],
+        "trial": "+1",
+        "motion": [
+          0,
+          -5
+        ],
+        "quotient": "65597319009581",
+        "residual": 959,
+        "sets": 2,
+        "prepare": [
+          0,
+          1
+        ],
+        "holding": {
+          "2": [
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  }
+}
