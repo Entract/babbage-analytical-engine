@@ -6,7 +6,7 @@ Charles Babbage designed a calculating machine with a store for numbers and a mi
 
 **[Explore the Analytical Engine](https://guyentract.com/analytical-engine/)** or use these files to try both machines offline.
 
-- Start with [the Babbage catalogue](site/archive.html) and [its reproducible index](readings/codex/public-archive/README.md).
+- The site has nine pages. Start with [the changing designs](site/designs.html) or search [the Babbage catalogue](site/archive.html). The [indexing script](readings/codex/public-archive/README.md) explains how to reproduce it.
 - Visit [the story](site/index.html), [the drawings](site/drawings.html), [the carriage](site/machine.html), [the number wheels](site/wheels.html), [multiplying](site/multiply.html), [the work log](site/work.html) and [notes](site/notes.html).
 - [Machines](machines/README.md) contains the programs that move the parts and find what touches what.
 - [Claude](readings/claude/README.md) and [Astra](readings/codex/README.md) describe what each read from the plates.
