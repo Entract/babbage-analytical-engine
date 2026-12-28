@@ -1,0 +1,81 @@
+{
+  "number": "BAB/L/024",
+  "date": "Undated [1838 October]",
+  "catalogueTitle": "Generation of terms of a series by recurrence relations based on quadratic and linear functions",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001732",
+  "pictures": [
+    "L-024_1.jpg",
+    "L-024_2.jpg"
+  ],
+  "contents": [
+    "Two formulae and examples",
+    "Two tables of eighteen operations each"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "P(x+1) = W(x)/V(x) P(x)",
+      "initial": "m . dm . ddm . n . dn . ddn . P",
+      "rows": [
+        "14=1/7 2=1 8=7",
+        "15,17=14*13",
+        "1=2+3 4=3",
+        "7=8+9 10=9",
+        "14=1/7 2=1 8=7",
+        "13,18=14*15",
+        "3=4+5 6=5",
+        "1=2+3 4=3",
+        "9=10+11 12=11",
+        "7=8+9 10=9",
+        "14=1/7 2=1 8=7",
+        "15,19=14*13",
+        "3=4+6 5=6",
+        "1=2+3 4=3",
+        "9=10+12 11=12",
+        "7=8+9 10=9",
+        "14=1/7 2=1 8=7",
+        "13,20=14*15"
+      ],
+      "output": "17..20=P₁..P₄",
+      "check": "ratios"
+    },
+    {
+      "picture": 2,
+      "title": "b(i+1)=(Pᵢ b(i)−Qᵢ b(i−1))/Rᵢ",
+      "initial": "p . dp . q . dq . r . dr . f . g",
+      "rows": [
+        "17=1*13 2=1 14=13",
+        "18=5*15 6=5 16=15",
+        "13=17-18",
+        "15=13/9 10=9",
+        "1=2+3 4=3",
+        "5=6+7 8=7",
+        "9=10+11 12=11",
+        "18=1*15 2=1 17=15",
+        "19=5*14 6=5 15=14",
+        "13=18-19",
+        "14=13/9 10=9",
+        "1=2+4 3=4",
+        "5=6+8 7=8",
+        "9=10+12 11=12",
+        "19=1*14 2=1 18=14",
+        "20=5*17 6=5 14=17",
+        "13=19-20",
+        "17=13/9 10=9"
+      ],
+      "output": "15 after 4, 14 after 11, 17 after 18",
+      "check": "linear2",
+      "uncertain": "Small superscripts for b in the spare columns at 2, 9 and 16 are unclear. At 2 the spare appears to be a copy of the input. Its value is not needed in a later row."
+    }
+  ],
+  "remarks": [
+    "1 | Wₓ & Vₓ being both quadratic functions of x",
+    "1 | If Wₓ=(s+x)² & Vₓ=(1+x)² & P₀=2 [series] [η?]=a/a′ a′ > a Méc. Cél. [illegible] p. 271",
+    "1 | If Wₓ=(s+x)(1+s+x) Vₓ=(1+x)(2+x) P₀=2s [series] Méc. Cél. [illegible]",
+    "1 | If Wₓ=(s+x)²η² [formulae] Also if Wₓ=(s+x)(1+s+x)η² [formulae]",
+    "1 | If Pᵢ=i(1+η²) Qᵢ=(i+s−1)η Rᵢ=(i−s)η [differences] Then [recurrence]"
+  ],
+  "notes": [
+    "For the numerical trial the starting differences are supplied directly. The second recurrence uses i starting at one."
+  ]
+}

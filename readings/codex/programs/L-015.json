@@ -1,0 +1,65 @@
+{
+  "number": "BAB/L/015",
+  "date": "1837 December 23",
+  "catalogueTitle": "Notation for determining the value of x from the three equations. Successive reduction of three simultaneous equations in three variables to find the solution for one variable",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001649",
+  "pictures": [
+    "L-015_1.jpg",
+    "L-015_2.jpg",
+    "L-015_3.jpg",
+    "L-015_4.jpg"
+  ],
+  "contents": [
+    "Back",
+    "Notation, method and counts",
+    "Ruled back",
+    "Table of operations"
+  ],
+  "tables": [
+    {
+      "picture": 4,
+      "title": "For determining the value of x from the three equations",
+      "initial": "a b c d A B C D p q r s",
+      "rows": [
+        "14=7*1 13=-7",
+        "15=7*2",
+        "16=7*4",
+        "17=3*5 7=-5",
+        "2=3*6 5=-6",
+        "18=3*8 6=-8",
+        "1=14-17",
+        "3=15-2",
+        "4=16-18",
+        "8=-6",
+        "6=-5",
+        "5=-7",
+        "7=-13",
+        "14=11*5",
+        "15=11*6",
+        "16=11*8",
+        "17=7*9",
+        "18=7*10",
+        "19=7*12",
+        "5=14-17",
+        "7=15-18",
+        "8=16-19",
+        "9=7*1",
+        "10=7*4",
+        "11=3*5",
+        "12=3*8",
+        "1=11-9",
+        "4=10-12",
+        "5=4/1"
+      ],
+      "output": "5=x",
+      "check": "solve3",
+      "uncertain": "The primes at 27–28 are close. Reading H′K−HK′ and MK′−M′K. A faint extra c′d or c′d entry under v4 at 3 and the pencil composition are unclear."
+    }
+  ],
+  "remarks": [
+    "2 | First by reducing them to two equations of the form [B] Secondly by reducing these two to one equivalent to H″x=M″ when x=M″/H″",
+    "2 | Method of solution. The coefficients of z in eq[ns] 1, 2 of (A) are equalized [ditto] 2 & 3 [ditto] Which gives the equations (B) by subtraction [In?] in which equations (B) the coefficients of y are equalized From which by subtraction arises the equation H″x=M″",
+    "2 | No. of necessary variables = 12 [ditto] Contingent or working [do] = 7 Total number of variables = 19"
+  ],
+  "notes": []
+}

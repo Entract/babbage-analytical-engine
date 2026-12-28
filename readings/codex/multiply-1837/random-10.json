@@ -1,0 +1,25 @@
+{
+  "registers": 10,
+  "levels": 10,
+  "seed": 18371237,
+  "products": 500,
+  "differences": 500,
+  "negative": 295,
+  "passes": 4520,
+  "idles": 9,
+  "longest": 30,
+  "largest": 8800419033,
+  "byWidth": {
+    "1": 35,
+    "2": 9,
+    "3": 11,
+    "4": 8,
+    "5": 10,
+    "6": 10,
+    "7": 12,
+    "8": 27,
+    "9": 115,
+    "10": 263
+  },
+  "failures": []
+}

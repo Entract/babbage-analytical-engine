@@ -1,0 +1,21 @@
+{
+  "registers": 5,
+  "levels": 6,
+  "seed": 18371232,
+  "products": 500,
+  "differences": 500,
+  "negative": 278,
+  "passes": 4311,
+  "idles": 5,
+  "longest": 27,
+  "largest": 961389,
+  "byWidth": {
+    "1": 51,
+    "2": 13,
+    "3": 15,
+    "4": 28,
+    "5": 145,
+    "6": 248
+  },
+  "failures": []
+}

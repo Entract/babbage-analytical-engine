@@ -26,8 +26,8 @@ export function bench({ VIEW, start, floors, reach, level = 0, moved }) {
   /* Seen from above, a higher storey is nearer to the eye than the lines on the floor. The drawing is stretched by as much, so that the lines stay under the parts */
   function sheet() {
     const P = S.P, F = S.F, h = view === 'above' ? P.cut - level : 0, high = P.y + P.d * Math.cos(P.po) - FLOOR, k = h > 0 && h < Math.min(3, high * .8) ? high / (high - h) : 1;
-    if (S.here.tower === S.machine) { const s = F.uSheet.value, b = s.base ??= s.clone(); s.set(P.x + (b.x - P.x) * k, P.z + (b.y - P.z) * k, b.z * k, b.w * k); }
-    else { const s = F.uSheet2.value, b = s.base ??= s.clone(), a = F.uAt2.value, c = a.base ??= a.clone(); s.set(b.x * k, b.y * k, b.z * k, b.w * k); a.x = P.x + (c.x - P.x) * k; a.y = P.z + (c.y - P.z) * k; }
+    const both = S.here.tower === S.machine && S.here.wheels; if (S.here.tower === S.machine) { const s = F.uSheet.value, b = s.base ??= s.clone(); s.set(P.x + (b.x - P.x) * k, P.z + (b.y - P.z) * k, b.z * k, b.w * k); }
+    if (S.here.wheels === S.machine || both) { const s = F.uSheet2.value, b = s.base ??= s.clone(), a = F.uAt2.value, c = a.base ??= a.clone(); s.set(b.x * k, b.y * k, b.z * k, b.w * k); a.x = P.x + (c.x - P.x) * k; a.y = P.z + (c.y - P.z) * k; }
   }
   function hands() {
     const f = $('#floor'), on = new Map(); let span = 0; const at = e => [e.clientX, e.clientY], gap = () => { const [a, b] = [...on.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]); }, mine = e => !e.target.closest('.deck');

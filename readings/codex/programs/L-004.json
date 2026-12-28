@@ -1,0 +1,63 @@
+{
+  "number": "BAB/L/004",
+  "date": "1837 August 16",
+  "catalogueTitle": "Solution of a single linear equation and reduction of two simultaneous equations in two variables to two independent linear equations",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001607",
+  "pictures": [
+    "L-004_1.jpg",
+    "L-004_2.jpg",
+    "L-004_3.jpg"
+  ],
+  "contents": [
+    "Three headings and explanation",
+    "Three reductions, 1, 5 and 5 rows",
+    "Ruled back"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Determination of x from the Equation ax−b=0",
+      "initial": "a b",
+      "rows": [
+        "3=2/1"
+      ],
+      "output": "3=ratio",
+      "check": "ratio"
+    },
+    {
+      "picture": 2,
+      "title": "Reduction to a single equation of the form Hx−M=0",
+      "initial": "a b c A B C",
+      "rows": [
+        "7=5/2",
+        "2=7*1",
+        "5=7*3",
+        "1=2-4",
+        "2=6-5"
+      ],
+      "output": "1=H 2=M",
+      "check": "reduceX"
+    },
+    {
+      "picture": 2,
+      "title": "Reduction to a single equation of the form Ky−M=0",
+      "initial": "a b c A B C",
+      "rows": [
+        "7=4/1",
+        "1=7*2",
+        "4=7*3",
+        "2=1-5",
+        "3=6-4"
+      ],
+      "output": "2=K 3=M",
+      "check": "reduceY"
+    }
+  ],
+  "remarks": [
+    "1 | The reduction is effected by making the coefficient of one of the unknowns in one of the equations equal to the coefficient of the same unknown in the other equation and subtracting the results as [equations]",
+    "1 | Had H = b′a − ba′ M = bc′ − b′c 4 Mult[ns] must have been made Instead of 2 [ditto] and 1 Division"
+  ],
+  "notes": [
+    "The second and third tables both empty the quotient on its first multiplication."
+  ]
+}

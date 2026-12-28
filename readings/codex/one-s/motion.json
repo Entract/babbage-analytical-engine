@@ -1,0 +1,120 @@
+{
+  "runs": [
+    {
+      "a": 473,
+      "b": 23,
+      "n": 0,
+      "frames": 16114,
+      "final": "00010879"
+    },
+    {
+      "a": 23,
+      "b": 101,
+      "n": 0,
+      "frames": 8791,
+      "final": "00002323"
+    },
+    {
+      "a": 99999,
+      "b": 9,
+      "n": 0,
+      "frames": 28163,
+      "final": "00899991"
+    },
+    {
+      "a": 10000,
+      "b": 1,
+      "n": 1,
+      "frames": 6323,
+      "final": "00009999"
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "n": 1,
+      "frames": 6323,
+      "final": "99999999"
+    },
+    {
+      "a": 760,
+      "b": 135,
+      "n": 2,
+      "frames": 9331,
+      "final": "00000490"
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "n": 0,
+      "frames": 1288,
+      "final": "00000000"
+    },
+    {
+      "a": 11,
+      "b": 10,
+      "n": 0,
+      "frames": 5850,
+      "final": "00000110"
+    }
+  ],
+  "poses": 82183,
+  "stages": {
+    "rest": 68,
+    "K opens": 7420,
+    "u sinks": 235,
+    "u turns": 6912,
+    "u rises": 235,
+    "K closes": 7420,
+    "u returns": 768,
+    "P rises": 1368,
+    "N rises": 493,
+    "insert pegs": 1300,
+    "release pegs": 1300,
+    "select wheels": 1430,
+    "open wedges": 1040,
+    "select arms": 539,
+    "sweep": 28080,
+    "withdraw arms": 539,
+    "free turn": 3120,
+    "close wedges": 3250,
+    "withdraw wheels": 1430,
+    "N levels": 609,
+    "G clears h": 1512,
+    "E rises": 1365,
+    "E lowers": 1365,
+    "G turns": 3024,
+    "G lowers": 1260,
+    "G returns": 1512,
+    "G rises": 1260,
+    "P lowers": 1368,
+    "E at top": 60,
+    "N returns": 1585,
+    "raise S": 100,
+    "lower S": 100,
+    "N sinks": 116
+  },
+  "tested": 1630385,
+  "unique": 54840,
+  "margins": {
+    "engagement G": 0.38959999999999984,
+    "GS left": -0.0000017429780906075276,
+    "GS right": -0.0000013293872340447432,
+    "engagement J": 0.5349999999999997,
+    "JL left": -0.0000018258305367613303,
+    "JL right": -0.0000013647946647821207,
+    "SL left": -3.1143759352675326e-7,
+    "SL right": -3.2098566367377845e-7,
+    "peg": -6.938893903907228e-18,
+    "SP vertical": -5.551115123125783e-17,
+    "P lower margin": 1.533,
+    "P upper margin": 0.2709999999999998,
+    "S P": 0,
+    "AJ left": -6.574471881903854e-7,
+    "AJ right": -0.0000018992249927740623,
+    "AG left": -2.4792354869074273e-7,
+    "AG right": -0.0000015167999601328752,
+    "sector": 0,
+    "upper flange": 0
+  },
+  "errors": 0
+}

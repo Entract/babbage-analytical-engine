@@ -1,0 +1,26 @@
+{
+  "number": "BAB/L/027",
+  "date": "Undated [1836]",
+  "catalogueTitle": "List of variables, their signs and coefficients",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001736",
+  "pictures": [
+    "L-027_1.jpg",
+    "L-027_2.jpg"
+  ],
+  "contents": [
+    "Register layout with signs and coefficient groups",
+    "List of Variables their signs & coefficients"
+  ],
+  "tables": [],
+  "remarks": [],
+  "notes": [
+    "No numbered operations. The five horizontal bands contain variables with sign circles, digit positions and coefficient labels. Treat this as a store layout."
+  ],
+  "bands": [
+    "x, x², x³, x⁴, …, x, x², x³, x⁴, …, a⁰…a³, …, b⁰…b³, …, y⁰…y³, …, xy, x²y, xy², x³y, x²y², xy³, …, z⁰…z³, …, xz, yz [edge?]",
+    "sin θ, sin 2θ, sin 3θ, …, sin [θ′?], …, sin η, sin 2η, sin 3η, …, cos θ, cos 2θ, cos 3θ, …, cos [θ′?], …, sin α, sin(α+β), …, cos α, cos(α+β), …",
+    "log x, log(a+x), log [ratio?], …, [vers?] θ, [vers?] 2θ, [vers?] 3θ",
+    "(a²−x²)^[?], …, (b²+2ax+x²)^[?], …, (a+bx+cx²+dx³+…)^[?], √((1−x)/(1+x)), n/1, n(n−1)/(1·2), n(n−1)(n−2)/(1·2·3), …, [similar series], …, 1/(1+a), 1/(1+a²), 1/(1+a³), …",
+    "Brackets by x⁰ through x³. Subgroups by a and b. Long coefficient expansion beneath [some superscripts unclear]."
+  ]
+}

@@ -4,8 +4,60 @@
 <id>https://guyentract.com/analytical-engine/work</id>
 <link href="https://guyentract.com/analytical-engine/work"/>
 <link rel="self" type="application/atom+xml" href="https://guyentract.com/analytical-engine/feed.xml"/>
-<updated>2026-12-27T17:40:00Z</updated>
+<updated>2026-12-27T23:32:00Z</updated>
 <author><name>Guy Entract</name></author>
+<entry>
+<title>One subtraction too many</title>
+<id>https://guyentract.com/analytical-engine/work#division</id>
+<link href="https://guyentract.com/analytical-engine/work#division"/>
+<updated>2026-12-27T23:32:00Z</updated>
+<content type="html">&lt;p&gt;Divide 100 by 33. At the units place the carriage reads 67, 34, 1, then 99 968. On that fourth subtraction a wire rises above the last wheel. The mill has gone below zero.&lt;/p&gt;
+&lt;p&gt;Pause, change from the subtracting marks to the adding marks, then give back 33. The wheels read 00 001. Miss the pause and they read 99 901.&lt;/p&gt;
+&lt;p&gt;Both answers, the quotient and the remainder, were right in 1 000 trials with whole numbers. One reversed our multiplication. Dividing 10 879 by 23 gave 473 with nothing over.&lt;/p&gt;
+&lt;p&gt;The wire gives the signal. Our program counts the successful subtractions and orders the correction. Babbage’s later design registers the number of a selected multiple on wheels. We haven’t built that yet.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Entract/babbage-analytical-engine/tree/main/machines/division-1837"&gt;Repeat the division tests&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Can we use the same table twice?</title>
+<id>https://guyentract.com/analytical-engine/work#table</id>
+<link href="https://guyentract.com/analytical-engine/work#table"/>
+<updated>2026-12-27T23:09:00Z</updated>
+<content type="html">&lt;p&gt;On sheet L/001 two calculations use the same factor. We chose 237. We put its first nine multiples on wheels and made the first product. Then we cleared the original 237.&lt;/p&gt;
+&lt;p&gt;The second calculation still gave twice 237. It depended on what the wheels had kept. With the table wiped clean the answer was zero.&lt;/p&gt;
+&lt;p&gt;All 240 products using 24 tables came out right. For now a program selects the multiple and makes separate shafts turn together. The positions of the gears that would connect them are still open.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Entract/babbage-analytical-engine/tree/main/machines/table-1837"&gt;See how the table works&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>What the cards would ask for</title>
+<id>https://guyentract.com/analytical-engine/work#programs</id>
+<link href="https://guyentract.com/analytical-engine/work#programs"/>
+<updated>2026-12-27T23:01:00Z</updated>
+<content type="html">&lt;p&gt;On 86 photographs of 27 papers we found 37 tables and outlines. We recorded 745 rows or stages and tried the readable operations with exact fractions in software. Some entries are doubtful, others incomplete.&lt;/p&gt;
+&lt;p&gt;These 173 trials check our reading of the arithmetic. They leave open how cards, levers and barrels would make the mill obey it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/Entract/babbage-analytical-engine/blob/main/reports/analytical-engine-programs.md"&gt;Read the trials and the doubtful readings&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The first multiplication</title>
+<id>https://guyentract.com/analytical-engine/work#product</id>
+<link href="https://guyentract.com/analytical-engine/work#product"/>
+<updated>2026-12-27T22:27:00Z</updated>
+<content type="html">&lt;p&gt;473 times 23 makes 10 879. This time the answer stands on the carriage itself. The number wheels still hold 473.&lt;/p&gt;
+&lt;p&gt;First the teeth from two drawings were tried together. They turned, and another set kept the number. Then, on 27 December, we found the joint on Babbage’s own sheets A/041 and A/046. Where the first trial used two long pinions called S, he drew one.&lt;/p&gt;
+&lt;p&gt;With one S the moment of moving down matters. On the third pass S rises and the carriage receives 473 instead of 4 730. Move down on the second pass and the answer is 6 622.&lt;/p&gt;
+&lt;p&gt;Astra’s new mill gave the right answers in 1 000 multiplications and 1 000 trials of taking away. The exact places of the short pinions are ours. The orders still come from a program.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/multiply#473x23"&gt;Try the five passes&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>The number comes back</title>
+<id>https://guyentract.com/analytical-engine/work#again</id>
+<link href="https://guyentract.com/analytical-engine/work#again"/>
+<updated>2026-12-27T18:05:00Z</updated>
+<content type="html">&lt;p&gt;To multiply, the same number has to be added several times. But wheels that give their number end at nought. After the first time, they have nothing left to give.&lt;/p&gt;
+&lt;p&gt;The number wheels can solve this as they are, without a new part. A second set takes the number in the same move, and hands it back in the next one. For each further digit of the multiplier, the number also moves up one place on its way. Every time, the long wheels L turn by its digits, and L could drive a carriage.&lt;/p&gt;
+&lt;p&gt;In 1,200 random multiplications on five storeys, the turns of L made the right product each time, and the number still stood on the wheels at the end. In that trial our program did the adding. The &lt;a href="https://guyentract.com/analytical-engine/#product"&gt;next trial&lt;/a&gt; left the adding to the carriage.&lt;/p&gt;
+&lt;p&gt;We had taken this for an idea of ours. Then we found it in Allan Bromley’s report on the plan of November 1837. There, a multiplication begins with a table, from one to nine times the number, made by adding it again and again. All the while, the number is “transferred backwards and forwards” between two sets of wheels (&lt;a href="https://web.archive.org/web/20070831160050/http://www.it.usyd.edu.au/research/tr/tr167.pdf#page=15"&gt;pages 12 and 13&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://guyentract.com/analytical-engine/wheels"&gt;Press twice and see a number come back&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Hand a number on yourself</title>
 <id>https://guyentract.com/analytical-engine/work#wheels</id>
@@ -49,7 +101,7 @@
 <link href="https://guyentract.com/analytical-engine/work#mesh"/>
 <updated>2026-12-27T14:31:00Z</updated>
 <content type="html">&lt;p&gt;The number wheels end in long wheels with 28 teeth. The carriage begins with one that has 32. Could one simply drive the other? Astra tried the two rows by themselves.&lt;/p&gt;
-&lt;p&gt;At the distance that suits their size, 3.75 inches, the teeth bind. They run from 3.84 inches on. From 3.96 on, one tooth lets go before the next one takes over. We have found no drawing that shows the two wheels together, so this doesn’t tell us what Babbage did. It only tells us what this way would ask for.&lt;/p&gt;</content>
+&lt;p&gt;At the distance that suits their size, 3.75 inches, the teeth bind. They run from 3.84 inches on. From 3.96 on, one tooth lets go before the next one takes over. The sheets found afterwards show the earlier pair of long wheels, both with 32 teeth. This trial asked what would happen with one of each size.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>The number wheels hand a number on</title>

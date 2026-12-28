@@ -1,0 +1,131 @@
+{
+  "number": "BAB/L/023",
+  "date": "1838 June 7",
+  "catalogueTitle": "Notation of a formula for multiplication",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001729",
+  "pictures": [
+    "L-023_1.jpg",
+    "L-023_2.jpg",
+    "L-023_3.jpg"
+  ],
+  "contents": [
+    "Operation cards, table, backing instructions and results",
+    "Notation and method",
+    "Back"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Notation of a Formula for the Mult[n] of A+Bx+Cx²… by a+bx+cx²…",
+      "initial": "Δ=1 T=0 C=0 Const=1",
+      "rows": [
+        "T,C=0+1",
+        "m=A*a",
+        "s=0+m",
+        "C=1-1",
+        "T,C=1+1",
+        "m=A*b",
+        "s=0+m",
+        "C=2-1",
+        "m=B*a",
+        "s=s+m",
+        "C=1-1",
+        "T,C=2+1",
+        "m=A*c",
+        "s=0+m",
+        "C=3-1",
+        "m=B*b",
+        "s=s+m",
+        "C=2-1",
+        "m=C*a",
+        "s=s+m",
+        "C=1-1",
+        "T,C=3+1",
+        "m=A*d",
+        "s=0+m",
+        "C=4-1",
+        "m=B*c",
+        "s=s+m",
+        "C=3-1",
+        "m=C*b",
+        "s=s+m",
+        "C=2-1",
+        "m=D*a",
+        "s=s+m",
+        "C=1-1",
+        "T,C=4+1"
+      ],
+      "output": "Aa Ab+Ba Ac+Bb+Ca Ad+Bc+Cb+Da",
+      "check": "cardloop",
+      "operationCards": [
+        "Diff Table +",
+        "A a × +",
+        "Comb[l] No 1 − [sign indistinct in diagram]"
+      ],
+      "letterMoves": {
+        "6": [
+          0,
+          1
+        ],
+        "9": [
+          1,
+          -1
+        ],
+        "13": [
+          -1,
+          2
+        ],
+        "16": [
+          1,
+          -1
+        ],
+        "19": [
+          1,
+          -1
+        ],
+        "23": [
+          -2,
+          3
+        ],
+        "26": [
+          1,
+          -1
+        ],
+        "29": [
+          1,
+          -1
+        ],
+        "32": [
+          1,
+          -1
+        ],
+        "first": "Z and Y in gear"
+      },
+      "Yback": [
+        8,
+        15,
+        18,
+        25,
+        28,
+        31
+      ],
+      "Zback": [
+        4,
+        11,
+        21,
+        34
+      ]
+    }
+  ],
+  "remarks": [
+    "2 | By means of combinatorial cards connected with the operation cards There are three groups of cards. The first makes the combinatorial Numbers (in this case the series 1, 2, 3) The second relates to the operations on the coeffts in this case × and +. The third group relates to the use of the combinatorial numbers. The backing apparatus Y backs the cards to the beginning of the formula cards. The backing apparatus Z backs them to the beginning of the cards forming the combinatorial numbers.",
+    "1 | Cards for making the Combinatorial numbers [1 Card] Cards of Formulae [2 Cards] Cards by which the Comb[l] numbers are used [1 Card]",
+    "1 | See Sketch Book Vol. 3, p. 228, fig. 1",
+    "1 | N.B. The ungearing and gearing again of Y is only necessary if in passing to its zero [line?] it gives any order",
+    "1 | [Q?] Cards in this Not[n] denote the [sense?] of the Cards",
+    "1 | N.B. 252·5 hours req[d] to obtain 100 terms of the Product see p 300 Vol 3 Sketch book"
+  ],
+  "notes": [
+    "The last line gives time in hours. It does not say turns of the hand. Letter moves are advance positive, back negative, big then small. The final pair of ones on the fourth pass is written near the addition. Row 35 starts another term."
+  ]
+}

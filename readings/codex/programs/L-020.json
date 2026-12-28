@@ -1,0 +1,171 @@
+{
+  "number": "BAB/L/020",
+  "date": "1840 July 31",
+  "catalogueTitle": "Notation of the reduction of the three equations. Successive reductions of three simultaneous equations in three variables to find the value of one variable",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001682",
+  "pictures": [
+    "L-020_1.jpg",
+    "L-020_2.jpg",
+    "L-020_3.jpg"
+  ],
+  "contents": [
+    "Two tables, continuing 19",
+    "Back",
+    "Notation and comment on products"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Reduction of 3 equations",
+      "initial": ". B C D E . F G H I . J K L M",
+      "rows": [
+        "18=7*3",
+        "19=2*8",
+        "3=18-19",
+        "18=7*4",
+        "19=2*9",
+        "4=18-19",
+        "18=7*5",
+        "19=2*10",
+        "5=18-19",
+        "18=12*8",
+        "19=7*13",
+        "8=18-19",
+        "18=12*9",
+        "19=7*14",
+        "9=18-19",
+        "18=12*10",
+        "19=7*15",
+        "10=18-19"
+      ],
+      "output": "3,4,5,8,9,10",
+      "check": "cards3",
+      "pivots": [
+        2,
+        7,
+        12
+      ],
+      "results": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "products": [
+        18,
+        19
+      ],
+      "giveRestore": {
+        "1": [
+          7
+        ],
+        "2": [
+          2,
+          8
+        ],
+        "4": [
+          7
+        ],
+        "5": [
+          2,
+          9
+        ],
+        "7": [
+          7
+        ],
+        "8": [
+          10
+        ],
+        "10": [
+          12
+        ],
+        "11": [
+          7
+        ],
+        "13": [
+          12
+        ],
+        "14": [
+          7
+        ]
+      },
+      "variableCards": [
+        "7>17 3>0 17>7 0>18",
+        "2>16 8>17 16>2 17>8 0>19",
+        "18>0 19>0 0>3",
+        "7>17 4>0 17>7 0>18",
+        "2>16 9>17 16>2 17>9 0>19",
+        "18>0 19>0 0>4",
+        "7>17 5>0 17>7 0>18",
+        "2>0 10>17 17>10 0>19",
+        "18>0 19>0 0>5",
+        "12>16 8>0 16>12 0>18",
+        "7>17 13>0 17>7 0>19",
+        "18>0 19>0 0>8",
+        "12>16 9>0 16>12 0>18",
+        "7>17 14>0 17>7 0>19",
+        "18>0 19>0 0>9",
+        "12>0 10>0 0>18",
+        "7>0 15>0 0>19",
+        "18>0 19>0 0>10"
+      ],
+      "cardCount": 66
+    },
+    {
+      "picture": 1,
+      "title": "Reduction of 2 equations",
+      "initial": ". . g d e . . h f k",
+      "rows": [
+        "22=8*4",
+        "23=3*9",
+        "4=22-23",
+        "22=8*5",
+        "23=3*10",
+        "5=22-23",
+        "22=-5/4"
+      ],
+      "output": "22=z",
+      "check": "cards2",
+      "pivots": [
+        3,
+        8
+      ],
+      "results": [
+        4,
+        5
+      ],
+      "products": [
+        22,
+        23
+      ],
+      "giveRestore": {
+        "1": [
+          8
+        ],
+        "2": [
+          3
+        ]
+      },
+      "variableCards": [
+        "8>21 4>0 21>8 0>22",
+        "3>21 9>0 21>3 0>23",
+        "22>0 23>0 0>4",
+        "8>0 5>0 0>22",
+        "3>0 10>0 0>23",
+        "22>0 23>0 0>5",
+        "4>0 5>0 0>22"
+      ],
+      "cardCount": 23
+    }
+  ],
+  "remarks": [
+    "3 | continuation of No 19",
+    "3 | A product as it requires three variables to contain it for it may consist of [80?] figures divided on three variables into Head middle & tail"
+  ],
+  "notes": [
+    "The ink operations and outputs are transcribed separately from the card pairs. Pairs are normalised by the visible repeated groups and complement columns. A few faint or torn subscripts in the cards cannot be certified individually. Pairs x>y mean give x to y. 0 is the mill. The arithmetic rows collapse each return and the two-step moves of B or γ. Columns with primes ordered by rows.",
+    "The running count starts at 136, adds 66 then 20 and finally 3 to give 225. The bottom table includes the division −e/d."
+  ]
+}

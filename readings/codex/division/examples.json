@@ -1,0 +1,1172 @@
+{
+  "examples": {
+    "10879/23": {
+      "reason": "complete",
+      "quotient": "473",
+      "remainder": "0",
+      "stats": {
+        "subtractions": 18,
+        "restores": 4,
+        "changes": 7,
+        "shifts": 6
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "00023"
+        },
+        {
+          "action": "align",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "00230"
+        },
+        {
+          "action": "align",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "02300"
+        },
+        {
+          "action": "align",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "23000"
+        },
+        {
+          "action": "-",
+          "place": 3,
+          "carriage": "87879",
+          "divisor": "23000",
+          "plus": "76768",
+          "minus": "87879",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 3,
+          "carriage": "87879",
+          "divisor": "23000",
+          "plus": "87879",
+          "minus": "98980",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "23000",
+          "plus": "10879",
+          "minus": "21980",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "23000",
+          "digit": 0
+        },
+        {
+          "action": "change",
+          "place": 3,
+          "carriage": "10879",
+          "divisor": "23000",
+          "plus": "09768",
+          "minus": "10879",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 2,
+          "carriage": "10879",
+          "divisor": "02300"
+        },
+        {
+          "action": "-",
+          "place": 2,
+          "carriage": "08579",
+          "divisor": "02300",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 2,
+          "carriage": "06279",
+          "divisor": "02300",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 2,
+          "carriage": "03979",
+          "divisor": "02300",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 2,
+          "carriage": "01679",
+          "divisor": "02300",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 2,
+          "carriage": "99379",
+          "divisor": "02300",
+          "plus": "88268",
+          "minus": "99379",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 2,
+          "carriage": "99379",
+          "divisor": "02300",
+          "plus": "99379",
+          "minus": "00480",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 2,
+          "carriage": "01679",
+          "divisor": "02300",
+          "plus": "01679",
+          "minus": "12780",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 2,
+          "carriage": "01679",
+          "divisor": "02300",
+          "digit": 4
+        },
+        {
+          "action": "change",
+          "place": 2,
+          "carriage": "01679",
+          "divisor": "02300",
+          "plus": "90568",
+          "minus": "01679",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 1,
+          "carriage": "01679",
+          "divisor": "00230"
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "01449",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "01219",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00989",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00759",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00529",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00299",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00069",
+          "divisor": "00230",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "99839",
+          "divisor": "00230",
+          "plus": "88728",
+          "minus": "99839",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "99839",
+          "divisor": "00230",
+          "plus": "99839",
+          "minus": "00940",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 1,
+          "carriage": "00069",
+          "divisor": "00230",
+          "plus": "00069",
+          "minus": "11170",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 1,
+          "carriage": "00069",
+          "divisor": "00230",
+          "digit": 7
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "00069",
+          "divisor": "00230",
+          "plus": "99958",
+          "minus": "00069",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 0,
+          "carriage": "00069",
+          "divisor": "00023"
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00046",
+          "divisor": "00023",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00023",
+          "divisor": "00023",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00023",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "99977",
+          "divisor": "00023",
+          "plus": "88866",
+          "minus": "99977",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 0,
+          "carriage": "99977",
+          "divisor": "00023",
+          "plus": "99977",
+          "minus": "00088",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00023",
+          "plus": "00000",
+          "minus": "11111",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00023",
+          "digit": 3
+        }
+      ]
+    },
+    "100/33": {
+      "reason": "complete",
+      "quotient": "3",
+      "remainder": "1",
+      "stats": {
+        "subtractions": 5,
+        "restores": 2,
+        "changes": 3,
+        "shifts": 2
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 1,
+          "carriage": "00100",
+          "divisor": "00033"
+        },
+        {
+          "action": "align",
+          "place": 1,
+          "carriage": "00100",
+          "divisor": "00330"
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "99770",
+          "divisor": "00330",
+          "plus": "88669",
+          "minus": "99770",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "99770",
+          "divisor": "00330",
+          "plus": "99770",
+          "minus": "00881",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 1,
+          "carriage": "00100",
+          "divisor": "00330",
+          "plus": "00100",
+          "minus": "11211",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 1,
+          "carriage": "00100",
+          "divisor": "00330",
+          "digit": 0
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "00100",
+          "divisor": "00330",
+          "plus": "99099",
+          "minus": "00100",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 0,
+          "carriage": "00100",
+          "divisor": "00033"
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00067",
+          "divisor": "00033",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00034",
+          "divisor": "00033",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "00033",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "99968",
+          "divisor": "00033",
+          "plus": "88857",
+          "minus": "99968",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 0,
+          "carriage": "99968",
+          "divisor": "00033",
+          "plus": "99968",
+          "minus": "00079",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "00033",
+          "plus": "00001",
+          "minus": "11112",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "00033",
+          "digit": 3
+        }
+      ]
+    },
+    "10000/9999": {
+      "reason": "complete",
+      "quotient": "1",
+      "remainder": "1",
+      "stats": {
+        "subtractions": 3,
+        "restores": 2,
+        "changes": 3,
+        "shifts": 2
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 1,
+          "carriage": "10000",
+          "divisor": "09999"
+        },
+        {
+          "action": "align",
+          "place": 1,
+          "carriage": "10000",
+          "divisor": "99990"
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "10010",
+          "divisor": "99990",
+          "plus": "09909",
+          "minus": "10010",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "10010",
+          "divisor": "99990",
+          "plus": "10010",
+          "minus": "21121",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 1,
+          "carriage": "10000",
+          "divisor": "99990",
+          "plus": "10000",
+          "minus": "21111",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 1,
+          "carriage": "10000",
+          "divisor": "99990",
+          "digit": 0
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "10000",
+          "divisor": "99990",
+          "plus": "09999",
+          "minus": "10000",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 0,
+          "carriage": "10000",
+          "divisor": "09999"
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "09999",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "90002",
+          "divisor": "09999",
+          "plus": "89991",
+          "minus": "90002",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 0,
+          "carriage": "90002",
+          "divisor": "09999",
+          "plus": "90002",
+          "minus": "01113",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "09999",
+          "plus": "00001",
+          "minus": "11112",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 0,
+          "carriage": "00001",
+          "divisor": "09999",
+          "digit": 1
+        }
+      ]
+    },
+    "14/9": {
+      "reason": "complete",
+      "quotient": "1",
+      "remainder": "5",
+      "stats": {
+        "subtractions": 3,
+        "restores": 2,
+        "changes": 3,
+        "shifts": 2
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 1,
+          "carriage": "00014",
+          "divisor": "00009"
+        },
+        {
+          "action": "align",
+          "place": 1,
+          "carriage": "00014",
+          "divisor": "00090"
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "99924",
+          "divisor": "00090",
+          "plus": "88813",
+          "minus": "99924",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "99924",
+          "divisor": "00090",
+          "plus": "99924",
+          "minus": "00035",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 1,
+          "carriage": "00014",
+          "divisor": "00090",
+          "plus": "00014",
+          "minus": "11125",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 1,
+          "carriage": "00014",
+          "divisor": "00090",
+          "digit": 0
+        },
+        {
+          "action": "change",
+          "place": 1,
+          "carriage": "00014",
+          "divisor": "00090",
+          "plus": "99903",
+          "minus": "00014",
+          "next": "-",
+          "spare": "00000"
+        },
+        {
+          "action": "down",
+          "place": 0,
+          "carriage": "00014",
+          "divisor": "00009"
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00005",
+          "divisor": "00009",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "99996",
+          "divisor": "00009",
+          "plus": "88885",
+          "minus": "99996",
+          "height": 0.564
+        },
+        {
+          "action": "change",
+          "place": 0,
+          "carriage": "99996",
+          "divisor": "00009",
+          "plus": "99996",
+          "minus": "00007",
+          "next": "+",
+          "spare": "00000"
+        },
+        {
+          "action": "+",
+          "place": 0,
+          "carriage": "00005",
+          "divisor": "00009",
+          "plus": "00005",
+          "minus": "11116",
+          "height": 0.564
+        },
+        {
+          "action": "register",
+          "place": 0,
+          "carriage": "00005",
+          "divisor": "00009",
+          "digit": 1
+        }
+      ]
+    },
+    "17/0": {
+      "reason": "trial limit",
+      "quotient": null,
+      "remainder": null,
+      "stats": {
+        "subtractions": 12,
+        "restores": 0,
+        "changes": 0,
+        "shifts": 1
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000"
+        },
+        {
+          "action": "align",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000"
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 1,
+          "carriage": "00017",
+          "divisor": "00000",
+          "height": 0
+        }
+      ]
+    },
+    "0/0": {
+      "reason": "trial limit",
+      "quotient": null,
+      "remainder": null,
+      "stats": {
+        "subtractions": 12,
+        "restores": 0,
+        "changes": 0,
+        "shifts": 0
+      },
+      "events": [
+        {
+          "action": "enter",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000"
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        },
+        {
+          "action": "-",
+          "place": 0,
+          "carriage": "00000",
+          "divisor": "00000",
+          "height": 0
+        }
+      ]
+    }
+  },
+  "first": {
+    "reason": "no return through zero",
+    "quotient": null,
+    "remainder": null,
+    "stats": {
+      "subtractions": 1,
+      "restores": 1,
+      "changes": 0,
+      "shifts": 1
+    },
+    "events": [
+      {
+        "action": "enter",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00033"
+      },
+      {
+        "action": "align",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330"
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "99770",
+        "divisor": "00330",
+        "plus": "88669",
+        "minus": "99770",
+        "height": 0.564
+      },
+      {
+        "action": "+",
+        "place": 1,
+        "carriage": "99000",
+        "divisor": "00330",
+        "height": 0
+      }
+    ]
+  },
+  "missed": {
+    "reason": "no return through zero",
+    "quotient": null,
+    "remainder": null,
+    "stats": {
+      "subtractions": 5,
+      "restores": 2,
+      "changes": 2,
+      "shifts": 2
+    },
+    "events": [
+      {
+        "action": "enter",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00033"
+      },
+      {
+        "action": "align",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330"
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "99770",
+        "divisor": "00330",
+        "plus": "88669",
+        "minus": "99770",
+        "height": 0.564
+      },
+      {
+        "action": "change",
+        "place": 1,
+        "carriage": "99770",
+        "divisor": "00330",
+        "plus": "99770",
+        "minus": "00881",
+        "next": "+",
+        "spare": "00000"
+      },
+      {
+        "action": "+",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330",
+        "plus": "00100",
+        "minus": "11211",
+        "height": 0.564
+      },
+      {
+        "action": "register",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330",
+        "digit": 0
+      },
+      {
+        "action": "change",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330",
+        "plus": "99099",
+        "minus": "00100",
+        "next": "-",
+        "spare": "00000"
+      },
+      {
+        "action": "down",
+        "place": 0,
+        "carriage": "00100",
+        "divisor": "00033"
+      },
+      {
+        "action": "-",
+        "place": 0,
+        "carriage": "00067",
+        "divisor": "00033",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 0,
+        "carriage": "00034",
+        "divisor": "00033",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 0,
+        "carriage": "00001",
+        "divisor": "00033",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 0,
+        "carriage": "99968",
+        "divisor": "00033",
+        "plus": "88857",
+        "minus": "99968",
+        "height": 0.564
+      },
+      {
+        "action": "+",
+        "place": 0,
+        "carriage": "99901",
+        "divisor": "00033",
+        "height": 0
+      }
+    ]
+  },
+  "blind": {
+    "reason": "trial limit",
+    "quotient": null,
+    "remainder": null,
+    "stats": {
+      "subtractions": 12,
+      "restores": 0,
+      "changes": 0,
+      "shifts": 1
+    },
+    "events": [
+      {
+        "action": "enter",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00033"
+      },
+      {
+        "action": "align",
+        "place": 1,
+        "carriage": "00100",
+        "divisor": "00330"
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "99770",
+        "divisor": "00330",
+        "plus": "88669",
+        "minus": "99770",
+        "height": 0.564
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "99440",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "99110",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "98780",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "98450",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "98120",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "97790",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "97460",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "97130",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "96800",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "96470",
+        "divisor": "00330",
+        "height": 0
+      },
+      {
+        "action": "-",
+        "place": 1,
+        "carriage": "96140",
+        "divisor": "00330",
+        "height": 0
+      }
+    ]
+  }
+}

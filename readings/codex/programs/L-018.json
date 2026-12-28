@@ -1,0 +1,94 @@
+{
+  "number": "BAB/L/018",
+  "date": "1841 August 9",
+  "catalogueTitle": "Notation for computing the elliptic radius vector by having the eccentricity and the mean anomaly",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001666",
+  "pictures": [
+    "L-018_1.jpg",
+    "L-018_2.jpg",
+    "L-018_3.jpg"
+  ],
+  "contents": [
+    "Back",
+    "Table carrying the earlier date",
+    "Revised formula"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Computation of B₆,₁₈",
+      "initial": "P P dP dP Q . dQ . ddQ . dddQ . B",
+      "rows": [
+        "14=1/5 2=1 6=5",
+        "15,16=14*13",
+        "1=2+3",
+        "5=6+7 8=7",
+        "14=1/5 2=1 6=5",
+        "13,17=14*16",
+        "1=2+4 3=4",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "14=1/5 2=1 6=5",
+        "16,18=14*17",
+        "1=2+3 4=3",
+        "9=10+11 12=11",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "14=1/5 2=1 6=5",
+        "17,19=14*18",
+        "1=2+4 3=4",
+        "9=10+12 11=12",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "14=1/5 2=1 6=5",
+        "18,20=14*19",
+        "1=2+3 4=3",
+        "9=10+11 12=11",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "14=1/5 2=1 6=5",
+        "19,21=14*20"
+      ],
+      "output": "B₆,₈ … B₆,₁₈",
+      "check": "radius",
+      "dateOnTable": "1 Oct 1838",
+      "case": "n=6, p=0, P₀=288, ΔP=72, Q₀=168, ΔQ=344, Δ²Q=224, Δ³Q=48",
+      "placements": [
+        [
+          15,
+          16
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "signs": "- + - + - + -"
+    }
+  ],
+  "remarks": [
+    "3 | [reference to] Not[n] no 17 dated 1 Oct. 18[38]",
+    "3 | Let n=6 p=0 [values]",
+    "2 | B₆,₆ has a − [then + − + − +] B₆,₁₈ has a sign −"
+  ],
+  "notes": [
+    "The cover formula gives Bₙ,ₙ₊₂ₚ₊₂ = −Pₚ Bₙ,ₙ₊₂ₚ / Qₚ with Pₚ=n²(n+2+2p), Qₚ=4(1+p)(1+n+p)(n+2p). Operations on magnitudes and signs are separate. Braces and adjacent moves are normalised to parallel assignments.",
+    "The table is dated 1838. The 1841 cover gives B₆,₆=−27a/80. The last calculation appears to read 6561/1971200 times B₆,₆ and −177147a/157696000."
+  ]
+}

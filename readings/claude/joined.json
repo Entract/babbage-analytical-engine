@@ -1,0 +1,582 @@
+{
+ "what": "The number wheels and the carriage in gear: the broad head of L (28 teeth) drives the broad wheel of S (32 teeth). Random calculations from a seed, made with joined.mjs on 27 December 2026. Right means: the carriage reads the result, the number still stands on the wheels, the other set stands at nought. beside: how many degrees P stood beside its gap at most when it rose.",
+ "multiplications": {
+  "3.81 inches": {
+   "of": 748,
+   "right": 748,
+   "passes": 7233
+  },
+  "3.79 to 3.88 inches": {
+   "of": 1080,
+   "right": 1080,
+   "passes": 10498
+  },
+  "3.90 to 3.97 inches": {
+   "of": 145,
+   "right": 140,
+   "passes": 1190
+  },
+  "3.98 inches": {
+   "of": 89,
+   "right": 4,
+   "passes": 34
+  }
+ },
+ "taking_away": {
+  "3.81 inches": {
+   "of": 385,
+   "right": 385,
+   "passes": 1143
+  },
+  "3.79 to 3.94 inches": {
+   "of": 652,
+   "right": 652,
+   "passes": 1992
+  }
+ },
+ "outlines_laid_over_each_other": {
+  "positions": 8081,
+  "largest_overlap_square_inch": 1.1e-05,
+  "inches": [
+   3.81,
+   3.88
+  ]
+ },
+ "wheels_apart": "473 x 23 leaves the carriage at nought",
+ "series": [
+  {
+   "what": "multiplications",
+   "inches": "3.79",
+   "off": 0,
+   "storeys": 8,
+   "seed": 104,
+   "of": 15,
+   "right": 15,
+   "passes": 140,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.79",
+   "off": 0,
+   "storeys": 8,
+   "seed": 424,
+   "of": 27,
+   "right": 27,
+   "passes": 259,
+   "beside": 0.539,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 10,
+   "seed": 101,
+   "of": 14,
+   "right": 14,
+   "passes": 139,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 102,
+   "of": 12,
+   "right": 12,
+   "passes": 108,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 5,
+   "seed": 201,
+   "of": 62,
+   "right": 62,
+   "passes": 587,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 202,
+   "of": 42,
+   "right": 42,
+   "passes": 353,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 5,
+   "seed": 211,
+   "of": 51,
+   "right": 51,
+   "passes": 503,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 10,
+   "seed": 212,
+   "of": 29,
+   "right": 29,
+   "passes": 270,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 221,
+   "of": 38,
+   "right": 38,
+   "passes": 333,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 6.4,
+   "storeys": 8,
+   "seed": 231,
+   "of": 34,
+   "right": 34,
+   "passes": 307,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 5,
+   "seed": 401,
+   "of": 54,
+   "right": 54,
+   "passes": 588,
+   "beside": 0.636,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 3.2,
+   "storeys": 8,
+   "seed": 402,
+   "of": 40,
+   "right": 40,
+   "passes": 341,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 10,
+   "seed": 403,
+   "of": 31,
+   "right": 31,
+   "passes": 252,
+   "beside": 0.588,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 6.4,
+   "storeys": 5,
+   "seed": 411,
+   "of": 61,
+   "right": 61,
+   "passes": 590,
+   "beside": 0.582,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 412,
+   "of": 35,
+   "right": 35,
+   "passes": 323,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 9.6,
+   "storeys": 10,
+   "seed": 413,
+   "of": 21,
+   "right": 21,
+   "passes": 223,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 9.6,
+   "storeys": 5,
+   "seed": 421,
+   "of": 63,
+   "right": 63,
+   "passes": 655,
+   "beside": 0.625,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 422,
+   "of": 34,
+   "right": 34,
+   "passes": 335,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 3.2,
+   "storeys": 5,
+   "seed": 431,
+   "of": 50,
+   "right": 50,
+   "passes": 514,
+   "beside": 0.636,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.81",
+   "off": 9.6,
+   "storeys": 8,
+   "seed": 432,
+   "of": 34,
+   "right": 34,
+   "passes": 310,
+   "beside": 0.638,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.86",
+   "off": 3.2,
+   "storeys": 8,
+   "seed": 222,
+   "of": 47,
+   "right": 47,
+   "passes": 443,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.86",
+   "off": 9.6,
+   "storeys": 8,
+   "seed": 223,
+   "of": 42,
+   "right": 42,
+   "passes": 415,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.86",
+   "off": 6.4,
+   "storeys": 8,
+   "seed": 232,
+   "of": 45,
+   "right": 45,
+   "passes": 430,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.86",
+   "off": 0,
+   "storeys": 10,
+   "seed": 434,
+   "of": 34,
+   "right": 34,
+   "passes": 288,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.88",
+   "off": 0,
+   "storeys": 8,
+   "seed": 414,
+   "of": 36,
+   "right": 36,
+   "passes": 320,
+   "beside": 1.283,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.9",
+   "off": 0,
+   "storeys": 8,
+   "seed": 233,
+   "of": 44,
+   "right": 42,
+   "passes": 353,
+   "wrong": [
+    [
+     92790,
+     907,
+     0,
+     "P rises step 19 storey 2 G[0] at 229.96002° trapped against F_gear[0] at 161.56215°"
+    ],
+    [
+     31982,
+     605,
+     0,
+     "P rises step 19 storey 1 G[0] at 49.92530° trapped against F_gear[0] at 161.56215°"
+    ]
+   ]
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.94",
+   "off": 0,
+   "storeys": 8,
+   "seed": 203,
+   "of": 48,
+   "right": 48,
+   "passes": 396,
+   "wrong": []
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.94",
+   "off": 0,
+   "storeys": 8,
+   "seed": 213,
+   "of": 37,
+   "right": 35,
+   "passes": 315,
+   "wrong": [
+    [
+     116,
+     105,
+     0,
+     "P rises step 19 storey 1 G[0] at 152.07295° trapped against F_gear[0] at 161.56215°"
+    ],
+    [
+     1120,
+     109,
+     0,
+     "P rises step 19 storey 2 G[0] at 49.21257° trapped against F_gear[0] at 161.56215°"
+    ]
+   ]
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.97",
+   "off": 0,
+   "storeys": 8,
+   "seed": 106,
+   "of": 16,
+   "right": 15,
+   "passes": 126,
+   "wrong": [
+    [
+     5025,
+     509,
+     0,
+     "P rises step 19 storey 1 G[0] at 125.52530° trapped against F_gear[0] at 161.56215°"
+    ]
+   ]
+  },
+  {
+   "what": "multiplications",
+   "inches": "3.98",
+   "off": 0,
+   "storeys": 8,
+   "seed": 105,
+   "of": 89,
+   "right": 4,
+   "passes": 34,
+   "wrong": [
+    [
+     41204,
+     321,
+     0,
+     "G turns step 2280 S pushes L at step 3450 (0.000,0.000,0.000,0.000): No entry L3 / S3"
+    ],
+    [
+     7589053,
+     9,
+     0,
+     "G turns step 2637 S pushes L at step 2268 (0.000,0.000,0.000,0.000): No entry L2 / S2"
+    ],
+    [
+     4,
+     245,
+     0,
+     "G turns step 2232 S pushes L at step 5718 (0.000,0.000,0.000,0.000): No entry L2 / J2"
+    ]
+   ]
+  },
+  {
+   "what": "multiplications by x0y",
+   "inches": "3.79",
+   "off": 0,
+   "storeys": 6,
+   "seed": 301,
+   "of": 28,
+   "right": 28,
+   "passes": 323,
+   "beside": 0.568,
+   "wrong": []
+  },
+  {
+   "what": "multiplications by x0y",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 6,
+   "seed": 302,
+   "of": 26,
+   "right": 26,
+   "passes": 289,
+   "beside": 0.636,
+   "wrong": []
+  },
+  {
+   "what": "multiplications by x0y",
+   "inches": "3.81",
+   "off": 6.4,
+   "storeys": 8,
+   "seed": 404,
+   "of": 17,
+   "right": 17,
+   "passes": 213,
+   "beside": 0.592,
+   "wrong": []
+  },
+  {
+   "what": "multiplications by x0y",
+   "inches": "3.86",
+   "off": 0,
+   "storeys": 6,
+   "seed": 303,
+   "of": 29,
+   "right": 29,
+   "passes": 324,
+   "beside": 1.02,
+   "wrong": []
+  },
+  {
+   "what": "multiplications by x0y",
+   "inches": "3.88",
+   "off": 0,
+   "storeys": 6,
+   "seed": 304,
+   "of": 29,
+   "right": 29,
+   "passes": 323,
+   "beside": 1.283,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.79",
+   "off": 0,
+   "storeys": 8,
+   "seed": 234,
+   "of": 97,
+   "right": 97,
+   "passes": 308,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 8,
+   "seed": 103,
+   "of": 46,
+   "right": 46,
+   "passes": 140,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 10,
+   "seed": 204,
+   "of": 89,
+   "right": 89,
+   "passes": 255,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.81",
+   "off": 0,
+   "storeys": 5,
+   "seed": 214,
+   "of": 165,
+   "right": 165,
+   "passes": 493,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.81",
+   "off": 3.2,
+   "storeys": 8,
+   "seed": 423,
+   "of": 85,
+   "right": 85,
+   "passes": 255,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.88",
+   "off": 0,
+   "storeys": 8,
+   "seed": 433,
+   "of": 71,
+   "right": 71,
+   "passes": 237,
+   "beside": 0.303,
+   "wrong": []
+  },
+  {
+   "what": "taking away",
+   "inches": "3.94",
+   "off": 0,
+   "storeys": 8,
+   "seed": 224,
+   "of": 99,
+   "right": 99,
+   "passes": 304,
+   "wrong": []
+  }
+ ]
+}

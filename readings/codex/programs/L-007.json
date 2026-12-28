@@ -1,0 +1,75 @@
+{
+  "number": "BAB/L/007",
+  "date": "Undated [1837 August]",
+  "catalogueTitle": "Reduction of four simultaneous equations in four variables to three simultaneous equations in three variables",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001618",
+  "pictures": [
+    "L-007_1.jpg",
+    "L-007_2.jpg",
+    "L-007_3.jpg",
+    "L-007_4.jpg"
+  ],
+  "contents": [
+    "Back",
+    "Table, 37 rows",
+    "Notation and method",
+    "Ruled back"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Reduction of the four equations",
+      "initial": "a b c d e A B C D E p q r s t P Q R S T",
+      "rows": [
+        "21=9/4 22=-4",
+        "23=21*1 4=-1",
+        "24=21*2 1=-2",
+        "25=21*3 2=-3",
+        "26=21*5 3=-5",
+        "5=-3",
+        "3=-2",
+        "2=-1",
+        "1=-4",
+        "4=-22",
+        "21=14/4 22=-4",
+        "9=21*1 4=-1",
+        "14=21*2 1=-2",
+        "21=21*3 2=-3",
+        "27=21*5 3=-5",
+        "5=-3",
+        "3=-2",
+        "2=-1",
+        "1=-4",
+        "4=-22",
+        "22=19/4",
+        "19=22*1",
+        "4=22*2",
+        "2=22*3",
+        "3=22*5",
+        "5=3-20",
+        "3=2-18",
+        "2=4-17",
+        "1=19-16",
+        "16=23-6",
+        "17=24-7",
+        "18=25-8",
+        "20=26-10",
+        "6=9-11",
+        "7=14-12",
+        "8=21-13",
+        "10=27-15"
+      ],
+      "output": "16,17,18,20 6,7,8,10 1,2,3,5",
+      "check": "pivot4"
+    }
+  ],
+  "remarks": [
+    "3 | Mode of operation",
+    "3 | The first of the equations A being multiplied by d′/d and the second subtracted from the result gives the first equation B",
+    "3 | The first of the equations A being multiplied by d″/d and the third subtracted from the result gives the second equation B",
+    "3 | The first of the equations A being multiplied by d‴/d and the fourth subtracted from the result gives the third equation B"
+  ],
+  "notes": [
+    "Four rows of five coefficients a through e in prime order. A faint pencilled note above looks like [before?] 22 Aug 1837 and the counts below are unclear."
+  ]
+}

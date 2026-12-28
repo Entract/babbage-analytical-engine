@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplying – The Analytical Engine</title>
+<meta name="description" content="Watch 473 times 23 take five passes through Babbage’s mill. Set your own numbers, take one away or remove a tooth.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://guyentract.com/analytical-engine/multiply">
+<meta property="og:title" content="Multiplying – The Analytical Engine">
+<meta property="og:description" content="Watch 473 times 23 take five passes through Babbage’s mill. Set your own numbers, take one away or remove a tooth.">
+<meta property="og:image" content="https://guyentract.com/analytical-engine/pictures/share-multiply.png">
+<meta property="og:url" content="https://guyentract.com/analytical-engine/multiply">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b343f">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/machine.css">
+<link rel="stylesheet" href="css/multiply.css">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/old-standard-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="js/stage.js">
+<link rel="modulepreload" href="js/machine.js">
+</head>
+<body>
+<a class="skip" href="#hand">Skip to the numbers</a>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="multiply.html" aria-current="page"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<div id="floor">
+  <div id="beside" aria-hidden="true"></div>
+  <div id="plain" hidden><span>On the carriage</span><strong id="total"></strong><span>On the number wheels</span><strong id="sets"></strong></div>
+  <div class="deck">
+    <div class="views" role="group" aria-label="Where to stand"><button data-view="both" aria-pressed="true">Both machines</button><button data-view="joint" aria-pressed="false">The joint</button><button data-view="above" aria-pressed="false">Above</button></div>
+    <div class="time"><button id="play" disabled>Play</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Position in the calculation" disabled><label><input type="checkbox" id="slow">Slowly</label></div>
+  </div>
+</div>
+<aside id="card" hidden>The Analytical Engine<strong>Multiplying</strong><span>473 × 23 = 10 879</span></aside>
+<main class="panel">
+  <h1>Multiplying</h1>
+  <p class="also">Try <a href="machine.html">the carriage</a> or <a href="wheels.html">the number wheels</a> alone.</p>
+  <form id="hand" autocomplete="off" oninput="this.touched=true" onsubmit="this.early=true;return false">
+    <div id="sum"><input id="a" inputmode="numeric" value="473" aria-label="First number"><select id="op" aria-label="Operation"><option value="x">times</option><option value="-">minus</option></select><input id="b" inputmode="numeric" value="23" aria-label="Second number"></div>
+    <p id="wrong" role="alert"></p>
+    <div class="go"><button class="plate" id="go">Multiply</button><button type="button" id="any">Any two numbers</button></div>
+  </form>
+  <noscript>Turn on JavaScript to run the mill. <a href="work.html#product">Read the five passes</a>.</noscript>
+  <p id="loading" role="status">Setting the wheels…</p>
+  <p id="verdict" role="status"></p>
+  <div id="passes"><table id="account"><caption class="hide">Each pass and the number on the carriage</caption>
+    <thead><tr><th scope="col">Pass</th><th scope="col">Given</th><th scope="col">Carriage</th></tr></thead>
+  </table></div>
+  <p id="stroke"></p>
+  <section><h2>Break something</h2>
+    <p>Each trial sets the numbers for you. Watch what changes on the carriage.</p>
+    <ul class="changes">
+      <li><button data-trial="tooth">File a tooth off L</button></li>
+      <li><button data-trial="nought">Count a nought</button></li>
+      <li><button data-trial="pegs">Leave the pegs in</button></li>
+      <li><button data-trial="apart">Move the wheels out of reach</button></li>
+    </ul>
+    <p id="trial"></p>
+    <button id="restore" hidden>Put it back</button>
+  </section>
+  <section><h2>What is real here</h2>
+    <p>One long pinion, S, serves the number wheels and the carriage. Babbage drew the joint on A/041 and A/046. The broad wheels here have 32 teeth. The <a href="wheels.html">April drawing</a> has 28.</p>
+    <p>The smaller number wheels come from that April drawing. Where their shafts stand, the extra length of the peg arms and bracket, the wedges and the return angle of the carrying shaft are our choices. Part of the frame beside S is still uncertain.</p>
+    <p>A program sets the starting figures, gives the orders and reads the wheels. The parts pass the number on by contact. Another calculation checks the result at the end. There is no allowance for friction or wear.</p>
+    <p>Here the number goes back and forth while the carriage adds it. In a <a href="work.html#table">separate experiment</a> the wheels keep all nine multiples ready for use. We still have to build the mechanism that selects one and the cards that give the orders.</p>
+    <p>For a transfer, Bromley reckoned <a href="https://web.archive.org/web/20070831154358/http://www.it.usyd.edu.au/research/tr/tr166.pdf#page=15">2.4 seconds without a carriage and 3.2 with one</a>. The first pass plays more slowly here. <a href="work.html#product">How the first multiplication worked</a></p>
+  </section>
+</main>
+<script type="module" src="js/multiply.js"></script>
+</body>
+</html>

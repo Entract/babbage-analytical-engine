@@ -1,0 +1,72 @@
+{
+  "number": "BAB/L/012",
+  "date": "1837 August 29",
+  "catalogueTitle": "Generation of terms of a series by a recurrence relation based on quadratic functions.",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001637",
+  "pictures": [
+    "L-012_1.jpg",
+    "L-012_2.jpg",
+    "L-012_3.jpg"
+  ],
+  "contents": [
+    "Table, 38 rows",
+    "Back",
+    "Heading and cost"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Calculation of Pₖ = (Mₖ₋₁/Nₖ₋₁)Pₖ₋₁",
+      "initial": "m m dm ddm . . . P n n dn ddn",
+      "rows": [
+        "17=1*8",
+        "8=17/9",
+        "7,6=-4",
+        "6=6-3 c=-3",
+        "5=c",
+        "5=5-2 c=5-2",
+        "1=-c",
+        "15,14=-12",
+        "14=14-11 c=-11",
+        "13=c",
+        "13=13-10 c=13-10",
+        "9=-c",
+        "17=1*8",
+        "8=17/9",
+        "4,3=-7",
+        "3=3-6 c=-6",
+        "2=c",
+        "2=2-5 c=2-5",
+        "1=c",
+        "12,11=-15",
+        "11=11-14 c=-14",
+        "10=c",
+        "10=10-13 c=10-13",
+        "9=c",
+        "17=1*8",
+        "8=17/9",
+        "7,6=-4",
+        "6=6-3 c=-3",
+        "5=c",
+        "5=5-2 c=5-2",
+        "1=-c",
+        "15,14=-12",
+        "14=14-11 c=-11",
+        "13=c",
+        "13=13-10 c=13-10",
+        "9=-c",
+        "17=1*8",
+        "8=17/9"
+      ],
+      "output": "8=P₄",
+      "check": "ratios"
+    }
+  ],
+  "remarks": [
+    "3 | M and N are rational functions of k of the second degree",
+    "3 | Twelve Operations are required for each value of P Two Great and Ten Small"
+  ],
+  "notes": [
+    "c is the transferred carriage, folded across the three carriage columns. The store alternates banks as in L/008. Copy from the last carriage to the next true M or N uses the sign of that bank."
+  ]
+}

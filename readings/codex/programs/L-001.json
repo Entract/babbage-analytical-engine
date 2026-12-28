@@ -1,0 +1,66 @@
+{
+  "number": "BAB/L/001",
+  "date": "1837 August 4",
+  "catalogueTitle": "Solution of two simultaneous equations",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000065",
+  "pictures": [
+    "L-001_1.jpg",
+    "L-001_2.jpg",
+    "L-001_3.jpg"
+  ],
+  "contents": [
+    "Two headings, dated 4 and 5 August",
+    "Sign for a complement",
+    "Two tables and compositions, dated 4 Aug 1837"
+  ],
+  "tables": [
+    {
+      "picture": 3,
+      "title": "Elimination between two equations of the first degree",
+      "initial": "a b c A B C",
+      "rows": [
+        "7=5*1",
+        "1=5*3",
+        "3=2*4",
+        "2=2*6",
+        "4=2-1",
+        "1=7-3",
+        "3=4/1"
+      ],
+      "output": "3=x",
+      "check": "solve2",
+      "date": "4 Aug 1837"
+    },
+    {
+      "picture": 3,
+      "title": "Elimination between two equations of the first degree, x & y",
+      "initial": "a b c A B C",
+      "rows": [
+        "7=5*1 8=-1",
+        "1=5*3 5=-3",
+        "3=2*4 9=-2",
+        "2=2*6",
+        "6=2-1",
+        "2=7-3",
+        "4,7=6/2",
+        "1=-8",
+        "2=-9",
+        "3=-5",
+        "5=1*4",
+        "1=-3-5",
+        "5=1/2"
+      ],
+      "output": "7=x 5=y",
+      "check": "solve2",
+      "date": "Aug 5 on cover",
+      "uncertain": "Right-hand composition does not repeat all the left-hand duplicate writes. The mill at 12 reads −c−ax."
+    }
+  ],
+  "remarks": [
+    "2 | [C signs] before any number signifies the Complement of that number as Ca means complement of a",
+    "3 | Remark. It at first appears that variables v[?] and v[?] might have been saved by making b′a−ba′ at the fourth operation but this would have caused the table of b′ made in the third operation to be destroyed and it must have been recomputed in the operation for bc′ thus causing the loss of about ten turns of the hand."
+  ],
+  "notes": [
+    "The cover says Elimination of x though the quantity computed is x. Capitals A B C in these readings denote a′ b′ c′. The signs in the remark look like b′ then bc′. Third and fourth use b in the displayed products. Keep this discrepancy visible. Reuse in rows 1–2 and 3–4 is an interpretation tested separately."
+  ]
+}

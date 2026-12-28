@@ -1,0 +1,48 @@
+{
+ "what": "random multiplications with both machines, S of the carriage following L by -28/32: node tied.mjs many 400 SEED STOREYS, 18 runs of at most 50 seconds",
+ "seeds": [
+  "101",
+  "102",
+  "103",
+  "104",
+  "105",
+  "106",
+  "201",
+  "202",
+  "203",
+  "204",
+  "205",
+  "206",
+  "301",
+  "302",
+  "303",
+  "304",
+  "305",
+  "306"
+ ],
+ "of": 413,
+ "right": 413,
+ "passes": 3858,
+ "by storeys (of, right, passes)": {
+  "10": [
+   88,
+   88,
+   827
+  ],
+  "8": [
+   123,
+   123,
+   1138
+  ],
+  "5": [
+   202,
+   202,
+   1893
+  ]
+ },
+ "wrong": [],
+ "turning lost in every pass, degrees of 22.5, on five or six storeys": {
+  "0, 2, 4, 6, 8": "473 x 23, 999 x 99 and 1905 x 47 right",
+  "9, 10, 11": "stops while the lock K closes: the wheel has to jump too far in one step"
+ }
+}

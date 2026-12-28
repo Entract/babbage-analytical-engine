@@ -1,0 +1,14 @@
+{
+  "seed": 18380619,
+  "counts": {
+    "tested": 1000,
+    "one": 39,
+    "larger": 145,
+    "exact": 55,
+    "zeros": 656,
+    "subtractions": 10595,
+    "restores": 2571,
+    "changes": 4142,
+    "shifts": 3142
+  }
+}

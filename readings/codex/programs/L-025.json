@@ -1,0 +1,88 @@
+{
+  "number": "BAB/L/025",
+  "date": "Undated [1838 October]",
+  "catalogueTitle": "Algebraic notation",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001734",
+  "pictures": [
+    "L-025_1.jpg",
+    "L-025_2.jpg"
+  ],
+  "contents": [
+    "Cover",
+    "Algebraic notation and composition"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Computation of B₆,₁₈",
+      "initial": "P P dP dP Q Q dQ . ddQ . dddQ .  . . B",
+      "rows": [
+        "13=1/5 2=1 6=5",
+        "14,16=13*15",
+        "1=2+3",
+        "5=6+7 8=7",
+        "13=1/5 2=1 6=5",
+        "17,18=13*14",
+        "1=2+4 3=4",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "13=1/5 2=1 6=5",
+        "19,20=13*17",
+        "1=2+3 4=3",
+        "9=10+11 12=11",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "13=1/5 2=1 6=5",
+        "21,22=13*19",
+        "1=2+4 3=4",
+        "9=10+12 11=12",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "13=1/5 2=1 6=5",
+        "23,24=13*21",
+        "1=2+3 4=3",
+        "9=10+11 12=11",
+        "7=8+9 10=9",
+        "5=6+7 8=7",
+        "13=1/5 2=1 6=5",
+        "25,26=13*23"
+      ],
+      "output": "B₆,₈ … B₆,₁₈",
+      "check": "radius",
+      "dateOnTable": "Undated",
+      "case": "n=6, p=0, P₀=288, ΔP=72, Q₀=168, ΔQ=344, Δ²Q=224, Δ³Q=48",
+      "placements": [
+        [
+          14,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "signs": "not in the operation column"
+    }
+  ],
+  "remarks": [],
+  "notes": [
+    "The cover formula gives Bₙ,ₙ₊₂ₚ₊₂ = −Pₚ Bₙ,ₙ₊₂ₚ / Qₚ with Pₚ=n²(n+2+2p), Qₚ=4(1+p)(1+n+p)(n+2p). Operations on magnitudes and signs are separate. Braces and adjacent moves are normalised to parallel assignments.",
+    "Identification by B₆,₁₈ and the operation sequence. Initial numbers supplied from L/018. The repeated subscript between 12 and 13 and overwritten B₆,₁₀ are unclear."
+  ]
+}

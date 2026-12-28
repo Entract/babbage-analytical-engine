@@ -1,0 +1,95 @@
+{
+  "before": "eac917f3fc364141b8eb7fdb672023d303cf6cc8",
+  "trajectories": [
+    {
+      "name": "+{}",
+      "n": 5901,
+      "error": "",
+      "sha256": "8dc1e7bd99f41e0511dd0bd8cf6d75188299f206e9f4f53a2c14288b51fae1ee"
+    },
+    {
+      "name": "+{\"lowerBevel\":false}",
+      "n": 1314,
+      "error": "P rises step 27 storey 0 G[0] at -0.26388° trapped against F_gear[0] at 161.56215°",
+      "sha256": "12a5e48cb43a1603262328587ab11a214fecc60b4235a382ca532268effc5715"
+    },
+    {
+      "name": "+{\"damage\":{\"remove\":\"wire\",\"level\":2}}",
+      "n": 5901,
+      "error": "",
+      "sha256": "c1bb0dee46b70856d89df79a5042f654a386f85210dbae743a575e73c6bbdf76"
+    },
+    {
+      "name": "-{}",
+      "n": 4827,
+      "error": "",
+      "sha256": "5fc688eed58c2f937613bddbcc3ca5dd27796fd854bf7bc24c57733aac7a8961"
+    },
+    {
+      "name": "-{\"lowerBevel\":false}",
+      "n": 1348,
+      "error": "P rises step 27 storey 0 G[0] at -0.26388° trapped against F_gear[0] at 179.56320°",
+      "sha256": "8c441e76d93fae321e49176e0f378141a64a36218129c87fe32b93a4bb1524d9"
+    },
+    {
+      "name": "-{\"damage\":{\"remove\":\"wire\",\"level\":2}}",
+      "n": 4827,
+      "error": "",
+      "sha256": "37f870692dd04db73bc700b79cdf45afa324eec6522bcab0cf95058c22b62859"
+    },
+    {
+      "name": "open{}",
+      "n": 2844,
+      "error": "",
+      "sha256": "094dc00c779251d2b15299ffcb7df5de8f9031998108cd6432810b891c9abd2f"
+    },
+    {
+      "name": "open{\"pegging\":false}",
+      "n": 644,
+      "error": "raise S at step 642 (0.000,0.000,0.157,0.000): Square ends S0 / L1 miss by -0.23172 degrees",
+      "sha256": "bcf542c094fa0f35d43ed36b7addf26a51937f2a3ef974c744ab7bca6c5a376f"
+    },
+    {
+      "name": "open{\"damage\":{\"half\":true}}",
+      "n": 2796,
+      "error": "",
+      "sha256": "4b0850194a190d45db5e1fa87cf05261542b1391f9a28de63f2bd34b07e41f00"
+    },
+    {
+      "name": "open{\"damage\":{\"tooth\":0}}",
+      "n": 2844,
+      "error": "",
+      "sha256": "094dc00c779251d2b15299ffcb7df5de8f9031998108cd6432810b891c9abd2f"
+    },
+    {
+      "name": "frame{}",
+      "n": 2808,
+      "error": "",
+      "sha256": "550b0c18f2f1cdb5b022d4fe0499bb19363ead2c7546b88f78c00449ddc58cf7"
+    },
+    {
+      "name": "frame{\"pegging\":false}",
+      "n": 644,
+      "error": "raise S at step 642 (0.000,0.000,0.157,0.000): Square ends S0 / L1 miss by -0.23172 degrees",
+      "sha256": "bcf542c094fa0f35d43ed36b7addf26a51937f2a3ef974c744ab7bca6c5a376f"
+    },
+    {
+      "name": "frame{\"damage\":{\"half\":true}}",
+      "n": 2760,
+      "error": "",
+      "sha256": "ed0938b62351fc69ab1b44b9099b30db1e5aaf55166eeea5ca755b15f99de784"
+    },
+    {
+      "name": "frame{\"damage\":{\"tooth\":0}}",
+      "n": 2808,
+      "error": "",
+      "sha256": "550b0c18f2f1cdb5b022d4fe0499bb19363ead2c7546b88f78c00449ddc58cf7"
+    }
+  ],
+  "saved": [
+    "batch.json",
+    "chain.json",
+    "cage-batch.json",
+    "cage-chain.json"
+  ]
+}

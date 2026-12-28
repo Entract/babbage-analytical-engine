@@ -1,0 +1,48 @@
+{
+  "number": "BAB/L/026",
+  "date": "1837 August",
+  "catalogueTitle": "Calculation of the numerical value of a formula",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001735",
+  "pictures": [
+    "L-026_1.jpg",
+    "L-026_2.jpg"
+  ],
+  "contents": [
+    "Two calculations and compositions",
+    "Back"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Calculation of the numerical value of x=(ab+cd)/(a+c)",
+      "initial": "a b c d",
+      "rows": [
+        "5=1*2",
+        "6=3*4",
+        "7=5+6",
+        "8=1+3",
+        "9=7/8"
+      ],
+      "output": "9=x",
+      "check": "mean"
+    },
+    {
+      "picture": 1,
+      "title": "Another method for the same",
+      "initial": "a b c d",
+      "rows": [
+        "5=4-2",
+        "6=1+3",
+        "7=5*3",
+        "8=7/6",
+        "9=2+8"
+      ],
+      "output": "9=x",
+      "check": "mean"
+    }
+  ],
+  "remarks": [],
+  "notes": [
+    "Arrows indicate giving. No explicit zeros in the two bodies. The composition uses the original a and c after products, and the original c and b in the alternative. Keep a separate destructive trial. A faint pencilled alternative below is incomplete."
+  ]
+}

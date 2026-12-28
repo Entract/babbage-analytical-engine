@@ -1,0 +1,84 @@
+{
+  "number": "BAB/L/008",
+  "date": "1837 August 22",
+  "catalogueTitle": "Tabulation of a quadratic by differences",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001622",
+  "pictures": [
+    "L-008_1.jpg",
+    "L-008_2.jpg",
+    "L-008_3.jpg",
+    "L-008_4.jpg",
+    "L-008_5.jpg"
+  ],
+  "contents": [
+    "Table with three carriages and eight instructions",
+    "Back",
+    "Date",
+    "Heading and cost",
+    "Reversed show-through of 1"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Calculation of a rational Integral function of the second degree by differences",
+      "initial": "002 003 003",
+      "rows": [
+        "998 . .",
+        "995 997 .",
+        "0 0 997",
+        ". . 994",
+        "002 . .",
+        "007 005 .",
+        "0 0 005",
+        ". . 011",
+        "998 . 0",
+        "991 993 .",
+        "0 0 993",
+        ". . 982",
+        "002 . .",
+        "011 009 .",
+        "0 0 009",
+        ". . 027"
+      ],
+      "output": "odd negative complement, even direct",
+      "check": "difference",
+      "degree": 2,
+      "cycles": 4,
+      "banks": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "example": "T=n²+2n+3",
+      "results": [
+        "994",
+        "011",
+        "982",
+        "027"
+      ]
+    }
+  ],
+  "remarks": [
+    "4 | It requires four operations to obtain each value of Tₙ or its complement according as n is even or odd",
+    "1 | Carriages are negative",
+    "1.1 | In the first turn subtract Δ²₀ from the first negative carriage reducing Δ²₀ to zero also put the result upon the two axes v₆ and v₇. The result is the Arithmetical Complement of Δ²₀",
+    "1.2 | Subtract Δ₀ from Arith. Comp. of Δ²₀ and put the result (which is Arith. Comp. of (Δ₀ + Δ²₀ = Δ₁)) under the Arith. Comp. of Δ²₀ which is on carriage and also under the same in v₇. Also subtract the Δ₀ from another carriage the result is Arith. Comp. of Δ₀ which put in the last named carriage reducing Δ₀ to zero",
+    "1.3 | Reduce the two carriages to negative zero transfer the number on the second carriage to the figure wheels of the third carriage and also to v₈",
+    "1.4 | Subtract T₀ from the third carriage and from v₈ the result is [Ar. comp. of] T₁ for the number on third carriage is that brought from the second in turn 2 which is Arith. Comp. of Δ₀ wherefore in this turn the result is Arith. Comp. of Δ₀ − T₀ = Arith. Comp. of T₁",
+    "1.5 | In this turn subtract v₆ from the negative zero of the first carriage reducing v₆ to zero and put the result [which is Ar Co of Ar. Co. of Δ²₀ = Δ²] on this first carriage and also on v₁ and v₂ thus the result Δ² stands where it did at first",
+    "1.6 | Subtract v₇ from Δ² on the first carriage and from Δ² on v₂ and put the result (which is Δ² − Ar. C. Δ₁ = Δ² + Δ₁ = Δ₂) under Δ² on first carriage and on Δ² at v₂ also subtract the same v₇ from the second carr. at neg. zero the result which Ar. Co. of Ar. Co. of Δ₁ = Δ₁ put on the said Second carriage reducing Δ₁ to zero",
+    "1.7 | Reduce first and second carriages to their neg. zeros transferring the result in the second carriage to the fig. wheels of the third and also to v₃ thus third carr. and v₃ have Δ₁ upon them",
+    "1.8 | Subtract v₈ from the third carriage and also from v₃ and put the equal results on third carriage and on v₃ which will then exhibit T₂ for v₃ − v₈ = Δ₁ − Ar. Co. of T₁ = Δ₁ + T₁ = T₂",
+    "1 | Now v₁ has Δ² as before v₂ has Δ₂ as before it had Δ₀ v₃ has T₂ as before it had T₀. The Machine stands now as at the beginning and the same process gives Ar. Co. of T₂ₖ₋₁ and T₂ₖ alternately"
+  ],
+  "notes": [
+    "The negative carriage reads modulo 1000. Dots stand for blank carriage boxes. The two variable banks alternate."
+  ]
+}

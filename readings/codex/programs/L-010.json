@@ -1,0 +1,98 @@
+{
+  "number": "BAB/L/010",
+  "date": "1837 August 23",
+  "catalogueTitle": "Tabulation of a quartic by differences",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001631",
+  "pictures": [
+    "L-010_1.jpg",
+    "L-010_2.jpg",
+    "L-010_3.jpg"
+  ],
+  "contents": [
+    "Table with composition of the first eight operations",
+    "Back",
+    "Heading and general rule"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Computation of Tₙ=n⁴ By means of differences",
+      "initial": "024 036 014 001 000",
+      "rows": [
+        "976 . .",
+        "940 964 .",
+        "0 0 964",
+        "986 . 950",
+        "0 986 0",
+        "999 985 .",
+        "0 0 999",
+        ". . 999",
+        "024 . .",
+        "084 060 .",
+        "0 0 060",
+        "050 . 110",
+        "0 050 0",
+        "015 065 .",
+        "0 0 015",
+        ". . 016",
+        "976 . .",
+        "892 916 .",
+        "0 0 916",
+        "890 . 806",
+        "0 890 0",
+        "935 825 .",
+        "0 0 935",
+        ". . 919",
+        "024 . .",
+        "132 108 .",
+        "0 0 108",
+        "194 . 302",
+        "0 194 0",
+        "175 469 .",
+        "0 0 175",
+        ". . 256"
+      ],
+      "output": "odd negative complement, even direct",
+      "check": "difference",
+      "degree": 4,
+      "cycles": 4,
+      "banks": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "example": "T=n⁴",
+      "results": [
+        "999",
+        "016",
+        "919",
+        "256"
+      ],
+      "exception": {
+        "row": 28,
+        "column": 3,
+        "store": "320",
+        "carriage": "302"
+      }
+    }
+  ],
+  "remarks": [
+    "3 | When n is an odd the complement is first made of Tₙ",
+    "3 | Let Tₙ = nᵐ then it takes 2m operations for each value of Tₙ when n is even and for its complement when n is odd"
+  ],
+  "notes": [
+    "Row 28 reads 302 in the third carriage but 320 under v3. Row 4 has an overwritten digit. The heading seems to write T₀=1 in one place. The initial boxes and cover use 000.",
+    "At operation 30 both v4 and the second carriage appear to read 469. The ink at 31–32 makes the last transfer from 175."
+  ]
+}

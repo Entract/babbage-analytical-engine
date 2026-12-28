@@ -1,0 +1,212 @@
+{
+  "number": "BAB/L/019",
+  "date": "1840 July 31",
+  "catalogueTitle": "Notation of the reduction of the four equations. Reduction of four simultaneous equations in four variables to three simultaneous equations in three variables",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001681",
+  "pictures": [
+    "L-019_1.jpg",
+    "L-019_2.jpg",
+    "L-019_3.jpg",
+    "L-019_4.jpg"
+  ],
+  "contents": [
+    "Notation and pencil note",
+    "Mill, store and variable cards",
+    "Explanation",
+    "Same explanation, second exposure"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Reduction of 4 equations",
+      "initial": "a b c d e A B C D E p q r s t P Q R S T",
+      "rows": [
+        "24=6*2",
+        "25=1*7",
+        "2=24-25",
+        "24=6*3",
+        "25=1*8",
+        "3=24-25",
+        "24=6*4",
+        "25=1*9",
+        "4=24-25",
+        "24=6*5",
+        "25=1*10",
+        "5=24-25",
+        "24=11*7",
+        "25=6*12",
+        "7=24-25",
+        "24=11*8",
+        "25=6*13",
+        "8=24-25",
+        "24=11*9",
+        "25=6*14",
+        "9=24-25",
+        "24=11*10",
+        "25=6*15",
+        "10=24-25",
+        "24=16*12",
+        "25=11*17",
+        "12=24-25",
+        "24=16*13",
+        "25=11*18",
+        "13=24-25",
+        "24=16*14",
+        "25=11*19",
+        "14=24-25",
+        "24=16*15",
+        "25=11*20",
+        "15=24-25"
+      ],
+      "output": "2,3,4,5,7,8,9,10,12,13,14,15",
+      "check": "cards4",
+      "pivots": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "results": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "products": [
+        24,
+        25
+      ],
+      "giveRestore": {
+        "1": [
+          6
+        ],
+        "2": [
+          1,
+          7
+        ],
+        "4": [
+          6
+        ],
+        "5": [
+          1,
+          8
+        ],
+        "7": [
+          6
+        ],
+        "8": [
+          1,
+          9
+        ],
+        "10": [
+          6
+        ],
+        "11": [
+          10
+        ],
+        "13": [
+          11
+        ],
+        "14": [
+          6,
+          12
+        ],
+        "16": [
+          11
+        ],
+        "17": [
+          6,
+          13
+        ],
+        "19": [
+          11
+        ],
+        "20": [
+          6,
+          14
+        ],
+        "22": [
+          11
+        ],
+        "23": [
+          15
+        ],
+        "25": [
+          16
+        ],
+        "26": [
+          11
+        ],
+        "28": [
+          16
+        ],
+        "29": [
+          11
+        ],
+        "31": [
+          16
+        ],
+        "32": [
+          11
+        ]
+      },
+      "variableCards": [
+        "6>22 2>0 22>6 0>24",
+        "1>21 7>22 21>1 22>7 0>25",
+        "24>0 25>0 0>2",
+        "6>22 3>0 22>6 0>24",
+        "1>21 8>22 21>1 22>8 0>25",
+        "24>0 25>0 0>3",
+        "6>22 4>0 22>6 0>24",
+        "1>21 9>22 21>1 22>9 0>25",
+        "24>0 25>0 0>4",
+        "6>22 5>0 22>6 0>24",
+        "1>0 10>22 22>10 0>25",
+        "24>0 25>0 0>5",
+        "11>23 7>0 23>11 0>24",
+        "6>22 12>23 22>6 23>12 0>25",
+        "24>0 25>0 0>7",
+        "11>23 8>0 23>11 0>24",
+        "6>22 13>23 22>6 23>13 0>25",
+        "24>0 25>0 0>8",
+        "11>23 9>0 23>11 0>24",
+        "6>22 14>23 22>6 23>14 0>25",
+        "24>0 25>0 0>9",
+        "11>23 10>0 23>11 0>24",
+        "6>0 15>23 23>15 0>25",
+        "24>0 25>0 0>10",
+        "16>21 12>0 21>16 0>24",
+        "11>23 17>0 23>11 0>25",
+        "24>0 25>0 0>12",
+        "16>21 13>0 21>16 0>24",
+        "11>23 18>0 23>11 0>25",
+        "24>0 25>0 0>13",
+        "16>21 14>0 21>16 0>24",
+        "11>23 19>0 23>11 0>25",
+        "24>0 25>0 0>14",
+        "16>0 15>0 0>24",
+        "11>0 20>0 0>25",
+        "24>0 25>0 0>15"
+      ],
+      "cardCount": 136
+    }
+  ],
+  "remarks": [
+    "1 | A set of Variable Cards was made from this Notation",
+    "3–4 | In the enumeration of Variable Cards as (v₂₃ v[7?]) the first variable as v₂₃ is that which is given off the second as v[7?] is that which receives the number in v₂₃ when the first variable place is occupied by Zero it signifies that no Store Variable gives off but that the second variable receives from the Mill",
+    "3–4 | for the signification of [0 above, a below] and the like see [cancelled reference] what follows",
+    "3–4 | This means ‘give off & return’ [blot] thus a is given off from a certain place which is reduced to zero (denoted by the 0 above) & returned at the same place (denoted by the position below) by means of its Complement previously put out"
+  ],
+  "notes": [
+    "The ink operations and outputs are transcribed separately from the card pairs. Pairs are normalised by the visible repeated groups and complement columns. A few faint or torn subscripts in the cards cannot be certified individually. Pairs x>y mean give x to y. 0 is the mill. The arithmetic rows collapse each return and the two-step moves of B or γ. Columns with primes ordered by rows.",
+    "Ends at 136 cards. The first multiplication is a′b. The product at 24 precedes that at 25 in the subtraction."
+  ]
+}

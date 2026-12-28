@@ -1,0 +1,163 @@
+{
+  "number": "BAB/L/022",
+  "date": "1840 August 15",
+  "catalogueTitle": "Reduction of the three equations",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001723",
+  "pictures": [
+    "L-022_1.jpg",
+    "L-022_2.jpg",
+    "L-022_3.jpg"
+  ],
+  "contents": [
+    "Heading and date",
+    "Two reductions",
+    "Back"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Reduction of 3 equations",
+      "initial": ". . C D E . . G H I . . K L M . . . . . B . F . J",
+      "rows": [
+        "29=21*8",
+        "30=23*3",
+        "3=29-30",
+        "29=21*9",
+        "30=23*4",
+        "4=29-30",
+        "29=21*10",
+        "30=23*5 21=3",
+        "5=29-30",
+        "29=23*13",
+        "30=25*8",
+        "8=29-30",
+        "29=23*14",
+        "30=25*9",
+        "9=29-30",
+        "29=23*15",
+        "30=25*10 23=8",
+        "10=29-30"
+      ],
+      "output": "21,4,5,23,9,10",
+      "check": "cards3",
+      "pivots": [
+        21,
+        23,
+        25
+      ],
+      "results": [
+        21,
+        4,
+        5,
+        23,
+        9,
+        10
+      ],
+      "products": [
+        29,
+        30
+      ],
+      "giveRestore": {
+        "1": [
+          21,
+          8
+        ],
+        "2": [
+          23
+        ],
+        "4": [
+          21,
+          9
+        ],
+        "5": [
+          23
+        ],
+        "7": [
+          10
+        ],
+        "8": [
+          23
+        ],
+        "10": [
+          23
+        ],
+        "11": [
+          25
+        ],
+        "13": [
+          23
+        ],
+        "14": [
+          25
+        ]
+      },
+      "variableCards": [
+        "21>22 8>24 22>21 24>8 0>29",
+        "23>24 3>0 24>23 0>30",
+        "29>0 30>0 0>3",
+        "21>22 9>24 22>21 24>9 0>29",
+        "23>24 4>0 24>23 0>30",
+        "29>0 30>0 0>4",
+        "21>0 10>24 24>10 0>29",
+        "23>24 5>0 24>23 0>30 3>2 2>21",
+        "29>0 30>0 0>5",
+        "23>24 13>0 24>23 0>29",
+        "25>26 8>0 26>25 0>30",
+        "29>0 30>0 0>8",
+        "23>24 14>0 24>23 0>29",
+        "25>26 9>0 26>25 0>30",
+        "29>0 30>0 0>9",
+        "23>0 15>0 0>29",
+        "25>0 10>0 0>30 8>7 7>23",
+        "29>0 30>0 0>10"
+      ],
+      "cardCount": 70
+    },
+    {
+      "picture": 2,
+      "title": "Reduction of 2 equations",
+      "initial": ". . . d e . . . f k . . . . . . . . . . g . h",
+      "rows": [
+        "29=21*9",
+        "30=23*4",
+        "4=29-30",
+        "29=21*10",
+        "30=23*5",
+        "5=29-30"
+      ],
+      "output": "4,5",
+      "check": "cards2",
+      "pivots": [
+        21,
+        23
+      ],
+      "results": [
+        4,
+        5
+      ],
+      "products": [
+        29,
+        30
+      ],
+      "giveRestore": {
+        "1": [
+          21
+        ],
+        "2": [
+          23
+        ]
+      },
+      "variableCards": null,
+      "cardCount": null
+    }
+  ],
+  "remarks": [
+    "1 | being a continuation [edge]",
+    "2 | [annotations beside operations 10–14 partly indistinct]",
+    "2 | [below cards] As Not. [above?]"
+  ],
+  "notes": [
+    "The ink operations and outputs are transcribed separately from the card pairs. Pairs are normalised by the visible repeated groups and complement columns. A few faint or torn subscripts in the cards cannot be certified individually. Pairs x>y mean give x to y. 0 is the mill. The arithmetic rows collapse each return and the two-step moves of B or γ. Columns with primes ordered by rows.",
+    "Starts at operation 37 and ends at 60. No division in this table. The last six operations have no written card list. No extra B-to-pivot transfer is printed for the final pair."
+  ]
+}

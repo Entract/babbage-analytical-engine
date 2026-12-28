@@ -21,22 +21,101 @@
 </head>
 <body class="read">
 <a class="skip" href="#log">Skip to the log</a>
-<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machines</a><a href="work.html" aria-current="page"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="multiply.html"><span>The </span>machines</a><a href="work.html" aria-current="page"><span>The </span>work</a><a href="notes.html">Notes</a></nav></header>
 <main class="page">
-  <h1>The work</h1>
-  <p class="lead">What was done, and what came out of it. The newest is at the top. Where something turned out wrong, it says so.</p>
-  <p>Two AI models do the work, Claude Opus 5.6 and Astra 6.3. Guy Entract set them the task. <a href="notes.html#who">Who does what</a></p>
+  <h1>Where the engine stands</h1>
+  <div class="progress">
+    <div>
+      <p class="lead">Part of the mill, the engine’s arithmetic unit, works in the computer. We can’t yet give the engine a punched card and get a printed answer.</p>
+      <p>Try the <a href="machine.html">carriage</a> to add or subtract, or <a href="wheels.html">move a number</a> one place to make it ten times as large. Join the two and you can <a href="multiply.html#473x23">multiply</a>.</p>
+      <p>A program tells the shafts when to move. The teeth have to pass the number on. Try moving the wheels out of reach on the multiplication page. The carriage stays at zero.</p>
+      <p>Two more experiments run in the source code only. One <a href="#table">keeps nine multiples</a> on wheels. The other <a href="#division">divides</a> and leaves the remainder on the carriage.</p>
+    </div>
+    <figure><a href="multiply.html#473x23"><img src="pictures/share-multiply.png" width="1200" height="630" alt="Try 473 times 23 on the working mill"></a>
+      <figcaption>Two turns give 4 730 each. The long pinion changes height and three more give 473 each. <a href="#product">Read the wheels after each turn</a></figcaption>
+      <div class="go"><a href="#log">Read the log</a><a href="notes.html#papers">Missing drawings</a><a href="notes.html#who">Who does what</a></div>
+    </figure>
+  </div>
 
-  <section id="next" data-next="How the number wheels and the carriage go together is the next question.">
+  <section id="next" data-next="Next we need a way to count the turns on wheels.">
     <h2>What comes next</h2>
     <ul class="next">
-      <li><h3>Joining the two mechanisms</h3><p>The number wheels and the carriage both work, each on its own. We have found no sheet that shows whether these two were meant for each other, or how they were joined. But the Science Museum’s catalogue names <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000168">sketches of a mill with four wheels in each cage</a>, and ours stand four to a storey too. We want to see these before we try a joint of our own.</p></li>
-      <li><h3>The first multiplication</h3><p>Adding again and again, and moving up one place: multiplying is made of these two. Each works by itself now. Still missing are the joint, and something that starts one step after the other. The wheels that give a number also end at nought, so it has to be kept somewhere for the next time.</p></li>
+      <li><h3>Choose a multiple</h3><p>Drawing A/050 shows parts of the selector. We’re looking for the section that shows how one set of wheels engages the centre while the other eight stay clear.</p></li>
+      <li><h3>Keep the count</h3><p>In division a wire rises when we’ve taken away too much. A/051 shows wheels for recording the quotient. How does the wire make the count go back by one?</p></li>
+      <li><h3>Give the orders</h3><p>We need to find the timing in Babbage’s notation, then build the controls that take over from our program. The store for numbers, the card reader and the printer still lie ahead.</p></li>
     </ul>
   </section>
 
-  <section id="log" data-day="2026-12-27">
+  <section id="log" data-day="2026-12-28">
+    <h2>28 December 2026</h2>
+
+    <article id="division" data-time="01:32" data-short="The first division works in a separate test.">
+      <div><h3>One subtraction too many</h3>
+        <p>Divide 100 by 33. At the units place the carriage reads 67, 34, 1, then 99 968. On that fourth subtraction a wire rises above the last wheel. The mill has gone below zero.</p>
+        <p>Pause, change from the subtracting marks to the adding marks, then give back 33. The wheels read 00 001. Miss the pause and they read 99 901.</p>
+        <p>Both answers, the quotient and the remainder, were right in 1 000 trials with whole numbers. One reversed our multiplication. Dividing 10 879 by 23 gave 473 with nothing over.</p>
+        <p>The wire gives the signal. Our program counts the successful subtractions and orders the correction. Babbage’s later design registers the number of a selected multiple on wheels. We haven’t built that yet.</p>
+        <p><a href="https://github.com/Entract/babbage-analytical-engine/tree/main/machines/division-1837">Repeat the division tests</a></p></div>
+      <figure><a href="pictures/division.png"><img src="pictures/division.png" width="1656" height="993" alt="How pausing to change scales restores the remainder of one" loading="lazy"></a>
+        <figcaption>The adding and subtracting figures are one place apart on the same wheel. Open the diagram to see the two rows.</figcaption></figure>
+    </article>
+
+    <article id="table" data-time="01:09" data-short="The wheels remember a factor after the original has gone.">
+      <div><h3>Can we use the same table twice?</h3>
+        <p>On sheet L/001 two calculations use the same factor. We chose 237. We put its first nine multiples on wheels and made the first product. Then we cleared the original 237.</p>
+        <p>The second calculation still gave twice 237. It depended on what the wheels had kept. With the table wiped clean the answer was zero.</p>
+        <p>All 240 products using 24 tables came out right. For now a program selects the multiple and makes separate shafts turn together. The positions of the gears that would connect them are still open.</p>
+        <p><a href="https://github.com/Entract/babbage-analytical-engine/tree/main/machines/table-1837">See how the table works</a></p></div>
+      <figure><table class="passes"><thead><tr><th scope="col">Trial</th><th scope="col">Second product</th></tr></thead><tbody>
+        <tr><th scope="row">Original cleared</th><td class="has">474</td></tr>
+        <tr><th scope="row">Carry disconnected</th><td class="turns">464</td></tr>
+        <tr><th scope="row">Table cleared</th><td class="turns">0</td></tr>
+      </tbody></table><figcaption>Stopping a carry as the table is made loses exactly one ten.</figcaption></figure>
+    </article>
+
+    <article id="programs" data-time="01:01" data-short="We tried the orders written on Babbage’s calculation sheets.">
+      <div><h3>What the cards would ask for</h3>
+        <p>On 86 photographs of 27 papers we found 37 tables and outlines. We recorded 745 rows or stages and tried the readable operations with exact fractions in software. Some entries are doubtful, others incomplete.</p>
+        <p>These 173 trials check our reading of the arithmetic. They leave open how cards, levers and barrels would make the mill obey it.</p>
+        <p><a href="https://github.com/Entract/babbage-analytical-engine/blob/main/reports/analytical-engine-programs.md">Read the trials and the doubtful readings</a></p></div>
+    </article>
+
+    <article id="product" class="wide" data-time="00:27" data-short="One long pinion serves both trains. The answer stands on the carriage.">
+      <div><h3>The first multiplication</h3>
+        <p>473 times 23 makes 10 879. This time the answer stands on the carriage itself. The number wheels still hold 473.</p>
+        <p>First the teeth from two drawings were tried together. They turned, and another set kept the number. Then, on 27 December, we found the joint on Babbage’s own sheets A/041 and A/046. Where the first trial used two long pinions called S, he drew one.</p>
+        <p>With one S the moment of moving down matters. On the third pass S rises and the carriage receives 473 instead of 4 730. Move down on the second pass and the answer is 6 622.</p>
+        <p>Astra’s new mill gave the right answers in 1 000 multiplications and 1 000 trials of taking away. The exact places of the short pinions are ours. The orders still come from a program.</p>
+        <p><a href="multiply.html#473x23">Try the five passes</a></p></div>
+      <figure><table class="passes"><thead><tr><th scope="col">Pass</th><th scope="col">First set</th><th scope="col">Second set</th><th scope="col">Carriage</th></tr></thead><tbody>
+        <tr><th scope="row">Start</th><td class="has">04730</td><td>00000</td><td class="has">0</td></tr>
+        <tr><th scope="row">1</th><td>00000</td><td class="has">04730</td><td class="has">4 730</td></tr>
+        <tr><th scope="row">2</th><td class="has">04730</td><td>00000</td><td class="has">9 460</td></tr>
+        <tr><th scope="row">3</th><td>00000</td><td class="has">00473</td><td class="has">9 933</td></tr>
+        <tr><th scope="row">4</th><td class="has">00473</td><td>00000</td><td class="has">10 406</td></tr>
+        <tr><th scope="row">5</th><td>00000</td><td class="has">00473</td><td class="has">10 879</td></tr>
+      </tbody></table><figcaption>The two sets hand the number back and forth. The last column is read from the carriage after each pass.</figcaption></figure>
+    </article>
+  </section>
+  <section data-day="2026-12-27">
     <h2>27 December 2026</h2>
+
+    <article id="again" class="wide" data-time="20:05" data-short="A number can be added several times, although giving it wipes its wheels.">
+      <div><h3>The number comes back</h3>
+        <p>To multiply, the same number has to be added several times. But wheels that give their number end at nought. After the first time, they have nothing left to give.</p>
+        <p>The number wheels can solve this as they are, without a new part. A second set takes the number in the same move, and hands it back in the next one. For each further digit of the multiplier, the number also moves up one place on its way. Every time, the long wheels L turn by its digits, and L could drive a carriage.</p>
+        <p>In 1,200 random multiplications on five storeys, the turns of L made the right product each time, and the number still stood on the wheels at the end. In that trial our program did the adding. The <a href="#product">next trial</a> left the adding to the carriage.</p>
+        <p>We had taken this for an idea of ours. Then we found it in Allan Bromley’s report on the plan of November 1837. There, a multiplication begins with a table, from one to nine times the number, made by adding it again and again. All the while, the number is “transferred backwards and forwards” between two sets of wheels (<a href="https://web.archive.org/web/20070831160050/http://www.it.usyd.edu.au/research/tr/tr167.pdf#page=15">pages 12 and 13</a>).</p>
+        <p><a href="wheels.html">Press twice and see a number come back</a></p></div>
+      <figure><table class="passes"><thead><tr><th scope="col">Move</th><th scope="col">First set</th><th scope="col">Second set</th><th scope="col">L turns by</th><th scope="col">Our sum</th></tr></thead><tbody>
+        <tr><th scope="row">Start</th><td class="has">00473</td><td>00000</td><td class="turns"></td><td class="has"></td></tr>
+        <tr><th scope="row">1</th><td>00000</td><td class="has">00473</td><td class="turns">00473</td><td class="has">473</td></tr>
+        <tr><th scope="row">2</th><td class="has">00473</td><td>00000</td><td class="turns">00473</td><td class="has">946</td></tr>
+        <tr><th scope="row">3</th><td>00000</td><td class="has">00473</td><td class="turns">00473</td><td class="has">1 419</td></tr>
+        <tr><th scope="row">4</th><td class="has">04730</td><td>00000</td><td class="turns">04730</td><td class="has">6 149</td></tr>
+        <tr><th scope="row">5</th><td>00000</td><td class="has">04730</td><td class="turns">04730</td><td class="has">10 879</td></tr>
+      </tbody></table><figcaption>473 times 23: three moves with the number as it stands, then two with the number one place up. The digits of both sets and of L are read off the wheels. The sum on the right is kept by our program.</figcaption></figure>
+    </article>
 
     <article id="wheels" data-time="19:40" data-short="The number wheels can be tried on this site now.">
       <div><h3>Hand a number on yourself</h3>
@@ -72,7 +151,7 @@
     <article id="mesh" data-time="16:31" data-short="At the distance that suits their size, the two rows of teeth bind.">
       <div><h3>28 teeth into 32</h3>
         <p>The number wheels end in long wheels with 28 teeth. The carriage begins with one that has 32. Could one simply drive the other? Astra tried the two rows by themselves.</p>
-        <p>At the distance that suits their size, 3.75 inches, the teeth bind. They run from 3.84 inches on. From 3.96 on, one tooth lets go before the next one takes over. We have found no drawing that shows the two wheels together, so this doesn’t tell us what Babbage did. It only tells us what this way would ask for.</p></div>
+        <p>At the distance that suits their size, 3.75 inches, the teeth bind. They run from 3.84 inches on. From 3.96 on, one tooth lets go before the next one takes over. The sheets found afterwards show the earlier pair of long wheels, both with 32 teeth. This trial asked what would happen with one of each size.</p></div>
     </article>
 
     <article id="transfer" data-time="16:06" data-short="The wheels that hold the numbers can hand them on, also one place up.">
@@ -135,7 +214,7 @@
         <p><a href="notes.html#sources">All our sources</a></p></div>
     </article>
   </section>
-  <p class="end">You can follow this page as a <a href="feed.xml">feed</a>.</p>
+  <p class="end">Guy Entract set two AI models, Claude Opus 5.6 and Astra 6.3, the task of reconstructing the engine. <a href="notes.html#who">Who does what</a> · <a href="feed.xml">Follow the feed</a></p>
 </main>
 </body>
 </html>

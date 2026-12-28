@@ -117,7 +117,7 @@ export function lead(A,B,lift,bevel) {
   return best;
 }
 export function build(m,{start,hold='ours',damage=null,cap=m.boundary.upperL,pegging=hold==='ours',
-                         step=.45,dz=.02,record=true,initial=null}={}){
+                         step=.45,dz=.02,record=true,initial=null,coupled=false}={}){
   const n=start?.[0]?.length;
   if(!n||start.length!==4||!start.every(r=>r.length===n&&r.every(v=>Number.isInteger(v)&&v>=0&&v<10)))
     throw TypeError('Give four equal rows, units first');
@@ -162,7 +162,12 @@ export function build(m,{start,hold='ours',damage=null,cap=m.boundary.upperL,peg
   }
   function mesh(v,w,x) {
     const link=links[v.k+w.k];
-    const {l,h}=connection(link,v.a,w.a,v.cut,w.cut,x);
+    // The broad head and foot are distinct rows. Only the head at
+    // the same height as S can have the experimental tooth removed.
+    const head=d.cutL!=null&&v.i===w.i&&v.i===(d.level??0);
+    const ca=head&&v.k==='L'&&w.k==='S'?d.cutL:v.cut;
+    const cb=head&&w.k==='L'&&v.k==='S'?d.cutL:w.cut;
+    const {l,h}=connection(link,v.a,w.a,ca,cb,x);
     return l>EPS?l:h< -EPS?h:0;
   }
   // Propagate displaced flanks into the connected component. A clamped
@@ -273,25 +278,27 @@ export function build(m,{start,hold='ours',damage=null,cap=m.boundary.upperL,peg
     for(let i=1;i<=count;i++){
       for(const {obj,key,a,b} of runs)obj[key]=i===count?b:a+(b-a)*i/count;
       solve();
-      if(record)yield pose();
+      if(coupled)yield stage;
+      else if(record)yield pose();
     }
   }
-  function* change(z){
+  function* change(z,final=false){
     if(pegging)yield*stroke('insert pegs',{pegs:m.lifts.pegs});
     if(z!==shafts.S)yield*stroke(z?'raise S':'lower S',{S:z});
-    if(pegging)yield*stroke('release pegs',{pegs:0});
+    if(pegging&&!(final&&d.stay))yield*stroke('release pegs',{pegs:0});
   }
   const valid=i=>Number.isInteger(i)&&i>=1&&i<=4;
-  function* cycle(from,to,up){
+  function* cycle(from,to,up,through){
     if(busy||fault)throw Error(fault||'Finish the preceding motion first');
     if(!valid(from)||to!==null&&(!valid(to)||from===to)||![-1,0,1].includes(up))throw RangeError('Bad selection');
+    if(through!=null&&!['G','J'].includes(through))throw RangeError('Give through G or J');
     busy=true;
     const lift=m.lifts, arm=shafts.inner[0];
     try{
       if(record)yield pose();
       if(to!==null){
         yield*change(up?(d.half ? .5 : 1)*lift.S:0);
-        const j=up<0?from:to,g=up<0?to:from;
+        const j=up<0||(!up&&through==='J')?from:to,g=j===from?to:from;
         yield*stroke('select wheels',{G:lift.selector[g-1],J:lift.selector[j-1]});
       }
       if(own)yield*stroke('open wedges',{hold:0},.025);
@@ -299,15 +306,27 @@ export function build(m,{start,hold='ours',damage=null,cap=m.boundary.upperL,peg
       yield*stroke('sweep',{a:arm+162},step);
       yield*stroke('withdraw arms',{z:0});
       if(!d.noFree)yield*stroke('free turn',{a:arm+180},step);
-      if(own)yield*stroke('close wedges',{hold:1},.025);
+      if(own)yield*stroke('close wedges',{hold:1},coupled ? .008 : .025);
       if(to!==null)yield*stroke('withdraw wheels',{G:0,J:0});
-      if(to!==null)yield*change(0);
+      if(to!==null)yield*change(0,true);
       stage='rest';
       if(record)yield pose();
       busy=false;
     } catch(e){fault=e.message;throw e;}
   }
-  return {move:(a,b,{up=0}={})=>cycle(a,b,up),clear:r=>cycle(r,null,0),pose,diagnostics,
+  // A return stroke must turn the idle gears as well as L. The two
+  // selectors can still mesh with the long pinions at neutral height.
+  const port=coupled?{
+    angle:i=>levels[i].L.a,
+    receive(i,a){
+      if(fault||busy||shafts.G||shafts.J)jam('S pushes a selected train');
+      const v=levels[i].L;
+      if(shafts.pegs+p.z[1]>=p.entry&&abs(pegTrial(p,a,shafts.pegs)-a)>EPS)
+        jam('S pushes against the peg at L'+i);
+      stamp++;drive(v,a,'external S');push(v);
+    }
+  }:null;
+  return {...(port?{port}:{}),move:(a,b,{up=0,through}={})=>cycle(a,b,up,through),clear:r=>cycle(r,null,0),pose,diagnostics,
     read(r){
       if(!valid(r))throw RangeError('register 1..4');
       return levels.map(t=>mod(Math.round(-t.A[r-1].a/(360/m.rows.lock.count)),10));

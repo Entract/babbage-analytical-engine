@@ -1,0 +1,10 @@
+# Predictions for repeated giving, 27 December 2026
+
+Written before executing my tests. I already knew the earlier five-place result. I also saw the earlier program while opening the instructions. This is a second implementation and a challenge to the assumptions, not a blind replication.
+
+- With a blank second row, both aids and enough places, I expect every selected pair to work at five and ten places, even a multiplier of four nines (36 strokes). A giver empties. Its partner keeps the original times the accumulated shift. The other two rows should not turn.
+- L should move in the negative sense on the working stroke, two teeth per figure. I expect exact stops only after the pegs return. I expect some motion outside the sweep and at least one reverse correction. A carriage disconnected at the end of the sweep would get a slightly different angle. I expect less than one tenth of a digit of error per place at that point.
+- A zero units digit needs no stroke. A zero between two other digits needs a step with the carriage out of gear. For 23 times 101 the unselected total should be 2553 instead of 2323. Multiplication by zero should leave the original in place.
+- With a dirty receiver, 19 into 1 should leave 10. A second giving should give 10, so L should report 29 instead of 38. Removing pegs should especially break changes of height, removing wedges should especially break later selections. I expect a mixture of successes and jams in both, more jams with neither, hardly any silent wrong digits.
+- At five places, 12345 times 10 should send a 1 to the end of L with no receiver above, leave 23450 and report 23450 within the five rows. 99999 times 9 should retain the number yet require a sixth place for the result. Counting the cap cannot preserve a lost digit for a further stroke.
+- On the wide courses of L I expect a free approach from the side away from A at some heights, for all selector settings, but F may obstruct a full-width pinion. S should move its contact from the head to the foot above. A clear approach alone cannot establish the diameter, pitch, lift or ownership of an intervening wheel.

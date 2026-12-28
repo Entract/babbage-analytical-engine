@@ -60,4 +60,7 @@ blockquote { margin: 1.1em 0; font-size: 1.3rem; line-height: 1.38; } blockquote
 }
 @media (min-width: 821px) and (max-width: 1240px) and (min-height: 561px) and (min-aspect-ratio: 1/1) { #add .go { flex-direction: column; align-items: flex-start; } }    /* beside each other they would cross the operation cards on the plan */
 @media (max-height: 560px) and (min-aspect-ratio: 1/1) { html { font-size: 16px; } .stop { align-items: center; padding: 64px var(--side) 30px; } h1 { font-size: 3rem; } h2 { font-size: 1.8rem; } .words { width: min(46%, 27rem); } .words .wheels { font-size: clamp(.92rem, 1.72vw, 1.42rem); letter-spacing: .02em; } .latest { margin-top: .8em; } }
+@media (max-width: 420px) {
+  .top nav { width: 100%; gap: 0 .45em; justify-content: space-between; font-size: clamp(.85rem, 5vw, 1rem); }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }

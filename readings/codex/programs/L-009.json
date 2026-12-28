@@ -1,0 +1,84 @@
+{
+  "number": "BAB/L/009",
+  "date": "1837 August 22",
+  "catalogueTitle": "Tabulation of a cubic by differences",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001629",
+  "pictures": [
+    "L-009_1.jpg",
+    "L-009_2.jpg",
+    "L-009_3.jpg",
+    "L-009_4.jpg",
+    "L-009_5.jpg"
+  ],
+  "contents": [
+    "Show-through",
+    "Table and composition",
+    "Back",
+    "Date",
+    "Heading"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Computation of Tₙ=n³",
+      "initial": "006 006 001 000",
+      "rows": [
+        "994 . .",
+        "988 994 .",
+        "0 0 994",
+        "999 . 993",
+        "0 999 0",
+        ". 999 .",
+        "006 0 .",
+        "018 012 .",
+        "0 0 012",
+        "007 . 019",
+        "0 007 0",
+        ". 008 .",
+        "994 0 .",
+        "976 982 .",
+        "0 0 982",
+        "981 . 963",
+        "0 981 0",
+        ". 973 .",
+        "006 0 .",
+        "030 024 .",
+        "0 0 024",
+        "037 . 061",
+        "0 037 0",
+        ". 064 ."
+      ],
+      "output": "odd negative complement, even direct",
+      "check": "difference",
+      "degree": 3,
+      "cycles": 4,
+      "banks": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "example": "T=n³",
+      "results": [
+        "999",
+        "008",
+        "973",
+        "064"
+      ]
+    }
+  ],
+  "remarks": [
+    "5 | Each value of n³ takes six operations when n is even the same number of operations obtains the complement when n is odd"
+  ],
+  "notes": [
+    "Some erased pencil figures in the carriage columns and above the composition are unclear. Reading follows the ink."
+  ]
+}

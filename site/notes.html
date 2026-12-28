@@ -21,12 +21,13 @@
 </head>
 <body class="read">
 <a class="skip" href="#shows">Skip to the notes</a>
-<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="machine.html"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html" aria-current="page">Notes</a></nav></header>
+<header class="top"><a class="name" href="./">The Analytical Engine</a><nav aria-label="Pages"><a href="drawings.html"><span>The </span>drawings</a><a href="multiply.html"><span>The </span>machines</a><a href="work.html"><span>The </span>work</a><a href="notes.html" aria-current="page">Notes</a></nav></header>
 <main class="page">
   <h1>Notes</h1>
   <p class="lead">How the drawings were read, what we had to add, what we don’t know, and where everything comes from.</p>
   <nav class="contents" aria-label="On this page"><ul>
     <li><a href="#shows">What this shows, and what it doesn’t</a></li>
+    <li><a href="#papers">Which papers do we have?</a></li>
     <li><a href="#reading">How a drawing becomes a part</a></li>
     <li><a href="#runs">How the machines run</a></li>
     <li><a href="#added">What we had to add</a></li>
@@ -38,8 +39,23 @@
   </ul></nav>
 
   <section id="shows" class="notes"><h2>What this shows, and what it doesn’t</h2>
-    <p>It shows that two mechanisms made after Babbage’s drawings, as we read them, can do their work. In our trials the carriage of 1836 brings its wheels to nought, adds and takes away. The number wheels of 1837 hand a number to each other, also one place up or down. In both, a program moves the shafts and locks from outside, and from there on one part pushes the next. What we mainly had to choose, add or change is listed below. The full account is in the reports in <a href="#open-source">the repository</a>.</p>
-    <p>It doesn’t show that they would run in metal. Friction, weight, the strength of the springs and wear are left out. And these are two mechanisms of many. Most of the engine is still a plan.</p>
+    <p>Our reading of the 1836 carriage lets it bring its wheels to nought, add and take away. The number wheels of 1837 hand a number to each other, also one place up or down. Together they can <a href="multiply.html#473x23">multiply</a> by adding repeatedly and changing place.</p>
+    <p>The program reads the multiplier to decide how many times to turn and when to change place. It moves the shafts and locks. From there one part pushes the next. We read the answer from the angles of the wheels and check it separately. The <a href="work.html#table">table</a> and <a href="work.html#division">division</a> are separate experiments with more help from the program.</p>
+    <p>Correct answers alone can’t tell us whether the mill would run in metal. We simplify the action of springs and weights and leave out friction, wear and the force needed to drive the machine. Most of the engine is still a plan.</p>
+  </section>
+
+  <section id="papers" class="notes"><h2>Which papers do we have?</h2>
+    <p>We use the <a href="drawings.html">published plates</a> alongside the <a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000233">Science Museum’s collection</a>. Our working set contains 387 photographs of 286 records in five series. Having a photograph and being able to read a faint dimension are two different things.</p>
+    <table class="numbers"><thead><tr><th scope="col">Photos</th><th scope="col">Series</th></tr></thead><tbody>
+      <tr><td>234</td><td>A · Drawings</td></tr>
+      <tr><td>8</td><td>C · Tracings</td></tr>
+      <tr><td>44</td><td>D · Later plans</td></tr>
+      <tr><td>15</td><td>G · Cardboard drawings</td></tr>
+      <tr><td>86</td><td>L · Programs</td></tr>
+    </tbody></table>
+    <p>Eight references lack an open image in our catalogue. The one we most want to see is <strong>A/042</strong>, the general arrangement of March 1837. The others are A/028, A/053, A/093, A/094, A/143, D/015 and L/003. They may survive elsewhere or require permission to study.</p>
+    <p>Two large groups remain largely unexplored. The catalogue lists 2 202 photographs of mechanical notation and 4 110 of notebooks. We need the pages that connect a particular drawing with the order and timing of its movements.</p>
+    <p>A drawing can tell us where two shafts stood. Another can show a lever that might connect them, but Babbage changed the design as he worked. We have to establish that they belong together. Where we try a connection of our own, a successful calculation shows one way it could work. It can’t establish that Babbage chose it.</p>
   </section>
 
   <section id="reading" class="notes"><h2>How a drawing becomes a part</h2>
@@ -106,7 +122,7 @@
       <li>How the counterweight works inside its box, and how its catch lets go. The dashed lines don’t make it clear.</li>
       <li>What the comb of nine teeth inside each carry wheel is for. The arms on the shaft can rise into it, but we have found no text that says when.</li>
       <li>How the sectors get through the framing plate when they rise. On the print the opening lets their teeth through, but not the rim behind them.</li>
-      <li>Whether the number wheels and the carriage were meant for each other, and how they were joined. The 28 teeth of L on Plate 8 might drive the 32 of S on Plate 11. At the distance that suits their size, 3.75 inches, they bind as we read them. At 3.838 inches they turned in a trial.</li>
+      <li>Exactly where the smaller number wheels should stand in the mill. Babbage drew the joint on A/041 and A/046. We found it there on 27 December 2026 after trying the teeth together. The <a href="multiply.html">working mill here</a> takes its 32-tooth long wheels from the earlier arrangement and its four-inch number wheels from A/048. The outer edge of the frame beside S is still uncertain.</li>
       <li>What the frame of the number wheels looks like as a whole. The sheets only show it cut open.</li>
       <li>How much play there was at the pegs that line up the long wheels. With a ten-thousandth of an inch all round, one of our trials already jams.</li>
       <li>How much play Babbage meant his wheels to have. We can measure the gaps in our model, but these prints don’t tell us what he intended.</li>
@@ -116,7 +132,7 @@
 
   <section id="who" class="notes"><h2>Who does what</h2>
     <p><strong>Claude Opus 5.6</strong>, at effort max, traced the carriage, built its model, tested both mechanisms and made this site.</p>
-    <p><strong>Astra 6.3</strong> in Codex, at effort xhigh, traced the carriage too, without seeing Claude’s lines, and Plates 1 to 10. It built the wheels that hold the numbers, with their frame, and wrote the programs in which the parts push each other. Before this site went online, it compared every sentence on it with the prints, the sources and the tests.</p>
+    <p><strong>Astra 6.3</strong> in Codex, at effort xhigh, traced the carriage too, without seeing Claude’s lines, and Plates 1 to 10. It built the number wheels and their frame, wrote the programs in which the parts push each other and joined the two mechanisms. It made the multiplication page and tested the table and division.</p>
     <p><strong><a href="https://guyentract.com/">Guy Entract</a></strong> set the task, and the rule that every shape has to come from Babbage’s own drawings.</p>
     <p>Before this we made a computer model of <a href="https://guyentract.com/babbage/">Difference Engine No. 2</a>.</p>
   </section>
@@ -132,7 +148,7 @@
       <div><dt><a href="https://blog.plan28.org/2026/10/the-form-of-gear-teeth-for-analytical.html">The form of gear teeth</a></dt><dd>Tim Robinson, Plan 28, 2026. Babbage’s teeth, how many to the inch and how high. This gave us the scale.</dd></div>
       <div><dt><a href="https://blog.plan28.org/2026/11/framework-of-analytical-engine.html">The framework of the engine</a></dt><dd>Tim Robinson, Plan 28, 2026. How thick the framing plates are, and what Babbage never drew in detail.</dd></div>
       <div><dt><a href="https://worldsfirstcomputer.blogspot.com/2024/10/the-anticipating-carriage.html">The anticipating carriage</a></dt><dd>Len Shustek, 2024. How the later carriage works, by someone who builds working trials of it in printed plastic.</dd></div>
-      <div><dt><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000233">The Babbage papers</a></dt><dd>Science Museum, London. The original sheets. We know them from descriptions and small pictures only.</dd></div>
+      <div><dt><a href="https://collection.sciencemuseumgroup.org.uk/documents/aa110000233">The Babbage papers</a></dt><dd>Science Museum, London. We read the catalogue and photographs up to 1 536 pixels across their longest side. <a href="#papers">Which sheets are missing?</a></dd></div>
     </dl>
   </section>
 

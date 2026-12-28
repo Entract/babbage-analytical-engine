@@ -1,8 +1,38 @@
 [
  {
-  "day": "2026-12-27",
-  "next": "How the number wheels and the carriage go together is the next question.",
+  "day": "2026-12-28",
+  "next": "Next we need a way to count the turns on wheels.",
   "entries": [
+   {
+    "id": "division",
+    "title": "One subtraction too many",
+    "short": "The first division works in a separate test."
+   },
+   {
+    "id": "table",
+    "title": "Can we use the same table twice?",
+    "short": "The wheels remember a factor after the original has gone."
+   },
+   {
+    "id": "programs",
+    "title": "What the cards would ask for",
+    "short": "We tried the orders written on Babbage’s calculation sheets."
+   },
+   {
+    "id": "product",
+    "title": "The first multiplication",
+    "short": "One long pinion serves both trains. The answer stands on the carriage."
+   }
+  ]
+ },
+ {
+  "day": "2026-12-27",
+  "entries": [
+   {
+    "id": "again",
+    "title": "The number comes back",
+    "short": "A number can be added several times, although giving it wipes its wheels."
+   },
    {
     "id": "wheels",
     "title": "Hand a number on yourself",

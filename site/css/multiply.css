@@ -1,0 +1,68 @@
+#sum { display:grid; grid-template-columns: minmax(0,1.3fr) auto minmax(0,1fr); align-items:center; gap:.68rem; }
+#sum select { border:0; background:var(--slate); font:italic 1.15rem var(--text); text-align:center; }
+#sum input { min-width:0; padding:.22em .28em; }
+#hand .go { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem 1.15rem; margin:.8em 0; }
+#verdict { color:var(--chalk); font-size:1.28rem; line-height:1.24; margin:.55em 0; min-height:0; }
+#verdict:empty, #loading:empty { display:none; }
+#loading, #stroke, #trial { color:var(--dust); }
+#account { width:100%; border-collapse:collapse; font-variant-numeric:lining-nums tabular-nums; }
+#account th { font-weight:400; }
+#account th,#account td { padding:.095em .3em; text-align:right; }
+#account th:first-child { text-align:left; }
+#account thead { color:var(--dust); }
+#account tbody { border-top:1px solid var(--edge); }
+#account tbody tr:first-child > * { padding-top:.35em; }
+#account tbody tr:last-child > * { padding-bottom:.29em; }
+#account tr.wait { color:var(--dust); }
+#account tr.live { color:var(--brass); font-style:italic; background:linear-gradient(90deg,transparent,rgba(239,192,106,.07)); }
+#account .sum { font-size:1.14em; }
+#stroke { margin:.6em 0 0; min-height:3em; }
+#beside { position:absolute; inset:0; pointer-events:none; z-index:1; overflow:hidden; }
+#beside span { position:absolute; font-size:clamp(17px,2.4vh,24px); text-shadow:0 1px 5px var(--deep),0 0 5px var(--deep); font-variant-numeric:lining-nums tabular-nums; line-height:1; white-space:pre; }
+#beside .turn { color:var(--brass); font-style:italic; }
+#plain { position:absolute; inset:0 0 0 var(--panel); display:grid; justify-items:center; align-content:center; text-align:center; }
+#plain strong { font-weight:400; font-size:clamp(1.3rem,4vw,3rem); color:var(--brass); }
+#floor { cursor:default; touch-action:pan-y; }
+#floor button:disabled { opacity:.62; cursor:default; }
+#play { min-width:3.3em; }
+#floor .deck { gap:.15em 2em; }
+#floor .views { gap:0 1.05em; }
+@media (max-width:620px), (max-width:820px) and (min-height:561px), (max-aspect-ratio:1/1) {
+  #plain { inset:64px 0 0; } #floor .views { font-size:.96rem; } #floor .deck { gap:0; }
+  :root { --high:45svh; --desk:4.15rem; }
+  .panel { padding-top:calc(var(--high) + var(--desk) + 10px); }
+  #beside span { font-size:17px; }
+  .panel .also { font-size:.94rem; }
+}
+@media (max-height:560px) and (min-aspect-ratio:1/1) {
+  #beside span { font-size:15px; } #floor .deck { font-size:.86rem; }
+  #hand .go { gap:.36em .74em; } #hand .plate { padding:.35em .62em; }
+}
+@media (prefers-reduced-motion: reduce) { #floor canvas { transition:none; } }
+@media (max-width:620px) {
+  .top { gap:0; padding-top:7px; }
+  .top .name { font-size:1.04rem; }
+  .top nav { width:100%; justify-content:space-between; gap:0 .4em; font-size:.93rem; }
+  .panel h1 { font-size:2.22rem; margin-bottom:.2em; }
+  .panel .also { margin:0 0 .45rem; font-size:.91rem; }
+  #hand .go { margin:.52em 0; }
+  #account th,#account td { padding:.045em .22em; }
+  #sum input { font-size:1.23rem; }
+  #sum { gap:.4rem; }
+}
+@media (max-width:385px) { :root { --side:16px; } .panel .also { font-size:.87rem; } }
+
+@media (min-width:621px) and (min-aspect-ratio:1/1) {
+  .panel { background:linear-gradient(90deg,rgba(43,52,63,.97) 45%,rgba(43,52,63,.89) 93%,rgba(43,52,63,.4)); }
+  #floor::before { content:''; position:absolute; inset:0 0 auto; height:87px; z-index:1; pointer-events:none; background:linear-gradient(rgba(33,41,50,.94),transparent); }
+  #beside span { text-shadow:0 0 4px var(--ink),0 0 6px var(--ink),0 0 12px var(--ink); }
+}
+@media (max-width:820px) and (min-height:561px) { .panel { background:var(--slate); } }
+@media (max-width:620px) { .top::before { inset:0 0 -7px; background:linear-gradient(var(--deep),rgba(33,41,50,.76),transparent); } }
+#passes { max-height:15rem; overflow-y:auto; position:relative; scrollbar-width:thin; }
+#account thead { position:sticky; top:0; background:var(--slate); }
+@media (max-width:620px) { #passes { max-height:12.5rem; } }
+.share .top,.share .panel,.share .deck,.share #beside,.share #floor::before,.share #floor::after { display:none; }
+#card { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; padding:0 6%; background:linear-gradient(90deg,rgba(33,41,50,.99) 12%,rgba(33,41,50,.90) 33%,transparent 62%); font-size:2rem; }
+#card strong { font-size:4.7rem; font-weight:400; margin:.2em 0; line-height:1.2; letter-spacing:-.025em; }
+#card span { font-size:2.4rem; color:var(--brass); font-style:italic; }

@@ -11,6 +11,8 @@ const SUN = new T.Vector3(-.50, 1, -.235).normalize();                          
 /* What can stand here: its files, how high and wide the light has to reach that throws its shadow, round which middle and how deep, how soft that shadow is, and where it stands: x, z, how far it is turned, how much it is raised so that its lowest shaft meets the floor.
    The wheels' own sheet is Plate 8 at the size of the parts: 213.43 points to the inch, the middle of the figure wheels at 828, 578 */
 const POINT = INCH / 213.429, KIND = {
+  mill: { files: ['mill.pack', 'mill-rest.json'], high: .55, wide: .55, mid: [0, .057], deep: 1.65, soft: [.016, .0004], at: {} },
+  apart: { files: ['mill-apart.pack', 'mill-rest.json'], high: .55, wide: .55, mid: [0, .057], deep: 1.65, soft: [.016, .0004], at: {} },
   tower: { files: ['tower.pack', 'rest.json'], high: 2.86, wide: .74, mid: [.075, -.012], deep: 5, soft: [.045, .0011], at: {} },
   wheels: { files: ['wheels.pack', 'wheels-rest.json'], high: .54, wide: .42, mid: [-.01, .049], deep: 1.4, soft: [.016, .0004], at: { x: -.95, z: 0, turned: Math.PI, up: .0137 }, ink: 'plate-08', sheet: [-828 * POINT, -578 * POINT, 1692 * POINT, 1936 * POINT], reach: 4 * POINT }
 };
@@ -95,8 +97,8 @@ async function lines(url) {                                 // one grey picture,
 const smooth = s => s * s * (3 - 2 * s), mix = (a, b, s) => a + (b - a) * s;
 
 const MARK = new URL(import.meta.url).search;      // on the website every address ends in a mark of the version (?v=...), and what a script loads gets the same one
-/* main: the machine this page is about. Others can be brought later */
-export async function stage(box, { data = 'data/', back = [.058, .072, .090], main = 'tower' } = {}) {
+/* main: the machine this page is about. Others can be brought later. at: where a machine stands, if not at its own place (KIND) */
+export async function stage(box, { data = 'data/', back = [.058, .072, .090], main = 'tower', at = {} } = {}) {
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, small = Math.min(screen.width, screen.height) < 700;
   const r = new T.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); r.setPixelRatio(Math.min(window.devicePixelRatio || 1, small ? 2 : 1.75)); r.autoClear = true; r.domElement.className = 'floor'; r.domElement.setAttribute('aria-hidden', 'true'); box.prepend(r.domElement);
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(20, 1, .1, 60), empty = new T.DataTexture(new Uint8Array([0]), 1, 1, T.RedFormat); empty.unpackAlignment = 1; empty.needsUpdate = true;
@@ -116,7 +118,7 @@ export async function stage(box, { data = 'data/', back = [.058, .072, .090], ma
     cam.setViewOffset(W, H, -P.sx * W, P.sy * H, W, H); cam.updateMatrixWorld(true); F.uPlanOn.value = P.plan; F.uSheetOn.value = P.sheet; F.uFocus.value = P.focus; if (M && M.cut.value !== P.cut) { M.cut.value = P.cut; M.stale = true; }
   }
   function draw() {
-    if (!W) return; look(); for (const m of Object.values(here)) { if (m.stale) { r.setRenderTarget(m.target); r.setClearColor(0xffffff, 1); r.clear(); r.render(m.shadow, m.lamp); r.setRenderTarget(null); r.setClearColor(new T.Color().setRGB(...dusk), 1); m.stale = false; }
+    if (!W) return; look(); for (const m of Object.values(here)) { if (!m.group.visible) continue; if (m.stale) { r.setRenderTarget(m.target); r.setClearColor(0xffffff, 1); r.clear(); r.render(m.shadow, m.lamp); r.setRenderTarget(null); r.setClearColor(new T.Color().setRGB(...dusk), 1); m.stale = false; }
       m.detail(cam.position, H * r.getPixelRatio() / (2 * Math.tan(cam.fov * Math.PI / 360))); } r.render(scene, cam);
   }
   const dusk = (() => { const A = [[.59719, .35458, .04823], [.07600, .90834, .01566], [.02840, .13383, .83777]], B = [[1.60475, -.53108, -.07367], [-.10208, 1.10813, -.00605], [-.00327, -.07276, 1.07602]], m = (K, v) => K.map(k => k[0] * v[0] + k[1] * v[1] + k[2] * v[2]), t = m(A, back).map(c => (c * (c + .0245786) - .000090537) / (c * (.983729 * c + .432951) + .238081)); return m(B, t).map(c => Math.max(0, c)).map(c => c <= .0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - .055); })();
@@ -127,13 +129,19 @@ export async function stage(box, { data = 'data/', back = [.058, .072, .090], ma
   const ready = (async () => { const [a, b, c] = await Promise.all(['plan-white', 'plan-red', main === 'tower' && 'plate-11'].map(n => n ? lines(`${data}${n}.webp${MARK}`) : empty)); F.uWhite.value = a; F.uRed.value = b; F.uInk.value = c; need = 2; })();
   /* a machine is put on the floor, with its light and with the drawing it stands on */
   async function bring(name) {
-    const K = KIND[name], i = +(name !== 'tower'), [pack, rest, ink] = await Promise.all([unpack(`${data}${K.files[0]}${MARK}`), fetch(`${data}${K.files[1]}${MARK}`).then(r => r.json()), K.ink && lines(`${data}${K.ink}.webp${MARK}`)]);
+    const K = { ...KIND[name], at: at[name] || KIND[name].at }, i = +(name !== 'tower'), [pack, rest, ink] = await Promise.all([unpack(`${data}${K.files[0]}${MARK}`), fetch(`${data}${K.files[1]}${MARK}`).then(r => r.json()), K.ink && lines(`${data}${K.ink}.webp${MARK}`)]);
     const mats = { value: pack[0].mats.map(m => new T.Vector4(...m)) }, cut = { value: 9 }, m = machine(pack, o => own(PART_V, PART_F, { ...U, ...o, uCut: cut, uMat: mats }, T.DoubleSide), o => own(DARK_V, DARK_F, { ...U, ...o, uCut: cut }, T.DoubleSide), rest, K.at);
     const { wide, high, deep } = K, tall = high * Math.hypot(SUN.x, SUN.z) + wide * SUN.y, lamp = new T.OrthographicCamera(-wide / 2, wide / 2, tall / 2, -tall / 2, .1, deep), [x, , z] = m.world(K.mid[0], 0, K.mid[1]), aim = new T.Vector3(x, high / 2 + FLOOR, z); lamp.position.copy(aim).addScaledVector(SUN, deep / 2); lamp.up.set(0, 1, 0); lamp.lookAt(aim); lamp.updateMatrixWorld(true);
     const w = small ? 512 : 1024, h = Math.round(w * tall / wide / 4) * 4, target = new T.WebGLRenderTarget(w, h, { depthTexture: new T.DepthTexture(w, h, T.UnsignedIntType), generateMipmaps: false }); target.depthTexture.minFilter = target.depthTexture.magFilter = T.NearestFilter;
-    U.uLit.value[i] = new T.Matrix4().multiplyMatrices(lamp.projectionMatrix, lamp.matrixWorldInverse); U[i ? 'uDepth2' : 'uDepth'].value = target.depthTexture; U.uSpan.value[i].set(wide, tall); U.uDeep.value[i] = deep - .1; U.uSoft.value[i].set(...K.soft);
     if (ink) { const { x, z, turned } = K.at; F.uInk2.value = ink; F.uSheet2.value.set(...K.sheet); F.uAt2.value.set(x, z, Math.cos(turned), Math.sin(turned)); F.uReach2.value = K.reach; F.uOn2.value = 1; } if (i) F.uFoot2.value.set(x, z, 1);
-    scene.add(m.group); if (m.run.runs) m.place(0); Object.assign(m, { cut, lamp, target, stale: true }); here[name] = m; if (name === main) M = m; need = 2; return m;
+    m.activate = () => {
+      U.uLit.value[i] = new T.Matrix4().multiplyMatrices(lamp.projectionMatrix, lamp.matrixWorldInverse);
+      U[i ? 'uDepth2' : 'uDepth'].value = target.depthTexture;
+      U.uSpan.value[i].set(wide, tall); U.uDeep.value[i] = deep - .1; U.uSoft.value[i].set(...K.soft);
+      if (i) F.uFoot2.value.set(x, z, 1);
+      m.group.visible = true; m.stale = true; need = 2;
+    };
+    m.activate(); scene.add(m.group); if (m.run.runs) m.place(0); Object.assign(m, { cut, lamp, target, stale: true }); here[name] = m; if (name === main) M = m; need = 2; return m;
   }
   const stands = bring(main);
   return {

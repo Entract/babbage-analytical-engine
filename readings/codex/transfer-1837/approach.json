@@ -1,0 +1,999 @@
+{
+  "S head [3.0188, 3.3683]": {
+    "radius": 2.0905185218026654,
+    "distance": 3.838,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.165064,
+        "downBlocks": [],
+        "bestAngle": 94.8,
+        "best": 1.165064
+      }
+    ]
+  },
+  "S foot [-0.1989, 0.1452]": {
+    "radius": 2.0905185218026654,
+    "distance": 3.838,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            58.6,
+            133.4
+          ]
+        ],
+        "minimumFree": 74.9,
+        "maximumFree": 94.2,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 70.2,
+        "best": 0.580255
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      },
+      {
+        "level": 10,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 94.2,
+        "downMargin": 0.580255,
+        "downBlocks": [],
+        "bestAngle": 79.5,
+        "best": 0.580255
+      }
+    ]
+  },
+  "S head [3.039, 3.401]": {
+    "radius": 2.0905185218026654,
+    "distance": 3.838,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 1.033196,
+        "downBlocks": [],
+        "bestAngle": 90.0,
+        "best": 1.033196
+      }
+    ]
+  },
+  "S foot [-0.158, 0.204]": {
+    "radius": 2.0905185218026654,
+    "distance": 3.838,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            58.6,
+            133.4
+          ]
+        ],
+        "minimumFree": 74.9,
+        "maximumFree": 81.4,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 63.6,
+        "best": 0.265127
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 74.9,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      },
+      {
+        "level": 10,
+        "common": [
+          [
+            65.8,
+            133.4
+          ]
+        ],
+        "minimumFree": 67.7,
+        "maximumFree": 94.2,
+        "downMargin": 0.265127,
+        "downBlocks": [],
+        "bestAngle": 75.1,
+        "best": 0.265127
+      }
+    ]
+  },
+  "P fine [2.465, 2.766]": {
+    "radius": 1.4572933026676547,
+    "distance": 2.8,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      }
+    ]
+  },
+  "P fine [1.895, 2.196]": {
+    "radius": 1.4572933026676547,
+    "distance": 2.8,
+    "states": 50,
+    "levels": [
+      {
+        "level": 0,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 1,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 2,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 3,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 4,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 5,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 6,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 7,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 8,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      },
+      {
+        "level": 9,
+        "common": [
+          [
+            54.5,
+            196.2
+          ]
+        ],
+        "minimumFree": 141.8,
+        "maximumFree": 161.0,
+        "downMargin": 0.760289,
+        "downBlocks": [],
+        "bestAngle": 78.8,
+        "best": 0.760289
+      }
+    ]
+  },
+  "down": {
+    "head": 0.3414,
+    "foot": 0,
+    "fine": 0.008
+  },
+  "up": {
+    "head": 0,
+    "foot": 0.3321,
+    "fine": 0
+  },
+  "S32 down": {
+    "head": 0.3293,
+    "foot": 0,
+    "fine": 0
+  },
+  "S32 up": {
+    "head": 0,
+    "foot": 0.3032,
+    "fine": 0
+  },
+  "P raised": {
+    "head": 0,
+    "foot": 0,
+    "fine": 0.301
+  }
+}

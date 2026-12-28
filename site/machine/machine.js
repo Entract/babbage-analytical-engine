@@ -1,6 +1,6 @@
 // Contacts in the print, degrees clockwise, z up. The machine retains
 // continuous angles through successive operations. Only read() decodes them.
-import {contacts, boundary, slot, springs, part, depth, overlap, shape, blocked, inset} from './contact.js';
+import {contacts, pair, boundary, slot, springs, part, depth, overlap, shape, blocked, inset} from './contact.js';
 
 export {warningSolids, springTips} from './contact.js';
 
@@ -83,7 +83,7 @@ function digits(a,n) {
 // Park u inside the measured interval common to all locked positions.
 // The clearance test and both opposed sweeps are in bench.mjs.
 export function build(model,{start, damage=null, weightFrom=.3, record=true, park=-.5,
-                              bevels=true, lowerBevel=true, relief=true}={}) {
+                              bevels=true, lowerBevel=true, relief=true, coupling=null}={}) {
   digits(start,start?.length);
   if(!Number.isFinite(weightFrom)||weightFrom<=0) throw RangeError('weightFrom must be positive');
   const {c,ring,stop,relieved,raw,free,MS,SP,PD}=prepare(model);
@@ -100,8 +100,18 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
     const f=faces(model,c,i,damage);
     const p=closest(t=>c.SP.hit(0,t),0);
     if(p===null) blocked(c.SP,0,0);
-    return {i,f,d:sense.D*(d-9),s:0,p,n:0,e:0,m:0,w:0,pins:[0,0],held:false,
+    const q={i,f,d:sense.D*(d-9),s:0,p,n:0,e:0,m:0,w:0,pins:[0,0],held:false,
             guide:null,contact:null,entry:null,support:null,start:0,prev:0};
+    if(coupling){
+      q.lastS=0;
+      // A damaged broad wheel meets both its neighbours on the same outline.
+      const other=coupling.altered?.(i);
+      if(other){
+        q.rim=pair(other,'C_teeth',0,'G','S_big',0,'S');
+        q.rimDrive=driven(q.rim);
+      }
+    }
+    return q;
   });
 
   function pose(){
@@ -162,7 +172,7 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
       q.p=p;
       if(c.SP.hit(q.s,p)) {
         const s=closest(t=>c.SP.hit(t,p),q.s);
-        if(s===null || (depth(c.MS,q.m,0)>0 && c.MS.hit(g,s))) blocked(c.SP,q.s,p);
+        if(s===null || (depth(c.MS,q.m,0)>0 && (q.rim||c.MS).hit(g,s))) blocked(c.SP,q.s,p);
         q.s=s;
       }
       diagnostics.backdrives++;
@@ -187,10 +197,11 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
     if(l!==0) lever(q);
   }
   function enter(q) {
-    if(!c.MS.hit(g,q.s)) return;
-    if(!bevels) blocked(c.MS,g,q.s);
-    const s=closest(t=>c.MS.hit(g,t),q.s);
-    if(s===null) blocked(c.MS,g,q.s);
+    const rim=q.rim||c.MS;
+    if(!rim.hit(g,q.s)) return;
+    if(!bevels) blocked(rim,g,q.s);
+    const s=closest(t=>rim.hit(g,t),q.s);
+    if(s===null) blocked(rim,g,q.s);
     // The top .107 inch of M is bevelled on the plate. Take up
     // the required flank motion uniformly along that axial lead.
     diagnostics.maxLead=max(diagnostics.maxLead,abs(s-q.s));
@@ -247,12 +258,16 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
     if(diff>.2500001) throw Error('D step too large '+diff);
     q.prev=q.d;
   }
-  function* stroke(name,count,move) {
+  function* stroke(name,count,move,fromOutside=false) {
     stage=name;
     for(let j=1;j<=count;j++) {
       step++; diagnostics.steps++;
       for(const q of wheels) q.prev=q.d;
       move(j,count);
+      if(coupling)for(const q of wheels)if(q.s!==q.lastS){
+        if(!fromOutside)coupling.back(q.i,q.s,q.lastS,stage);
+        q.lastS=q.s;
+      }
       for(const q of wheels) {
         try {check(q)} catch(err) {throw Error('storey '+q.i+' '+err.message)}
       }
@@ -350,19 +365,33 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
     selected=row;
   }
 
-  function* calculate(input,operation) {
-    digits(input,wheels.length);
+  // Each tick is one completed motion of the neighbour. Do not prescribe
+  // travel or round S to a digit. With P down only S and P can turn.
+  function* follow(ticks){
+    for(const name of ticks){
+      if(name==='rest'||name?.stage==='rest')continue;
+      yield* stroke(name,1,()=>each(q=>{
+        const target=coupling.lead(q.i,q.s);
+        if(target!==q.s)drive(q,target);
+      }),true);
+    }
+  }
+  function* calculate(input,operation,ticks=null) {
+    if(!ticks)digits(input,wheels.length);
     const first=operation==='enter', direction=operation==='-'?-1:1;
     yield* pinions(L.P);
     yield* key(true);
     if(!first) yield* shift(direction===1?'N rises':'N sinks',l,direction*L.N,.01,x=>{
       l=x;each(q=>lever(q));
     });
-    for(const q of wheels) q.start=q.s;
-    const divisions=144;
-    yield* stroke(first?'S enters':'S turns',Math.max(...input)*divisions,j=>each(q=>{
-      if(j<=input[q.i]*divisions) drive(q,q.start+direction*sense.S*j/divisions);
-    }));
+    if(ticks) yield* follow(ticks);
+    else {
+      for(const q of wheels) q.start=q.s;
+      const divisions=144;
+      yield* stroke(first?'S enters':'S turns',Math.max(...input)*divisions,j=>each(q=>{
+        if(j<=input[q.i]*divisions) drive(q,q.start+direction*sense.S*j/divisions);
+      }));
+    }
     yield* key(false);
     if(!first){
       yield* shift('N levels',l,0,.01,x=>{l=x;each(q=>lever(q))});
@@ -373,7 +402,7 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
       yield* key(true);
       yield* shift('G turns',g,direction*sense.G,.25,x=>{
         g=x;each(q=>{
-          if(depth(c.MS,q.m,0)>0) drive(q,MS(g,q.s,-direction));
+          if(depth(c.MS,q.m,0)>0) drive(q,(q.rimDrive||MS)(g,q.s,-direction));
         });
       });
       yield* key(false);
@@ -409,6 +438,10 @@ export function build(model,{start, damage=null, weightFrom=.3, record=true, par
     return wheels.map(q=>(10+(base+round(q.d/sense.D))%10)%10).reverse().join('');
   }
   return {
+    ...(coupling?{receive(ticks,op){
+      if(!['enter','+','-','idle'].includes(op))throw RangeError('Bad stroke');
+      return cycle(op==='idle'?follow(ticks):calculate(null,op,ticks));
+    }}:{}),
     clear:(row='+')=>cycle(zero(row,false)),
     giveOff:(row=selected)=>cycle(zero(row,true)),
     enter:input=>cycle(calculate(input,'enter')),

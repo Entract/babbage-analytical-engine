@@ -1,5 +1,11 @@
 # How could a figure wheel reach the carriage?
 
+**Update, 27 December 2026.** The first route in §4 now works with the two sets of **fitted** teeth already in the machines. The head of L (28 teeth) stays in gear with the carriage’s S (32) at 3.81 inches. The selectors let go of the figure wheels before the carry. S then turns L back through the same contact. No sliding joint is required in this trial. Giving through J adds, including on a downward step. Giving through G subtracts. The opening in the carriage plate towards L remains unknown.
+
+The following study records the earlier tests. The 3.836-inch threshold in §5 used the two profiles before relief. A spacing taken from one test cannot be carried across to the other without checking the profiles and the mounting angles. See the [combined machine and the measurements](../../reports/analytical-engine-transfer.md) and [full-stroke checks](multiply-1837/room.json).
+
+## Earlier study
+
 **The axes can be placed on paper, but the existing teeth bottom out at the nominal spacing.** A second problem is visible on the 1840 plan. At all three carriages the small pinions beside F meet the **outside** circle of L. The four-register transmission and the 1836 carriage cannot simply share a long pinion. No connection has been built.
 
 [Compass and three circle groups](../../machines/pictures/transfer1837-joint.png) · [Measurements](transfer-1837/joint.json) · [Method](transfer-1837/joint.py) · [Transfer report](../../reports/analytical-engine-transfer.md)

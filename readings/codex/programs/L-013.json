@@ -1,0 +1,79 @@
+{
+  "number": "BAB/L/013",
+  "date": "1837 December 11",
+  "catalogueTitle": "Generation of the coefficients in the product of two polynomials",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001641",
+  "pictures": [
+    "L-013_1.jpg",
+    "L-013_2.jpg",
+    "L-013_3.jpg"
+  ],
+  "contents": [
+    "Notation and definition of a point",
+    "Two tables",
+    "Back"
+  ],
+  "tables": [
+    {
+      "picture": 2,
+      "title": "Calculation of the 7th coefficient",
+      "initial": "A0 A1 A2 A3 A4 A5 A6 a0 a1 a2 a3 a4 a5 a6",
+      "rows": [
+        "15=1*14",
+        "1=2*13",
+        "2=3*12",
+        "3=4*11",
+        "4=5*10",
+        "5=6*9",
+        "6=7*8",
+        "7=15+1",
+        "1=7+2",
+        "2=1+3",
+        "1=2+4",
+        "2=1+5",
+        "1=2+6"
+      ],
+      "output": "1=λ₆",
+      "check": "conv7"
+    },
+    {
+      "picture": 2,
+      "title": "Calculation of the first seven coefficients of the foregoing product",
+      "initial": "A0 A1 A2 A3 A4 A5 a0 a1 a2 a3 a4 a5",
+      "rows": [
+        "13=1*7 14=-7",
+        "14=1*8 15=-8 1=1*8",
+        "15=1*9 16=-9 7=1*9",
+        "16=1*10 17=-10 8=1*10",
+        "17=1*11 18=-11 9=1*11",
+        "18=1*12 10=1*12",
+        "19=2*7",
+        "20=2*8",
+        "21=2*9",
+        "22=2*10",
+        "23=2*11",
+        "24=3*7",
+        "25=3*8",
+        "26=3*9",
+        "27=3*10",
+        "28=4*7",
+        "29=4*8",
+        "30=4*9",
+        "31=5*7",
+        "32=5*8",
+        "33=6*7"
+      ],
+      "output": "13..33=products",
+      "check": "products",
+      "blankRows": "22..36"
+    }
+  ],
+  "remarks": [
+    "1 | In this Notation p = 6 [and p = 7?]",
+    "1 | In this Notation p = 0, 1, 2, 3, 4, 5 & [6?].",
+    "1 | A point between two numbers as 0.6 signifi[e]s the product of the letters affected by the numbers the [one] being A the other a as A₀a₆ is represented by 0.6"
+  ],
+  "notes": [
+    "The second heading appears to say seven. It lists only six columns per factor. There are 21 inked products with the sums left blank. From row 7 addresses on the right are product placements. The lower left has no complete traffic for restoring a. Test products by their marked factors, separately from destructive reads."
+  ]
+}

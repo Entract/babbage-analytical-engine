@@ -1,0 +1,54 @@
+{
+  "number": "BAB/L/006",
+  "date": "Undated [1837 August]",
+  "catalogueTitle": "Reduction of three simultaneous equations in three variables to two simultaneous equations in two variables",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001614",
+  "pictures": [
+    "L-006_1.jpg",
+    "L-006_2.jpg",
+    "L-006_3.jpg"
+  ],
+  "contents": [
+    "Notation and exceptional case",
+    "Back",
+    "Table and composition, 18 rows"
+  ],
+  "tables": [
+    {
+      "picture": 3,
+      "title": "For the reduction of the three equations",
+      "initial": "a b c d A B C D p q r s",
+      "rows": [
+        "13=7/3 14=-3",
+        "7=13*1 15=-1",
+        "13=13*2 16=-2",
+        "18=13*4 17=-4",
+        "3=-14",
+        "14=11/3",
+        "1=-15",
+        "2=-16",
+        "4=-17",
+        "15=14*1",
+        "16=14*2",
+        "17=14*4",
+        "1=7-5",
+        "2=13-6",
+        "4=18-8",
+        "5=15-9",
+        "6=16-10",
+        "8=17-12"
+      ],
+      "output": "1=H 2=K 4=M 5=H′ 6=K′ 8=M′",
+      "check": "pivot3"
+    }
+  ],
+  "remarks": [
+    "1 | Mode of operating used in this Notation c′/c and c″/c are calculated [equations]",
+    "1 | When H/H′ = K/K′ = G then G = M/M′ or when H/H′ = K/K′ = M/M′",
+    "1 | The Notation fails — The failure is not a necessary consequence of the method made use of in this Not. but the fault lies in the given equations",
+    "1 | In this method, the coeffts. of z in the 2nd & 3rd equations are divided by that of z in the 1st — the former quot. multiplied into the 1st equation equalizes the coeffts of z in the 2nd & the resulting eq[n]. This requires 18 variables — 10 small & 8 large operations = 18 operations There are 8 multiplications & 2 divisions — See Not. 5"
+  ],
+  "notes": [
+    "Last line appears to count eight multiplications. Six multiplication signs and two divisions appear in the table. Row 3 writes the product into v13 while the old quotient is still needed at 4. A policy which reuses only empty columns is insufficient."
+  ]
+}

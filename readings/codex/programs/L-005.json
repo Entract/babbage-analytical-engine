@@ -1,0 +1,68 @@
+{
+  "number": "BAB/L/005",
+  "date": "1837 August 16",
+  "catalogueTitle": "Reduction of three simultaneous equations in three variables to two simultaneous equations in two variables",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001611",
+  "pictures": [
+    "L-005_1.jpg",
+    "L-005_2.jpg",
+    "L-005_3.jpg"
+  ],
+  "contents": [
+    "Table and composition, 34 rows",
+    "Back",
+    "Notation and method"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Reduction of the three equations",
+      "initial": "a b c d A B C D p q r s",
+      "rows": [
+        "13=7+11 14=-7 15=-11",
+        "7=-14",
+        "11=-15",
+        "15=3+11 14=-3",
+        "3=-14",
+        "11=13/3",
+        "13=15/7",
+        "15=11*1 7=-1",
+        "14=11*2 3=-2",
+        "1=11*4 11=-4",
+        "2=15-5 4=-5",
+        "15=14-6 5=-6",
+        "14=1-8 6=-8",
+        "1=2-9 8=-9",
+        "9=-3",
+        "2=15-10 3=-10",
+        "10=-3",
+        "3=14-12 15=-12",
+        "14=-15",
+        "12=-8",
+        "8=-6",
+        "6=-5",
+        "5=-4",
+        "4=-7",
+        "7=-11",
+        "11=13*5",
+        "15=13*6",
+        "5=13*8",
+        "8=5-7",
+        "7=8-14",
+        "5=15-9",
+        "6=5-10",
+        "8=11-4",
+        "5=8-12"
+      ],
+      "output": "1=H 2=K 3=M 5=H′ 6=K′ 7=M′",
+      "check": "sum3"
+    }
+  ],
+  "remarks": [
+    "3 | Mode of operation made use of in this Notation (c′+c″)/c and (c+c″)/c[′?] are calculated [equations]",
+    "3 | In this method, which is by adding the coefficients of z in the 2nd & 3rd eq[ns] & dividing by the coefficient of z in the 1st thus obtaining a multiplier for the first eq[n] which equalizes the coeff. of z in the 1st with the sum of those of the 2nd & 3rd & eliminates z, 15 variables are required & 26 small operations & 8 large = 34 operations — There are 6 Multiplications & 2 divisions — See Not. [5?]"
+  ],
+  "notes": [
+    "v1..v12 are three rows of a,b,c,d, with primes then double primes. Cover and composition clarify B=(c+c″)/c′. The first denominator is c."
+  ]
+}

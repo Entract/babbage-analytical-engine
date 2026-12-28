@@ -1,0 +1,92 @@
+{
+  "number": "BAB/L/017",
+  "date": "1838 October 1",
+  "catalogueTitle": "Notation for computing the elliptic radius vector by having the eccentricity and the mean anomaly",
+  "source": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001665",
+  "pictures": [
+    "L-017_1.jpg",
+    "L-017_2.jpg",
+    "L-017_3.jpg"
+  ],
+  "contents": [
+    "Table and composition",
+    "Formula",
+    "Back"
+  ],
+  "tables": [
+    {
+      "picture": 1,
+      "title": "Computation of B₆,₁₈",
+      "initial": "P P dP dP . Q . dQ . ddQ . dddQ . . . B",
+      "rows": [
+        "14=1/6 2=1 7=6",
+        "15,17=14*16",
+        "1=2+3",
+        "6=7+8 9=8",
+        "14=1/6 2=1 7=6",
+        "18,19=14*15",
+        "1=2+4 3=4",
+        "8=9+10 11=10",
+        "6=7+8 9=8",
+        "14=1/6 2=1 7=6",
+        "15,20=14*18",
+        "1=2+3 4=3",
+        "10=11+12 13=12",
+        "8=9+10 11=10",
+        "6=7+8 9=8",
+        "14=1/6 2=1 7=6",
+        "18,21=14*15",
+        "1=2+4 3=4",
+        "10=11+13 12=13",
+        "8=9+10 11=10",
+        "6=7+8 9=8",
+        "14=1/6 2=1 7=6",
+        "15,22=14*18",
+        "1=2+3 4=3",
+        "10=11+12 13=12",
+        "8=9+10 11=10",
+        "6=7+8 9=8",
+        "14=1/6 2=1 7=6",
+        "18,23=14*15"
+      ],
+      "output": "B₆,₈ … B₆,₁₈",
+      "check": "radius",
+      "dateOnTable": "1 Oct 1838",
+      "case": "n=6, p=0, P₀=288, ΔP=72, Q₀=168, ΔQ=344, Δ²Q=224, Δ³Q=48",
+      "placements": [
+        [
+          15,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          18,
+          23
+        ]
+      ],
+      "signs": "not in the operation column"
+    }
+  ],
+  "remarks": [
+    "2 | Let n=6 p=0 [values]"
+  ],
+  "notes": [
+    "The cover formula gives Bₙ,ₙ₊₂ₚ₊₂ = −Pₚ Bₙ,ₙ₊₂ₚ / Qₚ with Pₚ=n²(n+2+2p), Qₚ=4(1+p)(1+n+p)(n+2p). Operations on magnitudes and signs are separate. Braces and adjacent moves are normalised to parallel assignments.",
+    "The lower composition runs into a torn edge. No eccentricity or mean anomaly enters the 29 operations."
+  ]
+}
